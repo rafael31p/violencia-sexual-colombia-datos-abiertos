@@ -9,6 +9,7 @@ Descargado el 30 de noviembre de 2026 con la API SODA de datos.gov.co.
 | Reporte Delitos sexuales Policía Nacional (2010 – jul. 2026) | DIJIN – Policía Nacional | 405.193 | 2026-09-01 | https://www.datos.gov.co/d/fpe5-yrmw |
 | DELITOS SEXUALES (Título IV, Ley 599/2000; mide víctimas) | MinDefensa | 454.111 | 2026-11-17 | https://www.datos.gov.co/d/bz43-8ahq |
 | Exámenes médico legales por presunto delito sexual 2015–2024 | Medicina Legal (INMLCF) | 233.352 | 2025-09-19 | https://www.datos.gov.co/d/hyqu-diue |
+| Lesiones no fatales, información preliminar ene. 2025 – sep. 2026 – **solo exámenes por presunto delito sexual** | Medicina Legal (INMLCF) | 35.270 | 2026-11-24 | https://www.datos.gov.co/d/79dd-d24f |
 | Víctimas Fiscalía V3 – **solo el Título IV** (delitos sexuales) | Fiscalía General de la Nación | 422.441 | 2026-11-06 | https://www.datos.gov.co/d/hr73-zqjf |
 | Capturas por delitos sexuales contra niños, niñas y adolescentes | DIPON – Policía Nacional | 2.221 | 2026-07-07 | https://www.datos.gov.co/d/6u2i-cstb |
 | SIEVCAC – Víctimas de violencia sexual en el conflicto armado | Centro Nacional de Memoria Histórica | 17.882 | 2026-11-19 | https://www.datos.gov.co/d/gtg9-672t |
@@ -37,7 +38,7 @@ También se descargó la población de 5 a 16 años por departamento del Ministe
 
 - Las fuentes **no son sumables**, porque miden cosas distintas. Policía y MinDefensa cuentan víctimas de denuncias. Fiscalía cuenta víctimas vinculadas a noticias criminales, y una persona puede aparecer varias veces. Medicina Legal cuenta exámenes practicados. CNMH registra solo hechos del conflicto armado.
 - 2026 es un año parcial: Policía llega a julio y MinDefensa a octubre.
-- Medicina Legal cubre solo 2015–2024 (cifras definitivas).
+- Medicina Legal tiene cifras definitivas para 2015–2024. Para 2025 y hasta septiembre de 2026 se usa la información preliminar (79dd-d24f), que suele aumentar cuando el Instituto la consolida.
 - Son conteos absolutos, no tasas. Para comparar regiones hay que dividir por la población (proyecciones del DANE).
 - Las cifras de Policía y MinDefensa están "sujetas a variación" según las propias entidades.
 
@@ -46,5 +47,6 @@ También se descargó la población de 5 a 16 años por departamento del Ministe
 ```
 bash scripts/descargar.sh datos fpe5-yrmw bz43-8ahq hyqu-diue 6u2i-cstb k9qg-2svz gtg9-672t ji8i-4anb
 bash scripts/descargar_fiscalia.sh datos
+bash scripts/descargar_medlegal_preliminar.sh datos
 python -I scripts/resumir.py datos
 ```

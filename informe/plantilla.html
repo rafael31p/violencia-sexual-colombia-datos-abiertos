@@ -77,6 +77,7 @@ figure.card{background:var(--surface-1);border:1px solid var(--ring);border-radi
 .dek{font-size:14px;color:var(--ink-2);margin:0 0 10px}
 .chart{width:100%;min-height:60px;position:relative}
 .chart svg{display:block;overflow:visible}
+.linkbtn{background:none;border:0;padding:0;font:inherit;color:inherit;font-weight:600;text-decoration:underline;cursor:pointer}
 .chart .empty{color:var(--ink-3);font-size:14px;padding:30px 0;text-align:center}
 figcaption{font-size:12px;color:var(--ink-3);margin-top:8px}
 details{margin-top:6px;font-size:13px}
@@ -151,7 +152,7 @@ a{color:var(--s1)}
     <h3>Registros anuales por fuente</h3>
     <p class="dek" id="dekTend"></p>
     <div class="chart" id="cTend"></div>
-    <figcaption>* 2026 es un año parcial: Policía llega a julio y Ministerio de Defensa a octubre. El salto de la Fiscalía en 2017 (de 8.725 a 36.408) es demasiado brusco para ser solo un aumento de hechos: probablemente refleja cambios en el registro o en la cobertura del dataset, así que debe leerse con cautela.</figcaption>
+    <figcaption>* 2026 es un año parcial: Policía llega a julio y Ministerio de Defensa a octubre. Medicina Legal 2025 y 2026 son cifras preliminares (2026 llega a septiembre). El salto de la Fiscalía en 2017 (de 8.725 a 36.408) es demasiado brusco para ser solo un aumento de hechos: probablemente refleja cambios en el registro o en la cobertura del dataset, así que debe leerse con cautela.</figcaption>
     <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
   </figure>
   <figure class="card">
@@ -218,7 +219,7 @@ a{color:var(--s1)}
     <h3>Mapa de calor: escenario del hecho por año</h3>
     <p class="dek">Porcentaje de los exámenes de cada año según el lugar donde ocurrió el hecho.</p>
     <div class="chart" id="cEscenario"></div>
-    <figcaption>Fuente: Medicina Legal, 2015–2024. Los escenarios se agruparon en ocho categorías a partir de 70 valores originales.</figcaption>
+    <figcaption>Fuente: Medicina Legal (2015–2024 definitivas; 2025 y 2026, hasta septiembre, preliminares y marcadas con *). Los escenarios se agruparon en ocho categorías a partir de 70 valores originales.</figcaption>
     <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
   </figure>
   <figure class="card">
@@ -256,7 +257,7 @@ a{color:var(--s1)}
     <h3>Pirámide de víctimas por sexo y rango de edad, <span class="yA"></span> frente a <span class="yB"></span></h3>
     <p class="dek">Porcentaje del total de exámenes del año. Las barras sólidas son el año de análisis y el contorno, el año de comparación. Medicina Legal publica la edad en grupos de cinco años; por eso los rangos son 0–9, 10–17, 18–24, 25–34, etc.</p>
     <div class="chart" id="cPiramide"></div>
-    <figcaption>Fuente: Medicina Legal, 2015–2024.</figcaption>
+    <figcaption>Fuente: Medicina Legal (2015–2024 definitivas; 2025 y 2026, hasta septiembre, preliminares y marcadas con *).</figcaption>
     <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
   </figure>
   <figure class="card">
@@ -267,7 +268,7 @@ a{color:var(--s1)}
     </div>
     <p class="dek" id="dekEdadSexo"></p>
     <div class="chart" id="cEdadSexo"></div>
-    <figcaption>Fuente: Medicina Legal, 2015–2024. Cada columna (año) suma 100 % de las víctimas de ese sexo.</figcaption>
+    <figcaption>Fuente: Medicina Legal (2015–2024 definitivas; 2025 y 2026, hasta septiembre, preliminares y marcadas con *). Cada columna (año) suma 100 % de las víctimas de ese sexo.</figcaption>
     <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
   </figure>
   <div class="grid2">
@@ -337,7 +338,7 @@ a{color:var(--s1)}
       <h3>Mapa de calor: tipo de agresor por año</h3>
       <p class="dek">Porcentaje de los exámenes de cada año.</p>
       <div class="chart" id="cAgrAnio"></div>
-      <figcaption>Fuente: Medicina Legal, 2015–2024.</figcaption>
+      <figcaption>Fuente: Medicina Legal (2015–2024 definitivas; 2025 y 2026, hasta septiembre, preliminares y marcadas con *).</figcaption>
       <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
     </figure>
   </div>
@@ -448,7 +449,8 @@ a{color:var(--s1)}
     <li><b>Estrategias estadísticas.</b> Variación interanual, tasa de crecimiento anual compuesta (TCAC), índice con base 2015 = 100, participación porcentual, diferencias en puntos porcentuales, razón mujeres/hombres, tasa por 100.000 habitantes, concentración territorial (participación de los 5 primeros departamentos), índice estacional mensual, correlación de Pearson entre fuentes y V de Cramér para medir la asociación entre el tipo de agresor y la edad de la víctima.</li>
     <li><b>Rangos de edad.</b> Medicina Legal publica la edad en grupos de cinco años, con algunos años en grupos 10–13 y 14–17. Para que sean comparables se agruparon en 0–9, 10–17, 18–24, 25–34, 35–44, 45–54, 55–64 y 65 o más. La Policía (tres grupos) y la Fiscalía (cinco grupos) no permiten esa desagregación.</li>
     <li><b>Mapa.</b> Límites departamentales del Marco Geoestadístico Nacional 2020 del DANE, descargados de su servicio geográfico y simplificados (tolerancia de 1 km aprox.). En el mapa de cambio, los conteos se comparan en variación porcentual y las proporciones en puntos porcentuales.</li>
-    <li><b>Tasa NNA aproximada.</b> Exámenes a víctimas de 5 a 17 años divididos por la población de 5 a 16 años del Ministerio de Educación (2015–2024). Sobrestima ligeramente la tasa real; úsela para comparar, no como cifra oficial.</li>
+    <li><b>Tasa NNA aproximada.</b> Exámenes a víctimas de 5 a 17 años divididos por la población de 5 a 16 años del Ministerio de Educación (publicada hasta 2024). Para 2025 y 2026 se usa la población de 2024. Sobrestima ligeramente la tasa real; úsela para comparar, no como cifra oficial.</li>
+    <li><b>Medicina Legal 2025–2026: cifras preliminares.</b> Las cifras definitivas (hyqu-diue) llegan a 2024. Para 2025 y 2026 se usa la información preliminar de lesiones no fatales (79dd-d24f), filtrada a los exámenes por presunto delito sexual y con sus columnas equiparadas a las del dataset definitivo. 2026 llega a septiembre. Las cifras preliminares suelen aumentar cuando el Instituto las consolida, así que una caída entre 2024 y 2025 puede deberse en parte a eso. En las gráficas, esos años llevan un asterisco (*).</li>
     <li><b>Subregistro.</b> Todas las cifras reflejan solo los hechos que llegaron a una institución. Un aumento puede deberse a más hechos o a más denuncias; una caída, como la de 2020 por la pandemia, puede reflejar menos acceso a denunciar.</li>
     <li><b>Normalización.</b> Departamentos unificados por código DANE; mayúsculas, tildes y categorías duplicadas fusionadas; los agresores (106 valores) y los escenarios (70) agrupados en ocho categorías cada uno.</li>
     <li><b>Reproducibilidad.</b> Los scripts <code>descargar.sh</code>, <code>agregar_informe.py</code> y <code>construir_informe.py</code> regeneran este informe desde cero.</li>
@@ -491,6 +493,19 @@ const tot = {pol: byYear(P.dept), min: byYear(M.dept), ml: byYear(ML.dept), fis:
 const has = (m, y) => m.has(y) && m.get(y) > 0;
 const POB = agg(D.poblacion_5_16, r => r[0] + '|' + r[1]);
 const POBY = byYear(D.poblacion_5_16);
+/* Medicina Legal: 2015–2024 definitivas; años en meta.ml_preliminar (año -> último mes) son preliminares */
+const ML_PRE = D.meta.ml_preliminar || {};
+const isPre = y => Object.prototype.hasOwnProperty.call(ML_PRE, String(y));
+const ylML = y => isPre(y) ? y + '*' : String(y);
+const mlY = y => isPre(y) ? `${y} (preliminar)` : String(y);
+const MES_ABR = ['ene.', 'feb.', 'mar.', 'abr.', 'may.', 'jun.', 'jul.', 'ago.', 'sep.', 'oct.', 'nov.', 'dic.'];
+const ML_ULT = Math.max(...byYear(ML.dept).keys());
+const ML_FIN = ML_PRE[ML_ULT] && ML_PRE[ML_ULT] < 12 ? `${MES_ABR[ML_PRE[ML_ULT] - 1]} ${ML_ULT}` : String(ML_ULT);
+const ML_MSG = `Medicina Legal solo cubre de 2015 a ${ML_FIN}. Elija uno de esos años.`;
+/* población 5–16: el último año publicado se usa como denominador para los años posteriores */
+const POB_ULT = Math.max(...POBY.keys());
+const popD = (y, d) => POB.get(Math.min(y, POB_ULT) + '|' + d);
+const popY = y => POBY.get(Math.min(y, POB_ULT));
 
 function shareYear(rows, y, pred, excl) {
   let num = 0, den = 0;
@@ -524,7 +539,7 @@ const IND = {
   armaViol: y => shareYear(P.arma, y, r => !/^(Sin empleo|No reportado)/.test(r[1]), r => r[1] === 'No reportado'),
   indagacion: y => shareYear(F.etapa, y, r => r[1] === 'Indagación', r => sinInfo(r[1])),
   juicio: y => shareYear(F.etapa, y, r => r[1] === 'Juicio' || r[1] === 'Ejecución de penas', r => sinInfo(r[1])),
-  tasaNNA: y => { const num = agg(ML.nna517_dept, r => r[0]).get(y), den = POBY.get(y); return num && den ? num / den * 1e5 : null; },
+  tasaNNA: y => { const num = agg(ML.nna517_dept, r => r[0]).get(y), den = popY(y); return num && den ? num / den * 1e5 : null; },
   top5: y => { const m = agg(P.dept, r => r[1], r => r[0] === y); const v = [...m.values()].sort((a, b) => b - a); const s = v.reduce((a, b) => a + b, 0); return s ? v.slice(0, 5).reduce((a, b) => a + b, 0) / s : null; },
 };
 const pctChg = (a, b) => a == null || b == null || !b ? null : (a - b) / b;
@@ -796,7 +811,7 @@ function cramerV(tab) {
 }
 
 /* ---------- estado ---------- */
-const state = {A: 2024, B: 2019, modoDept: 'abs', mapa: 'tasa', bandaMapa: '18–24', sexoEdad: 'Mujer', sexoAgr: 'Todas'};
+const state = {A: 2024, B: 2019, modoDept: 'abs', mapa: 'denuncias', bandaMapa: '18–24', sexoEdad: 'Mujer', sexoAgr: 'Todas'};
 const DEPTS = [...agg(P.dept, r => r[1]).entries()].filter(([d]) => !sinInfo(d)).sort((a, b) => b[1] - a[1]).map(([d]) => d);
 const CICLOS = ['0–5 Primera infancia', '6–11 Infancia', '12–17 Adolescencia', '18–28 Juventud', '29–59 Adultez', '60+ Adulto mayor'];
 const AGR = ['Padre, madre o padrastro/madrastra', 'Otro familiar', 'Conocido, vecino o amigo', 'Pareja o expareja', 'Figura de autoridad o cuidado (profesor, cuidador, fuerza pública)', 'Desconocido o delincuencia', 'Grupo armado', 'Sin información / otro'];
@@ -844,24 +859,24 @@ CH.cDelitoAnio = el => {
 
 CH.cDeptAnio = el => {
   const tasa = state.modoDept === 'tasa';
-  const yrs = tasa ? range(2015, 2024) : YEARS;
+  const yrs = tasa ? ML_YEARS : YEARS;
   const gA = cell3(P.dept, 1), gN = cell3(ML.nna517_dept, 1);
-  const get = tasa ? (d, y) => { const p = POB.get(y + '|' + d), n = gN(y, d); return p && n != null ? n / p * 1e5 : null; } : (d, y) => gA(y, d) ?? 0;
-  const order = tasa ? [...DEPTS].sort((a, b) => (get(b, 2024) || 0) - (get(a, 2024) || 0)) : DEPTS;
+  const get = tasa ? (d, y) => { const p = popD(y, d), n = gN(y, d); return p && n != null ? n / p * 1e5 : null; } : (d, y) => gA(y, d) ?? 0;
+  const order = tasa ? [...DEPTS].sort((a, b) => (get(b, POB_ULT) || 0) - (get(a, POB_ULT) || 0)) : DEPTS;
   document.getElementById('dekDept').textContent = tasa
-    ? 'Exámenes a víctimas de 5 a 17 años por cada 100.000 personas de 5 a 16 años. Ordenado por la tasa de 2024. Este indicador corrige el tamaño de la población.'
+    ? 'Exámenes a víctimas de 5 a 17 años por cada 100.000 personas de 5 a 16 años. Ordenado por la tasa de ' + POB_ULT + '. Este indicador corrige el tamaño de la población. Los años con * son preliminares y usan la población de ' + POB_ULT + ', la última publicada; 2026 llega a septiembre, así que su tasa no es comparable con un año completo.'
     : 'Número de denuncias por departamento y año, ordenado por el total del periodo. Bogotá, Antioquia y Valle encabezan la lista en parte porque son los más poblados.';
-  document.getElementById('capDept').textContent = tasa ? 'Fuentes: Medicina Legal y Ministerio de Educación (población 5–16 años), 2015–2024. Indicador aproximado.' : 'Fuente: Policía Nacional – DIJIN. * 2026 llega a julio.';
-  return heatmap(el, {rows: order, cols: yrs, get, fmt: tasa ? v => fD(v, 0) : fN, colLabel: yl, markCols: [state.A, state.B], labelW: 170, cell: 19, scaleLabel: tasa ? 'por 100.000' : 'denuncias', sqrt: !tasa});
+  document.getElementById('capDept').textContent = tasa ? `Fuentes: Medicina Legal y Ministerio de Educación (población 5–16 años, 2011–${POB_ULT}). Medicina Legal: 2015–2024 definitivas; 2025 y 2026 (hasta septiembre) preliminares, marcadas con *. Indicador aproximado.` : 'Fuente: Policía Nacional – DIJIN. * 2026 llega a julio.';
+  return heatmap(el, {rows: order, cols: yrs, get, fmt: tasa ? v => fD(v, 0) : fN, colLabel: tasa ? ylML : yl, markCols: [state.A, state.B], labelW: 170, cell: 19, scaleLabel: tasa ? 'por 100.000' : 'denuncias', sqrt: !tasa});
 };
 
 CH.cTasaRank = el => {
   const {A, B} = state;
-  if (A < 2015 || A > 2024) return empty(el, `La tasa NNA solo está disponible entre 2015 y 2024. Elija uno de esos años (año actual: ${A}).`);
+  if (!tot.ml.has(A)) return empty(el, `La tasa NNA solo está disponible de 2015 a ${ML_FIN}. Elija uno de esos años (año actual: ${A}).`);
   const gN = cell3(ML.nna517_dept, 1);
-  const t = (d, y) => { const p = POB.get(y + '|' + d), n = gN(y, d); return p && n != null ? n / p * 1e5 : null; };
-  const items = DEPTS.map(d => ({label: d, value: t(d, A), cmp: B >= 2015 && B <= 2024 ? t(d, B) : null})).filter(d => d.value != null).sort((a, b) => b.value - a.value);
-  return barH(el, {items, fmt: v => fD(v, 0), labelW: 170, bar: 12, gap: 6, valName: String(A), cmpName: B >= 2015 && B <= 2024 ? String(B) : null});
+  const t = (d, y) => { const p = popD(y, d), n = gN(y, d); return p && n != null ? n / p * 1e5 : null; };
+  const items = DEPTS.map(d => ({label: d, value: t(d, A), cmp: tot.ml.has(B) ? t(d, B) : null})).filter(d => d.value != null).sort((a, b) => b.value - a.value);
+  return barH(el, {items, fmt: v => fD(v, 0), labelW: 170, bar: 12, gap: 6, valName: mlY(A), cmpName: tot.ml.has(B) ? mlY(B) : null});
 };
 
 CH.cRural = el => {
@@ -874,13 +889,13 @@ CH.cRural = el => {
 
 CH.cEscenario = el => {
   const g = cell3(ML.escenario, 1);
-  return heatmap(el, {rows: ESC, cols: ML_YEARS, get: (r, c) => (g(c, r) || 0) / tot.ml.get(c), fmt: v => fP(v), markCols: [state.A, state.B], labelW: 280, scaleLabel: 'de los exámenes del año',
+  return heatmap(el, {rows: ESC, cols: ML_YEARS, colLabel: ylML, get: (r, c) => (g(c, r) || 0) / tot.ml.get(c), fmt: v => fP(v), markCols: [state.A, state.B], labelW: 280, scaleLabel: 'de los exámenes del año',
     tipExtra: (r, c) => `<div class="note">${fN(g(c, r) || 0)} exámenes</div>`});
 };
 
 CH.cScatter = el => {
   const {A} = state;
-  if (!tot.ml.has(A)) { document.getElementById('dekScatter').textContent = ''; return empty(el, 'Medicina Legal solo cubre 2015–2024. Elija uno de esos años.'); }
+  if (!tot.ml.has(A)) { document.getElementById('dekScatter').textContent = ''; return empty(el, ML_MSG); }
   const gP = cell3(P.dept, 1), gM = cell3(ML.dept, 1);
   const pts = DEPTS.map(d => ({name: d, x: gP(A, d) || 0, y: gM(A, d) || 0})).filter(p => p.x > 0);
   const r = pearson(pts.map(p => p.x), pts.map(p => p.y));
@@ -906,7 +921,7 @@ CH.cArmaDept = el => {
 
 CH.cPiramide = el => {
   const {A, B} = state;
-  if (!tot.ml.has(A)) return empty(el, 'Medicina Legal solo cubre 2015–2024. Elija uno de esos años.');
+  if (!tot.ml.has(A)) return empty(el, ML_MSG);
   const g = cell3(ML.sexo_banda, 1, 2);
   const share = (y, s, c) => tot.ml.has(y) ? (g(y, s, c) || 0) / tot.ml.get(y) : null;
   return pyramid(el, {cats: [...BANDAS].reverse(), left: 'Hombre', right: 'Mujer', getA: (s, c) => share(A, s, c), getB: (s, c) => share(B, s, c), labA: String(A), labB: String(B), catLabel: c => c + ' años', head0: 'Rango de edad'});
@@ -937,7 +952,7 @@ CH.cEdadFis = el => {
 
 CH.cVulnerab = el => {
   const {A, B} = state;
-  if (!tot.ml.has(A)) return empty(el, 'Medicina Legal solo cubre 2015–2024.');
+  if (!tot.ml.has(A)) return empty(el, ML_MSG);
   const f = (rows, pred, excl) => [shareYear(rows, A, pred, excl), tot.ml.has(B) ? shareYear(rows, B, pred, excl) : null];
   const defs = [
     ['Negro / afrodescendiente', f(ML.etnia, r => /Afro/i.test(r[1]))],
@@ -954,32 +969,33 @@ CH.cEdadSexo = el => {
   const g = cell3(ML.sexo_banda, 1, 2);
   const totS = y => BANDAS.reduce((s, b) => s + (g(y, sx, b) || 0), 0);
   const {A, B} = state;
-  const yA = tot.ml.has(A) ? A : 2024;
+  const yA = tot.ml.has(A) ? A : POB_ULT;
   const adultos = BANDAS.slice(2), tA = adultos.reduce((s, b) => s + (g(yA, sx, b) || 0), 0);
   const top = adultos.map(b => [b, g(yA, sx, b) || 0]).sort((a, b) => b[1] - a[1])[0];
   const quien = sx === 'Mujer' ? 'mujeres' : 'hombres';
-  document.getElementById('dekEdadSexo').innerHTML = `Porcentaje de las víctimas ${quien} de cada año según su rango de edad. En ${yA}, el ${fP(1 - tA / totS(yA))} de las víctimas ${quien} eran menores de 18 años. Entre las adultas y adultos, el grupo más afectado es el de <b>${top[0]} años</b> (${fN(top[1])} casos, ${fP(top[1] / tA)} de las víctimas ${quien} mayores de edad).`;
-  return heatmap(el, {rows: BANDAS, rowNames: b => b + ' años', cols: ML_YEARS, get: (b, y) => totS(y) ? (g(y, sx, b) || 0) / totS(y) : null, fmt: v => fP(v), markCols: [A, B], labelW: 120, cell: 24, sqrt: true, scaleLabel: `de las víctimas ${quien} del año`,
+  document.getElementById('dekEdadSexo').innerHTML = `Porcentaje de las víctimas ${quien} de cada año según su rango de edad. En ${mlY(yA)}, el ${fP(1 - tA / totS(yA))} de las víctimas ${quien} eran menores de 18 años. Entre las adultas y adultos, el grupo más afectado es el de <b>${top[0]} años</b> (${fN(top[1])} casos, ${fP(top[1] / tA)} de las víctimas ${quien} mayores de edad).`;
+  return heatmap(el, {rows: BANDAS, rowNames: b => b + ' años', cols: ML_YEARS, colLabel: ylML, get: (b, y) => totS(y) ? (g(y, sx, b) || 0) / totS(y) : null, fmt: v => fP(v), markCols: [A, B], labelW: 120, cell: 24, sqrt: true, scaleLabel: `de las víctimas ${quien} del año`,
     tipExtra: (b, y) => `<div class="note">${fN(g(y, sx, b) || 0)} ${quien}</div>`});
 };
 
 /* ---------- mapa coroplético ---------- */
 const MAPIND = {
-  tasa: {lab: 'Tasa aproximada de víctimas de 5 a 17 años por 100.000', k: 'n', fmt: v => fD(v, 0), src: 'Medicina Legal y MinEducación (2015–2024)',
-    get: (d, y) => { const n = cell3(ML.nna517_dept, 1)(y, d), p = POB.get(y + '|' + d); return n != null && p ? n / p * 1e5 : null; }},
+  tasa: {lab: 'Tasa aproximada de víctimas de 5 a 17 años por 100.000', k: 'n', fmt: v => fD(v, 0), src: 'Medicina Legal y MinEducación; los años preliminares (2025 y 2026) usan la población de 2024, y 2026 llega a septiembre',
+    get: (d, y) => { const n = cell3(ML.nna517_dept, 1)(y, d), p = popD(y, d); return n != null && p ? n / p * 1e5 : null; }},
   denuncias: {lab: 'Denuncias por delitos sexuales (Policía)', k: 'n', sqrt: true, fmt: fN, src: 'Policía Nacional – DIJIN',
     get: (d, y) => tot.pol.has(y) ? (cell3(P.dept, 1)(y, d) || 0) : null},
   acoso: {lab: 'Denuncias por acoso sexual, art. 210A (Policía)', k: 'n', sqrt: true, fmt: fN, src: 'Policía Nacional – DIJIN',
     get: (d, y) => tot.pol.has(y) ? (cell3(P.acoso_dept, 1)(y, d) || 0) : null},
-  mujeres: {lab: 'Mujeres víctimas por rango de edad (Medicina Legal)', k: 'n', sqrt: true, banda: true, fmt: fN, src: 'Medicina Legal (2015–2024)',
+  mujeres: {lab: 'Mujeres víctimas por rango de edad (Medicina Legal)', k: 'n', sqrt: true, banda: true, fmt: fN, src: 'Medicina Legal; 2025 y 2026 son cifras preliminares',
     get: (d, y) => tot.ml.has(y) ? (cell3(ML.sexo_banda_dept, 1, 2, 3)(y, d, 'Mujer', state.bandaMapa) || 0) : null},
-  hombres: {lab: 'Hombres víctimas por rango de edad (Medicina Legal)', k: 'n', sqrt: true, banda: true, fmt: fN, src: 'Medicina Legal (2015–2024)',
+  hombres: {lab: 'Hombres víctimas por rango de edad (Medicina Legal)', k: 'n', sqrt: true, banda: true, fmt: fN, src: 'Medicina Legal; 2025 y 2026 son cifras preliminares',
     get: (d, y) => tot.ml.has(y) ? (cell3(ML.sexo_banda_dept, 1, 2, 3)(y, d, 'Hombre', state.bandaMapa) || 0) : null},
   rural: {lab: '% de víctimas en zona rural (MinDefensa)', k: 'p', fmt: v => fP(v), src: 'Ministerio de Defensa',
     get: (d, y) => { const g = cell3(M.zona_dept, 1, 2); const r = g(y, d, 'Rural') || 0, u = g(y, d, 'Urbana') || 0; return r + u ? r / (r + u) : null; }},
   armas: {lab: '% de denuncias con arma o medio violento (Policía)', k: 'p', fmt: v => fP(v), src: 'Policía Nacional – DIJIN',
     get: (d, y) => { const g = cell3(P.arma_dept, 1, 2); let t = 0, v = 0; for (const a of ARMAS) { const x = g(y, d, a) || 0; if (a === 'No reportado') continue; t += x; if (a !== 'Sin empleo de armas') v += x; } return t ? v / t : null; }},
 };
+const mapaY = (I, y) => /Medicina Legal/.test(I.src) ? mlY(y) : String(y);
 function choropleth(el, {val, color, fmt, tip, legendHtml}) {
   const lg = document.createElement('div'); lg.className = 'heatscale'; lg.innerHTML = legendHtml; el.appendChild(lg);
   const [vw, vh] = MAPA.viewBox;
@@ -1012,22 +1028,42 @@ CH.cMapa = el => {
   const vA = new Map(names.map(n => [n, I.get(n, A)])), vB = new Map(names.map(n => [n, I.get(n, B)]));
   const chg = n => { const a = vA.get(n), b = vB.get(n); if (a == null || b == null) return null; return I.k === 'p' ? a - b : (b ? (a - b) / b : null); };
   const vals = [...vA.values()].filter(v => v != null);
+  const hayB = [...vB.values()].some(v => v != null);
   const max = Math.max(...vals, 0) || 1;
   const banda = I.banda ? ` · ${state.bandaMapa} años` : '';
-  document.getElementById('tMapaA').textContent = `${I.lab}${banda}, ${A}`;
-  document.getElementById('tMapaB').textContent = `Cambio ${B} → ${A} (${I.k === 'p' ? 'puntos porcentuales' : 'variación %'})`;
+  const elB = document.getElementById('cMapaB'); elB.innerHTML = '';
+  /* sin datos para el año: no dibujar mapas grises; ofrecer los indicadores que sí tienen datos */
+  const conDatos = y => Object.entries(MAPIND).filter(([, J]) => names.some(n => J.get(n, y) != null));
+  const opciones = y => conDatos(y).map(([k, J]) => `<button type="button" class="linkbtn" data-mapa="${k}">${esc(J.lab)}</button>`).join(' · ');
+  const enlazar = cont => cont.querySelectorAll('button[data-mapa]').forEach(b => b.onclick = () => { state.mapa = selMapa.value = b.dataset.mapa; renderOne('cMapa'); });
+  if (!vals.length) {
+    document.getElementById('tMapaA').textContent = `${I.lab}${banda}, ${A}`;
+    document.getElementById('tMapaB').textContent = '';
+    const dek = document.getElementById('dekMapa');
+    dek.innerHTML = `<b>Este indicador no tiene datos para ${A}.</b> Fuente: ${esc(I.src)}. Indicadores con datos para ${A}: ${opciones(A) || 'ninguno'}.`;
+    enlazar(dek);
+    el.innerHTML = `<div class="empty">Sin datos de este indicador para ${A}. Elija otro indicador en el selector o uno de los enlaces de arriba.</div>`;
+    elB.innerHTML = '';
+    return {head: ['Departamento', String(B), String(A), 'Cambio'], rows: []};
+  }
+  document.getElementById('tMapaA').textContent = `${I.lab}${banda}, ${mapaY(I, A)}`;
+  document.getElementById('tMapaB').textContent = `Cambio ${mapaY(I, B)} → ${mapaY(I, A)} (${I.k === 'p' ? 'puntos porcentuales' : 'variación %'})`;
   const ranking = names.filter(n => vA.get(n) != null).sort((a, b) => vA.get(b) - vA.get(a));
   const chs = names.map(n => [n, chg(n)]).filter(x => x[1] != null && isFinite(x[1]));
   const subio = chs.filter(x => x[1] > 0).length;
   document.getElementById('dekMapa').innerHTML = vals.length
     ? `Fuente: ${esc(I.src)}. En ${A}, los valores más altos están en <b>${ranking.slice(0, 3).map(n => `${n} (${I.fmt(vA.get(n))})`).join(', ')}</b>. ${chs.length ? `Frente a ${B}, el indicador subió en ${subio} de ${chs.length} departamentos.` : ''}${I.sqrt ? ' Los conteos usan escala de raíz cuadrada para que los departamentos pequeños no queden ocultos por Bogotá y Antioquia.' : ''}`
-    : `No hay datos de este indicador para ${A}. ${esc(I.src)}.`;
+    : '';
+  if (!hayB) document.getElementById('dekMapa').innerHTML += ` <b>No hay datos de este indicador para ${B}</b>, así que no se puede dibujar el mapa de cambio. Elija otro año de comparación.`;
   const seqColor = v => heat(I.sqrt ? Math.sqrt(v / max) : v / max);
   const gradSeq = [0, .25, .5, .75, 1].map(t => heat(t)).join(',');
   const tipFor = n => `<b>${esc(n)}</b><div class="row"><span>${A}</span><b>${vA.get(n) == null ? '—' : esc(I.fmt(vA.get(n)))}</b></div><div class="row"><span>${B}</span><b>${vB.get(n) == null ? '—' : esc(I.fmt(vB.get(n)))}</b></div><div class="row"><span>Cambio</span><b>${chg(n) == null ? '—' : I.k === 'p' ? fPP(chg(n)) : fChg(chg(n))}</b></div>`;
   choropleth(el, {val: n => vA.get(n), color: seqColor, fmt: I.fmt, tip: tipFor,
     legendHtml: `<span>${esc(I.fmt(0))}</span><span class="grad" style="background:linear-gradient(90deg,${gradSeq})"></span><span>${esc(I.fmt(max))}</span>${I.sqrt ? '<span>escala de raíz cuadrada</span>' : ''}`});
-  const elB = document.getElementById('cMapaB'); elB.innerHTML = '';
+  if (!hayB) {
+    document.getElementById('tMapaB').textContent = `Cambio frente a ${B}: sin datos`;
+    elB.innerHTML = `<div class="empty">Este indicador no tiene datos para ${B}.</div>`;
+  } else {
   const cap = I.k === 'p' ? 0.10 : 0.60;
   const abs = chs.map(x => Math.abs(x[1])).sort((a, b) => a - b);
   const p90 = abs.length ? abs[Math.floor(abs.length * 0.9)] : 0.01;
@@ -1037,12 +1073,13 @@ CH.cMapa = el => {
   const fl0 = I.k === 'p' ? v => signed(fD(Math.abs(v * 100), 0) + ' p. p.', v) : v => signed(fP(Math.abs(v), 0), v);
   choropleth(elB, {val: chg, color: v => divColor(v / lim), fmt: fl, tip: tipFor,
     legendHtml: `<span>${esc(fl0(-lim))}</span><span class="grad" style="background:linear-gradient(90deg,${gradDiv})"></span><span>${esc(fl0(lim))} o más</span><span>azul = baja · rojo = sube</span>`});
+  }
   return {head: ['Departamento', String(B), String(A), 'Cambio'], rows: ranking.concat(names.filter(n => vA.get(n) == null)).map(n => [n, vB.get(n) == null ? '—' : I.fmt(vB.get(n)), vA.get(n) == null ? '—' : I.fmt(vA.get(n)), chg(n) == null ? '—' : I.k === 'p' ? fPP(chg(n)) : fChg(chg(n))])};
 };
 
 CH.cAgrCat = el => {
   const {A, B} = state;
-  if (!tot.ml.has(A)) return empty(el, 'Medicina Legal solo cubre 2015–2024.');
+  if (!tot.ml.has(A)) return empty(el, ML_MSG);
   const g = agg(ML.agresor_ciclo, r => r[0] + '|' + r[1]);
   const sh = (y, a) => tot.ml.has(y) ? (g.get(y + '|' + a) || 0) / tot.ml.get(y) : null;
   const items = AGR.map(a => ({label: a, value: sh(A, a), cmp: sh(B, a)}));
@@ -1051,7 +1088,7 @@ CH.cAgrCat = el => {
 
 CH.cAgrEdad = el => {
   const {A} = state;
-  if (!tot.ml.has(A)) { document.getElementById('dekCramer').textContent = ''; return empty(el, 'Medicina Legal solo cubre 2015–2024.'); }
+  if (!tot.ml.has(A)) { document.getElementById('dekCramer').textContent = ''; return empty(el, ML_MSG); }
   const sx = state.sexoAgr;
   const m = agg(ML.agresor_banda, r => r[1] + '|' + r[3], r => r[0] === A && (sx === 'Todas' || r[2] === sx));
   const g = (y, a, c) => m.get(a + '|' + c);
@@ -1068,7 +1105,7 @@ CH.cAgrEdad = el => {
 
 CH.cAgrTop = el => {
   const {A, B} = state;
-  if (!tot.ml.has(A)) return empty(el, 'Medicina Legal solo cubre 2015–2024.');
+  if (!tot.ml.has(A)) return empty(el, ML_MSG);
   const m = agg(ML.agresor_det, r => r[1], r => r[0] === A), mb = agg(ML.agresor_det, r => r[1], r => r[0] === B);
   const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
   const items = [...m.entries()].filter(([k]) => !/^sin informacion|^otro$/.test(k)).sort((a, b) => b[1] - a[1]).slice(0, 15).map(([k, v]) => ({label: cap(k), value: v, cmp: mb.size ? (mb.get(k) || 0) : null}));
@@ -1078,7 +1115,7 @@ CH.cAgrTop = el => {
 CH.cAgrAnio = el => {
   const g = cell3(ML.agresor_ciclo, 1);
   const m = agg(ML.agresor_ciclo, r => r[0] + '|' + r[1]);
-  return heatmap(el, {rows: AGR, cols: ML_YEARS, get: (r, c) => (m.get(c + '|' + r) || 0) / tot.ml.get(c), fmt: v => fP(v), markCols: [state.A, state.B], labelW: 200, cell: 24, scaleLabel: 'del año',
+  return heatmap(el, {rows: AGR, cols: ML_YEARS, colLabel: ylML, get: (r, c) => (m.get(c + '|' + r) || 0) / tot.ml.get(c), fmt: v => fP(v), markCols: [state.A, state.B], labelW: 200, cell: 24, scaleLabel: 'del año',
     rowNames: r => r.replace(' (profesor, cuidador, fuerza pública)', '')});
 };
 
@@ -1103,7 +1140,7 @@ CH.cCNMH = el => {
 
 CH.cDiaHora = el => {
   const {A} = state;
-  if (!tot.ml.has(A)) { document.getElementById('dekDiaHora').textContent = ''; return empty(el, 'Medicina Legal solo cubre 2015–2024.'); }
+  if (!tot.ml.has(A)) { document.getElementById('dekDiaHora').textContent = ''; return empty(el, ML_MSG); }
   const DIAS = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado', 'Domingo'];
   const H = ['(00:00 a 02:59)', '(03:00 a 05:59)', '(06:00 a 08:59)', '(09:00 a 11:59)', '(12:00 a 14:59)', '(15:00 a 17:59)', '(18:00 a 20:59)', '(21:00 a 23:59)'];
   const m = agg(ML.dia_hora, r => r[1] + '|' + r[2], r => r[0] === A);
@@ -1184,9 +1221,9 @@ function textos() {
     ['Víctimas que son mujeres', IND.mujeresPol, fP, 'p', 'Policía – DIJIN'],
     ['Víctimas menores de 18 años', IND.nnaFis, fP, 'p', 'Fiscalía'],
     ['Denuncias por acoso sexual (art. 210A)', IND.acoso, fN, 'n', 'Policía – DIJIN'],
-    ['Agresor del entorno: familia, pareja o conocido', IND.cercano, fP, 'p', 'Medicina Legal (2015–2024)'],
-    ['Hechos ocurridos en una vivienda', IND.vivienda, fP, 'p', 'Medicina Legal (2015–2024)'],
-    ['Tasa aproximada de víctimas de 5 a 17 años por 100.000', IND.tasaNNA, v => fD(v, 0), 'n', 'Medicina Legal + MinEducación'],
+    ['Agresor del entorno: familia, pareja o conocido', IND.cercano, fP, 'p', 'Medicina Legal' + (isPre(A) ? ' (preliminar)' : '')],
+    ['Hechos ocurridos en una vivienda', IND.vivienda, fP, 'p', 'Medicina Legal' + (isPre(A) ? ' (preliminar)' : '')],
+    ['Tasa aproximada de víctimas de 5 a 17 años por 100.000', IND.tasaNNA, v => fD(v, 0), 'n', 'Medicina Legal + MinEducación' + (isPre(A) ? ` (preliminar, población ${POB_ULT})` : '')],
     ['Víctimas cuyo caso sigue en indagación', IND.indagacion, fP, 'p', 'Fiscalía'],
   ];
   document.getElementById('tiles').innerHTML = tiles.map(([l, f, fm, k, src]) => {
@@ -1197,25 +1234,25 @@ function textos() {
 
   const cagr = (Math.pow(tot.pol.get(2025) / tot.pol.get(2015), 1 / 10) - 1);
   const ra = IND.mujeresPol(A);
-  const yML = tot.ml.has(A) ? A : 2024;
+  const yML = tot.ml.has(A) ? A : POB_ULT, yMLt = mlY(yML);
   const top5 = IND.top5(A);
   const h = [
     `<b>La tendencia es al alza.</b> Las denuncias a la Policía pasaron de ${fN(tot.pol.get(2015))} en 2015 a ${fN(tot.pol.get(2025))} en 2025, una tasa de crecimiento anual compuesta de ${fP(cagr)}. El máximo fue en 2019 (${fN(tot.pol.get(2019))}) y la pandemia provocó una caída de ${fChg(pctChg(tot.pol.get(2020), tot.pol.get(2019)))} en 2020. Con el confinamiento, esa caída probablemente refleja menos posibilidades de denunciar más que menos violencia.`,
     `<b>Es una violencia de género.</b> En ${A}, el ${fP(ra)} de las víctimas denunciadas fueron mujeres: ${fD(ra / (1 - ra), 1)} mujeres por cada hombre.`,
-    `<b>La mayoría de las víctimas son niños, niñas y adolescentes, pero las fuentes no coinciden en cuántos.</b> En Fiscalía, el ${fP(IND.nnaFis(A))} de las víctimas de hechos de ${A} eran menores de edad. En Medicina Legal (${yML}) fueron el ${fP(IND.nnaML(yML))} de los exámenes, y el grupo más afectado es la adolescencia (12–17 años). La Policía, en cambio, solo clasifica como menores al ${fP(IND.nnaPol(A))}. Esa brecha de más de 40 puntos sugiere diferencias en cómo cada entidad registra la edad, y es una pregunta abierta para las instituciones.`,
+    `<b>La mayoría de las víctimas son niños, niñas y adolescentes, pero las fuentes no coinciden en cuántos.</b> En Fiscalía, el ${fP(IND.nnaFis(A))} de las víctimas de hechos de ${A} eran menores de edad. En Medicina Legal (${yMLt}) fueron el ${fP(IND.nnaML(yML))} de los exámenes, y el grupo más afectado es la adolescencia (12–17 años). La Policía, en cambio, solo clasifica como menores al ${fP(IND.nnaPol(A))}. Esa brecha de más de 40 puntos sugiere diferencias en cómo cada entidad registra la edad, y es una pregunta abierta para las instituciones.`,
     (() => {
       const g = cell3(ML.sexo_banda, 1, 2);
       const ad = BANDAS.slice(2).map(b => [b, g(yML, 'Mujer', b) || 0]);
       const tAd = ad.reduce((s, x) => s + x[1], 0);
-      return `<b>Entre las mujeres adultas, los casos se concentran en las más jóvenes.</b> En ${yML}, de las ${fN(tAd)} mujeres de 18 años o más examinadas, el ${fP(ad[0][1] / tAd)} tenía entre 18 y 24 años, el ${fP(ad[1][1] / tAd)} entre 25 y 34, el ${fP(ad[2][1] / tAd)} entre 35 y 44 y el ${fP((ad[3][1] + ad[4][1] + ad[5][1]) / tAd)} tenía 45 años o más.`;
+      return `<b>Entre las mujeres adultas, los casos se concentran en las más jóvenes.</b> En ${yMLt}, de las ${fN(tAd)} mujeres de 18 años o más examinadas, el ${fP(ad[0][1] / tAd)} tenía entre 18 y 24 años, el ${fP(ad[1][1] / tAd)} entre 25 y 34, el ${fP(ad[2][1] / tAd)} entre 35 y 44 y el ${fP((ad[3][1] + ad[4][1] + ad[5][1]) / tAd)} tenía 45 años o más.`;
     })(),
-    `<b>El agresor casi nunca es un extraño.</b> En ${yML}, el ${fP(IND.cercano(yML))} de los casos con relación del agresor registrada involucró a un familiar, a la pareja o a un conocido. Padres, madres, padrastros y madrastras, por sí solos, suman el ${fP(IND.padres(yML))}. El ${fP(IND.hombresAgr(yML))} de los agresores son hombres.`,
-    `<b>El lugar más peligroso es la casa.</b> El ${fP(IND.vivienda(yML))} de los hechos con escenario conocido ocurrió en una vivienda (${yML}). En el ${fP(1 - IND.armaViol(A))} de las denuncias de ${A} con dato no se usó arma, lo que sugiere que la confianza y la intimidación cumplen el papel del arma.`,
+    `<b>El agresor casi nunca es un extraño.</b> En ${yMLt}, el ${fP(IND.cercano(yML))} de los casos con relación del agresor registrada involucró a un familiar, a la pareja o a un conocido. Padres, madres, padrastros y madrastras, por sí solos, suman el ${fP(IND.padres(yML))}. El ${fP(IND.hombresAgr(yML))} de los agresores son hombres.`,
+    `<b>El lugar más peligroso es la casa.</b> El ${fP(IND.vivienda(yML))} de los hechos con escenario conocido ocurrió en una vivienda (${yMLt}). En el ${fP(1 - IND.armaViol(A))} de las denuncias de ${A} con dato no se usó arma, lo que sugiere que la confianza y la intimidación cumplen el papel del arma.`,
     (() => {
-      const yT = A >= 2015 && A <= 2024 ? A : 2024;
+      const yT = tot.ml.has(A) && !isPre(A) ? A : POB_ULT;
       const gN = cell3(ML.nna517_dept, 1), gP = cell3(P.dept, 1);
       const top5n = [...DEPTS].sort((a, b) => (gP(A, b) || 0) - (gP(A, a) || 0)).slice(0, 5);
-      const tasas = DEPTS.map(d => [d, (gN(yT, d) || 0) / (POB.get(yT + '|' + d) || Infinity) * 1e5]).sort((a, b) => b[1] - a[1]);
+      const tasas = DEPTS.map(d => [d, (gN(yT, d) || 0) / (popD(yT, d) || Infinity) * 1e5]).sort((a, b) => b[1] - a[1]);
       const sorpresa = tasas.filter(([d]) => !top5n.includes(d)).slice(0, 3);
       return `<b>Está concentrada en pocos territorios, pero la tasa cuenta otra historia.</b> Los cinco departamentos con más denuncias (${top5n.join(', ')}) reúnen el ${fP(top5)} del total de ${A}. Al ajustar por población de 5 a 16 años (${yT}), aparecen con tasas altas departamentos fuera de ese grupo: ${sorpresa.map(([d, v]) => `${d} (${fD(v, 0)} por 100.000)`).join(', ')}. La tasa nacional es de ${fD(IND.tasaNNA(yT), 0)}.`;
     })(),

@@ -1,0 +1,2450 @@
+{
+  "id" : "79dd-d24f",
+  "name" : "Lesiones no fatales de causa externa - Información preliminar - enero de 2025 a septiembre de 2026",
+  "assetType" : "dataset",
+  "attribution" : "Instituto Nacional de Medicina Legal y Ciencias Forenses, Bogotá D.C.",
+  "attributionLink" : "https://www.medicinalegal.gov.co",
+  "averageRating" : 0,
+  "category" : "Justicia y Derecho",
+  "createdAt" : 1615590329,
+  "description" : "Contiene información preliminar prevalente de las lesiones no fatales de causa externa ocurridas en el territorio nacional Colombiano en el periodo de tiempo comprendido de enero de 2025 a septiembre de 2026, de los cuales tiene conocimiento y son registrados por el Instituto Nacional de Medicina Legal y Ciencias Forenses.\nSu opinión es muy importante para nosotros, ya que nos ayuda a mejorar los servicios que brindamos; por tal motivo, le agradecemos responder la siguiente encuesta relacionada con la satisfacción de consulta de datos abiertos: https://forms.office.com/r/CGD4hDTEX8.\nObservaciones Generales: 1. En concordancia con el quehacer misional del INMLCF, de acuerdo con lo establecido en el Artículo 35 de la Ley 938 de 2004, la entidad provee cifras estadísticas obtenidas de la práctica forense, esto con el objetivo de que puedan ser consultadas por el público en general, y también para que sean utilizadas como insumo para generar políticas públicas y toma de decisiones en cuanto a la mitigación y prevención de las lesiones de causa externa que ocurren en el territorio nacional colombiano. 2. Cuando se clasifica un caso en una de las categorías solicitadas, no se tipifica un delito, tampoco se hacen juicios de responsabilidad y no se determina la legalidad o ilegalidad de hecho, toda vez que estas actividades corresponden a las autoridades competentes. La clasificación, de carácter forense, se genera en el contexto de la información aportada por la autoridad, los hallazgos durante el procedimiento de necropsia y del relato de la víctima, dependiendo del contexto de violencia. 3. De conformidad con el párrafo que antecede, las cifras que aporta la entidad, se entregan a manera de presunción, por cuanto, únicamente mediante las investigaciones a cargo de las diligencias de cada caso, se puede establecer con certeza las circunstancias en las que ocurrieron los hechos. 4. La información reportada por el Instituto, corresponde solo a los casos abordados por el Instituto Nacional de Medicina Legal y Ciencias Forenses y los incluidos en los sistemas de información del Instituto por el sector salud; dicha aclaración es necesaria dado que, no todos los casos realizados por el sector salud son reportados al sistema medicolegal o no todos los casos investigados por las autoridades judiciales son conocidos por el sistema medicolegal. 5. Los criterios de inclusión contemplan la exigencia que la fecha del hecho se haya dado dentro del periodo solicitado, y que además se presente como un caso que haya sido conocido por el sistema médico forense colombiano mediante solicitud de la autoridad competente. Por lo tanto, son excluidos del análisis los casos conocidos por el Instituto, cuyos hechos hayan ocurrido en un periodo de tiempo diferente. Observación para exámenes medicolegales por presunto delito sexual: 6. En lo relacionado con la violencia sexual, el INMLCF realiza exámenes médico legales por presunto delito sexual. Este proceso constituye un eslabón en la cadena de atención que debe brindarse a las víctimas de delitos sexuales, el cual se debe articular y coordinar con todos los demás procedimientos de otras instancias que lo anteceden y que lo siguen, desde el conocimiento o la sospecha de la comisión de un delito, hasta la atención de la víctima y el juzgamiento.\nObservación para valoraciones por violencia intrafamiliar: El conjunto de datos relacionado con la violencia Intrafamiliar, contempla las siguiente sub clasificaciones bajo la viable “Contexto del hecho”: - Lesiones no fatales contra niños, niñas y adolescentes por violencia intrafamiliar. - Lesiones no fatales ocasionada por otros familiares. - Lesiones no fatales contra el adulto mayor por violencia intrafamiliar. - Lesiones no fatales por violencia de pareja.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 2353,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "CC_40_BY_SA",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41060749,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1736960782,
+  "publicationGroup" : 18128037,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1795540627,
+  "rowsUpdatedBy" : "yqq2-9fsj",
+  "tableId" : 19742877,
+  "totalTimesRated" : 0,
+  "viewCount" : 9169,
+  "viewLastModified" : 1795539541,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1615816627,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 6687240,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1615590893,
+    "targetAudience" : "public",
+    "workflowId" : 2188,
+    "reviewer" : {
+      "id" : "r4qn-dwdd",
+      "displayName" : "Ministerio de Tecnologías de la Información y las Comunicaciones - Datos Abiertos"
+    },
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1615816627,
+      "failureCount" : 0,
+      "startedAt" : 1615816627,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "yqq2-9fsj",
+      "displayName" : "Instituto Nacional de Medicina Legal y Ciencias Forenses"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 604165395,
+    "name" : "ID",
+    "dataTypeName" : "text",
+    "description" : "Numeración secuencial en el sistema con respecto al registro de los casos",
+    "fieldName" : "id",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155792610,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "99999",
+      "null" : "0",
+      "top" : [ {
+        "item" : "128726",
+        "count" : "1"
+      }, {
+        "item" : "228173",
+        "count" : "1"
+      }, {
+        "item" : "12377",
+        "count" : "1"
+      }, {
+        "item" : "222005",
+        "count" : "1"
+      }, {
+        "item" : "118912",
+        "count" : "1"
+      }, {
+        "item" : "160535",
+        "count" : "1"
+      }, {
+        "item" : "228949",
+        "count" : "1"
+      }, {
+        "item" : "30543",
+        "count" : "1"
+      }, {
+        "item" : "229303",
+        "count" : "1"
+      }, {
+        "item" : "47586",
+        "count" : "1"
+      }, {
+        "item" : "274048",
+        "count" : "1"
+      }, {
+        "item" : "149526",
+        "count" : "1"
+      }, {
+        "item" : "33223",
+        "count" : "1"
+      }, {
+        "item" : "215002",
+        "count" : "1"
+      }, {
+        "item" : "227829",
+        "count" : "1"
+      }, {
+        "item" : "314717",
+        "count" : "1"
+      }, {
+        "item" : "161860",
+        "count" : "1"
+      }, {
+        "item" : "201380",
+        "count" : "1"
+      }, {
+        "item" : "277012",
+        "count" : "1"
+      }, {
+        "item" : "208465",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165396,
+    "name" : "Año del hecho",
+    "dataTypeName" : "text",
+    "description" : "Rango de tiempo en el que se dieron los hechos, se encuentra establecido por el período que transcurre desde el día 1 de enero hasta el 31 de diciembre",
+    "fieldName" : "a_o_del_hecho",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155792611,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "2026",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2025",
+        "count" : "187225"
+      }, {
+        "item" : "2026",
+        "count" : "103056"
+      } ],
+      "smallest" : "2025",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165397,
+    "name" : "Sexo de la victima",
+    "dataTypeName" : "text",
+    "description" : "Se refiere a la variable biológica que clasifica a la población en hombres y mujeres. En este caso específico hace referencia al sexo de la víctima, contenido en el documento de identificación. Desde la perspectiva biológica, el sexo se refiere a las características genéticas, endocrinas y morfológicas del cuerpo.",
+    "fieldName" : "sexo_de_la_victima",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 132849948,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Transexual",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Mujer",
+        "count" : "155483"
+      }, {
+        "item" : "Hombre",
+        "count" : "134796"
+      }, {
+        "item" : "Transexual",
+        "count" : "2"
+      } ],
+      "smallest" : "Hombre",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165398,
+    "name" : "Grupo de edad de la victima",
+    "dataTypeName" : "text",
+    "description" : "Niveles de desagregación de la edad que presentaba la víctima al momento de la valoración médico legal, los cuales están establecidos por grupos etáreos “rangos quinquenales”.",
+    "fieldName" : "grupo_de_edad_de_la_victima",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 132849947,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "(80 y más)",
+      "null" : "0",
+      "top" : [ {
+        "item" : "(25 a 29)",
+        "count" : "40540"
+      }, {
+        "item" : "(30 a 34)",
+        "count" : "37864"
+      }, {
+        "item" : "(20 a 24)",
+        "count" : "34872"
+      }, {
+        "item" : "(35 a 39)",
+        "count" : "29604"
+      }, {
+        "item" : "(40 a 44)",
+        "count" : "22849"
+      }, {
+        "item" : "(10 a 14)",
+        "count" : "21591"
+      }, {
+        "item" : "(15 a 17)",
+        "count" : "17429"
+      }, {
+        "item" : "(45 a 49)",
+        "count" : "16984"
+      }, {
+        "item" : "(50 a 54)",
+        "count" : "12559"
+      }, {
+        "item" : "(18 a 19)",
+        "count" : "10929"
+      }, {
+        "item" : "(55 a 59)",
+        "count" : "10146"
+      }, {
+        "item" : "(05 a 09)",
+        "count" : "9725"
+      }, {
+        "item" : "(60 a 64)",
+        "count" : "8081"
+      }, {
+        "item" : "(65 a 69)",
+        "count" : "5747"
+      }, {
+        "item" : "(00 a 04)",
+        "count" : "4406"
+      }, {
+        "item" : "(70 a 74)",
+        "count" : "3549"
+      }, {
+        "item" : "(75 a 79)",
+        "count" : "1954"
+      }, {
+        "item" : "(80 y más)",
+        "count" : "1452"
+      } ],
+      "smallest" : "(00 a 04)",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165399,
+    "name" : "Grupo Mayor Menor de Edad",
+    "dataTypeName" : "text",
+    "description" : "Agrupación de casos según se trate de víctimas mayores o menores de edad.",
+    "fieldName" : "grupo_mayor_menor_de_edad",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719117,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "b) Mayores de Edad (>18 Años)",
+      "null" : "0",
+      "top" : [ {
+        "item" : "b) Mayores de Edad (>18 Años)",
+        "count" : "237130"
+      }, {
+        "item" : "a) Menores de Edad (<18 Años)",
+        "count" : "53151"
+      } ],
+      "smallest" : "a) Menores de Edad (<18 Años)",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165400,
+    "name" : "Edad judicial",
+    "dataTypeName" : "text",
+    "description" : "Agrupación de casos en rangos de edades que son de interes judicial.",
+    "fieldName" : "edad_judicial",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719116,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "(80 y más)",
+      "null" : "0",
+      "top" : [ {
+        "item" : "(29 a 34)",
+        "count" : "45967"
+      }, {
+        "item" : "(20 a 24)",
+        "count" : "34872"
+      }, {
+        "item" : "(25 a 28)",
+        "count" : "32437"
+      }, {
+        "item" : "(35 a 39)",
+        "count" : "29604"
+      }, {
+        "item" : "(14 a 17)",
+        "count" : "22918"
+      }, {
+        "item" : "(40 a 44)",
+        "count" : "22849"
+      }, {
+        "item" : "(45 a 49)",
+        "count" : "16984"
+      }, {
+        "item" : "(10 a 13)",
+        "count" : "16102"
+      }, {
+        "item" : "(50 a 54)",
+        "count" : "12559"
+      }, {
+        "item" : "(18 a 19)",
+        "count" : "10929"
+      }, {
+        "item" : "(55 a 59)",
+        "count" : "10146"
+      }, {
+        "item" : "(05 a 09)",
+        "count" : "9725"
+      }, {
+        "item" : "(60 a 64)",
+        "count" : "8081"
+      }, {
+        "item" : "(65 a 69)",
+        "count" : "5747"
+      }, {
+        "item" : "(00 a 04)",
+        "count" : "4406"
+      }, {
+        "item" : "(70 a 74)",
+        "count" : "3549"
+      }, {
+        "item" : "(75 a 79)",
+        "count" : "1954"
+      }, {
+        "item" : "(80 y más)",
+        "count" : "1452"
+      } ],
+      "smallest" : "(00 a 04)",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165401,
+    "name" : "Ciclo Vital",
+    "dataTypeName" : "text",
+    "description" : "Corresponde al establecimiento de la etapa de desarrollo vital en que se encontraba la víctima, en el momento de realizar el examen médico legal.",
+    "fieldName" : "ciclo_vital",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719115,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "(Más de 60) Adulto Mayor",
+      "null" : "0",
+      "top" : [ {
+        "item" : "(29 a 59) Adultez",
+        "count" : "153219"
+      }, {
+        "item" : "(18 a 28) Juventud",
+        "count" : "86618"
+      }, {
+        "item" : "(12 a 17) Adolescencia",
+        "count" : "37029"
+      }, {
+        "item" : "(Más de 60) Adulto Mayor",
+        "count" : "23137"
+      }, {
+        "item" : "(06 a 11) Infancia",
+        "count" : "15241"
+      }, {
+        "item" : "(00 a 05) Primera Infancia",
+        "count" : "6591"
+      } ],
+      "smallest" : "(00 a 05) Primera Infancia",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165402,
+    "name" : "País de Nacimiento de la Víctima",
+    "dataTypeName" : "text",
+    "description" : "Lugar de nacimiento registrado en el documento de identidad.",
+    "fieldName" : "pais_de_nacimiento_de_la_victima",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719114,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Vietnam",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Colombia",
+        "count" : "306241"
+      }, {
+        "item" : "Venezuela",
+        "count" : "13773"
+      }, {
+        "item" : "Sin información",
+        "count" : "841"
+      }, {
+        "item" : "Ecuador",
+        "count" : "169"
+      }, {
+        "item" : "Estados Unidos",
+        "count" : "143"
+      }, {
+        "item" : "España",
+        "count" : "61"
+      }, {
+        "item" : "México",
+        "count" : "60"
+      }, {
+        "item" : "Perú",
+        "count" : "58"
+      }, {
+        "item" : "Argentina",
+        "count" : "45"
+      }, {
+        "item" : "Brasil",
+        "count" : "38"
+      }, {
+        "item" : "Chile",
+        "count" : "37"
+      }, {
+        "item" : "Francia",
+        "count" : "33"
+      }, {
+        "item" : "Italia",
+        "count" : "30"
+      }, {
+        "item" : "Panamá",
+        "count" : "27"
+      }, {
+        "item" : "Reino Unido",
+        "count" : "21"
+      }, {
+        "item" : "Costa Rica",
+        "count" : "21"
+      }, {
+        "item" : "Alemania",
+        "count" : "18"
+      }, {
+        "item" : "Canadá",
+        "count" : "17"
+      }, {
+        "item" : "Rusia",
+        "count" : "17"
+      }, {
+        "item" : "China",
+        "count" : "16"
+      } ],
+      "smallest" : "Alemania",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165403,
+    "name" : "Escolaridad",
+    "dataTypeName" : "text",
+    "description" : "Se refiere al grado de escolaridad más alto al cual ha llegado la persona de acuerdo con los niveles del sistema educativo formal: preescolar, básica en sus niveles de primaria, secundaria, media y superior.",
+    "fieldName" : "escolaridad",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719113,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Universitario",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Educación media o secundaria alta",
+        "count" : "146973"
+      }, {
+        "item" : "Educación básica primaria",
+        "count" : "66763"
+      }, {
+        "item" : "Educación técnica profesional y tecnológica",
+        "count" : "32221"
+      }, {
+        "item" : "Educación inicial y educación preescolar",
+        "count" : "28165"
+      }, {
+        "item" : "Educación básica secundaria o secundaria baja",
+        "count" : "24414"
+      }, {
+        "item" : "Sin información",
+        "count" : "12710"
+      }, {
+        "item" : "Sin escolaridad",
+        "count" : "7862"
+      }, {
+        "item" : "Universitario",
+        "count" : "1878"
+      }, {
+        "item" : "Especialización, maestría o equivalente",
+        "count" : "773"
+      }, {
+        "item" : "Doctorado o equivalente",
+        "count" : "76"
+      } ],
+      "smallest" : "Doctorado o equivalente",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165404,
+    "name" : "Estado Civil",
+    "dataTypeName" : "text",
+    "description" : "Es la situación de cada persona en relación con las leyes o costumbres relativas al matrimonio que existen en el país. Inicialmente era solo uno el estado civil, el de soltero, en aquella época en la que no existía legalmente el matrimonio. Con su institucionalización surge el estado de casado que sólo se perdía con la muerte, adquiriendo el cónyuge supérstite la calidad de viudo. En esos tiempos fueron solo tres los estados civiles: soltero, casado o viudo. Cuando se legaliza el divorcio se suma el de divorciado, lo mismo sucede con la separación de cuerpos para el separado, y, finalmente, con la aceptación de la convivencia, con el conviviente.",
+    "fieldName" : "estado_civil",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719112,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Viudo(a)",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Soltero(a)",
+        "count" : "170700"
+      }, {
+        "item" : "Unión libre",
+        "count" : "82730"
+      }, {
+        "item" : "Casado(a)",
+        "count" : "28589"
+      }, {
+        "item" : "No aplica",
+        "count" : "15532"
+      }, {
+        "item" : "Separado(a), Divorciado(a)",
+        "count" : "12527"
+      }, {
+        "item" : "Sin información",
+        "count" : "8160"
+      }, {
+        "item" : "Viudo(a)",
+        "count" : "3597"
+      } ],
+      "smallest" : "Casado(a)",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165405,
+    "name" : "Tipo de Discapacidad",
+    "dataTypeName" : "text",
+    "description" : "Según la Clasificación Internacional del Funcionamiento, de la Discapacidad y de la Salud -CIF, desarrollada por la Organización Mundial de la Salud -OMS, utiliza un enfoque “biopsicosocial”, y define la discapacidad, desde el punto de vista relacional, como el resultado de interacciones complejas entre las limitaciones funcionales (físicas, intelectuales o mentales) de la persona y del ambiente social y físico que representan las circunstancias en las que vive esa persona. De acuerdo a la variable, se establece en la valoración médico legal, si la víctima presenta algún tipo de discapacidad (física, auditiva, visual, ceguera, intelectualpsicosocial y múltiple).",
+    "fieldName" : "tipo_de_discapacidad",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719111,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Visual",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Sin discapacidad",
+        "count" : "319497"
+      }, {
+        "item" : "Intelectual",
+        "count" : "574"
+      }, {
+        "item" : "Física",
+        "count" : "485"
+      }, {
+        "item" : "Discapacidad múltiple",
+        "count" : "415"
+      }, {
+        "item" : "Psicosocial",
+        "count" : "335"
+      }, {
+        "item" : "Auditiva",
+        "count" : "301"
+      }, {
+        "item" : "Visual",
+        "count" : "228"
+      } ],
+      "smallest" : "Auditiva",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165406,
+    "name" : "Pertenencia Étnica",
+    "dataTypeName" : "text",
+    "description" : "Se refiere a la identificación de las personas como integrantes de alguno de los cuatro grupos étnicos reconocidos en Colombia (población Afrocolombiana o Afrodescendiente; Negra, Raizal del Archipiélago de San Andrés, Providencia y Santa Catalina; o Palenquera de San Basilio de Palenque – Mathes -Bolívar); Indígena y Gitano -Rrom. Autoreconocimiento: Hace referencia al sentido de pertenencia que expresa una persona frente a un colectivo de acuerdo a su identidad y formas de interactuar en y con el mundo; se refiere a la conciencia individual de compartir ciertas creaciones, instituciones y comportamientos colectivos de un determinado grupo humano. Contexto: cada persona libremente y por si misma se reconoce como perteneciente a un grupo étnico, por compartir, practicar, y/o participar de valores, conceptos, usos y costumbres específicos y distintivos.",
+    "fieldName" : "pertenencia_etnica",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719110,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Sin pertenencia étnica",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Sin pertenencia étnica",
+        "count" : "288654"
+      }, {
+        "item" : "Sin información",
+        "count" : "19608"
+      }, {
+        "item" : "Negro/Afrodescendiente",
+        "count" : "8363"
+      }, {
+        "item" : "Indígena",
+        "count" : "4818"
+      }, {
+        "item" : "Raizal",
+        "count" : "328"
+      }, {
+        "item" : "Palenquero",
+        "count" : "44"
+      }, {
+        "item" : "Rom (Gitano)",
+        "count" : "20"
+      } ],
+      "smallest" : "Indígena",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165436,
+    "name" : "Orientación Sexual",
+    "dataTypeName" : "text",
+    "description" : "Se refiere a la atracción afectiva, erótica o sexual de una persona hacia otras, según el sexo de las personas hacia las que se orienta el deseo; las categorías son heterosexual, homosexual, bisexual, asexual, no sabe / no informa.",
+    "fieldName" : "orientacion_sexual",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156331248,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Sin información",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Heterosexual",
+        "count" : "289666"
+      }, {
+        "item" : "No Sabe / No Informa",
+        "count" : "12439"
+      }, {
+        "item" : "No sabe / No informa",
+        "count" : "8081"
+      }, {
+        "item" : "No Aplica",
+        "count" : "5142"
+      }, {
+        "item" : "No aplica",
+        "count" : "3457"
+      }, {
+        "item" : "Homosexual",
+        "count" : "2308"
+      }, {
+        "item" : "Bisexual",
+        "count" : "692"
+      }, {
+        "item" : "Asexual",
+        "count" : "50"
+      } ],
+      "smallest" : "Asexual",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165435,
+    "name" : "Identidad de Género",
+    "dataTypeName" : "text",
+    "description" : "En lo que respecta a “Identidad de Género”, es el auto reconocimiento que una persona hace de sí misma a partir de la construcción social, histórica y cultural de lo que se ha definido lo femenino, lo masculino o la transición entre ambos; las categorías son: masculino, femenino y Transgénero",
+    "fieldName" : "identidad_de_genero",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156331247,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Transgénero",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Femenino",
+        "count" : "158239"
+      }, {
+        "item" : "Masculino",
+        "count" : "140895"
+      }, {
+        "item" : "No Sabe / No Informa",
+        "count" : "8551"
+      }, {
+        "item" : "No sabe / No informa",
+        "count" : "5288"
+      }, {
+        "item" : "No Aplica",
+        "count" : "5142"
+      }, {
+        "item" : "No aplica",
+        "count" : "3457"
+      }, {
+        "item" : "Transgénero",
+        "count" : "263"
+      } ],
+      "smallest" : "Femenino",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165434,
+    "name" : "Transgénero",
+    "dataTypeName" : "text",
+    "description" : "Es la identidad en la que no coincide el sexo biológico con las características inscritas en lo que la expectativa colectiva ha construido social, histórica y culturalmente como femenino o masculino",
+    "fieldName" : "transgenero",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156331246,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Sin información",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No Sabe / No Informa",
+        "count" : "182083"
+      }, {
+        "item" : "No sabe / No informa",
+        "count" : "131153"
+      }, {
+        "item" : "No Aplica",
+        "count" : "5142"
+      }, {
+        "item" : "No aplica",
+        "count" : "3457"
+      } ],
+      "smallest" : "No aplica",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165407,
+    "name" : "Pertenencia Grupal",
+    "dataTypeName" : "text",
+    "description" : "Se entienden como las características de las personas o grupos sociales, que los hacen más frágiles o susceptibles para enfrentar los riesgos, lo que hace que la probabilidad de la ocurrencia de la violencia y de la afectación sea mayor que en cualquier otra persona. Podrán constituir condición de vulnerabilidad, entre otras, las siguientes: la edad, la discapacidad, la pertenencia a comunidades indígenas o a minorías, la victimización, la migración y el desplazamiento interno, la pobreza, el género y la privación de libertad. La concreta determinación de las personas en condición de vulnerabilidad en cada país dependerá de sus características específicas, o incluso de su nivel de desarrollo social y económico.",
+    "fieldName" : "pertenencia_grupal",
+    "position" : 16,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719109,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Tribus urbanas",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Ninguno",
+        "count" : "284785"
+      }, {
+        "item" : "Grupos étnicos",
+        "count" : "12385"
+      }, {
+        "item" : "Persona privada de la libertad",
+        "count" : "4987"
+      }, {
+        "item" : "Adolescente en conflicto con la ley",
+        "count" : "4256"
+      }, {
+        "item" : "Sector social LGBTI (OSIGD)",
+        "count" : "2625"
+      }, {
+        "item" : "Pertenencia múltiple",
+        "count" : "2119"
+      }, {
+        "item" : "Persona con capacidades diferentes",
+        "count" : "1980"
+      }, {
+        "item" : "Mujer cabeza de hogar o de familia",
+        "count" : "1912"
+      }, {
+        "item" : "Campesinos(as) y/o trabajadores(as) del campo",
+        "count" : "1536"
+      }, {
+        "item" : "Persona en condición de desplazamiento",
+        "count" : "1443"
+      }, {
+        "item" : "Niños, niñas, adolescentes bajo la protección del ICBF",
+        "count" : "1057"
+      }, {
+        "item" : "Persona adicta a una droga natural o sintética",
+        "count" : "876"
+      }, {
+        "item" : "Funcionarios judiciales",
+        "count" : "747"
+      }, {
+        "item" : "Persona en situación de calle",
+        "count" : "273"
+      }, {
+        "item" : "Persona que ejerce actividades de periodismo",
+        "count" : "161"
+      }, {
+        "item" : "Conductores de vehículos de servicio público",
+        "count" : "152"
+      }, {
+        "item" : "Persona en situación de prostitución",
+        "count" : "146"
+      }, {
+        "item" : "Tribus urbanas",
+        "count" : "92"
+      }, {
+        "item" : "Maestro/ Educador",
+        "count" : "68"
+      }, {
+        "item" : "Niños, niñas, adolescentes en condición de abandono",
+        "count" : "48"
+      } ],
+      "smallest" : "Adolescente en conflicto con la ley",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165408,
+    "name" : "Mes del hecho",
+    "dataTypeName" : "text",
+    "description" : "Tiempo determinado por el mes en el cuál se establece el momento en que ocurrieron los hechos.",
+    "fieldName" : "mes_del_hecho",
+    "position" : 17,
+    "renderTypeName" : "text",
+    "tableColumnId" : 132849946,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "septiembre",
+      "null" : "0",
+      "top" : [ {
+        "item" : "marzo",
+        "count" : "35508"
+      }, {
+        "item" : "mayo",
+        "count" : "34273"
+      }, {
+        "item" : "febrero",
+        "count" : "31372"
+      }, {
+        "item" : "julio",
+        "count" : "31359"
+      }, {
+        "item" : "agosto",
+        "count" : "31043"
+      }, {
+        "item" : "junio",
+        "count" : "30849"
+      }, {
+        "item" : "abril",
+        "count" : "30231"
+      }, {
+        "item" : "enero",
+        "count" : "29959"
+      }, {
+        "item" : "septiembre",
+        "count" : "28207"
+      }, {
+        "item" : "octubre",
+        "count" : "15044"
+      }, {
+        "item" : "noviembre",
+        "count" : "13510"
+      }, {
+        "item" : "diciembre",
+        "count" : "10480"
+      } ],
+      "smallest" : "abril",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165409,
+    "name" : "Dia del hecho",
+    "dataTypeName" : "text",
+    "description" : "Dia de la semana en la que ocurrió el hecho.",
+    "fieldName" : "dia_del_hecho",
+    "position" : 18,
+    "renderTypeName" : "text",
+    "tableColumnId" : 132849945,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "viernes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "domingo",
+        "count" : "62819"
+      }, {
+        "item" : "lunes",
+        "count" : "47007"
+      }, {
+        "item" : "sábado",
+        "count" : "46417"
+      }, {
+        "item" : "miércoles",
+        "count" : "41920"
+      }, {
+        "item" : "martes",
+        "count" : "41780"
+      }, {
+        "item" : "jueves",
+        "count" : "41539"
+      }, {
+        "item" : "viernes",
+        "count" : "40353"
+      } ],
+      "smallest" : "domingo",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165410,
+    "name" : "Rango de Hora del Hecho X 3 Horas",
+    "dataTypeName" : "text",
+    "description" : "Intervalo de tiempo o categoría cronológica, en el cual se establece que sucedieron los hechos.",
+    "fieldName" : "rango_de_hora_del_hecho_x_3_horas",
+    "position" : 19,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719108,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Sin información",
+      "null" : "0",
+      "top" : [ {
+        "item" : "(18:00 a 20:59)",
+        "count" : "53700"
+      }, {
+        "item" : "(15:00 a 17:59)",
+        "count" : "45805"
+      }, {
+        "item" : "(21:00 a 23:59)",
+        "count" : "40961"
+      }, {
+        "item" : "(12:00 a 14:59)",
+        "count" : "40227"
+      }, {
+        "item" : "(09:00 a 11:59)",
+        "count" : "37648"
+      }, {
+        "item" : "Sin información",
+        "count" : "30195"
+      }, {
+        "item" : "(06:00 a 08:59)",
+        "count" : "29453"
+      }, {
+        "item" : "(00:00 a 02:59)",
+        "count" : "25234"
+      }, {
+        "item" : "(03:00 a 05:59)",
+        "count" : "18612"
+      } ],
+      "smallest" : "(00:00 a 02:59)",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165411,
+    "name" : "Código Dane Municipio",
+    "dataTypeName" : "text",
+    "description" : "División Político Administrativa (DIVIPOLA). Es una codificación estándar, numérica, que identifica a las entidades territoriales dándole a cada municipio, una identidad única, inconfundible y homogénea.",
+    "fieldName" : "codigo_dane_municipio",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719107,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "999",
+      "null" : "0",
+      "top" : [ {
+        "item" : "11001",
+        "count" : "73046"
+      }, {
+        "item" : "5001",
+        "count" : "17056"
+      }, {
+        "item" : "76001",
+        "count" : "12843"
+      }, {
+        "item" : "8001",
+        "count" : "8744"
+      }, {
+        "item" : "25754",
+        "count" : "7345"
+      }, {
+        "item" : "73001",
+        "count" : "7190"
+      }, {
+        "item" : "50001",
+        "count" : "6290"
+      }, {
+        "item" : "13001",
+        "count" : "5870"
+      }, {
+        "item" : "54001",
+        "count" : "5587"
+      }, {
+        "item" : "68001",
+        "count" : "5446"
+      }, {
+        "item" : "52001",
+        "count" : "4603"
+      }, {
+        "item" : "20001",
+        "count" : "4062"
+      }, {
+        "item" : "41001",
+        "count" : "4061"
+      }, {
+        "item" : "47001",
+        "count" : "3876"
+      }, {
+        "item" : "66001",
+        "count" : "3830"
+      }, {
+        "item" : "85001",
+        "count" : "3207"
+      }, {
+        "item" : "17001",
+        "count" : "2800"
+      }, {
+        "item" : "15001",
+        "count" : "2752"
+      }, {
+        "item" : "19001",
+        "count" : "2732"
+      }, {
+        "item" : "8758",
+        "count" : "2645"
+      } ],
+      "smallest" : "11001",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165412,
+    "name" : "Municipio del hecho DANE",
+    "dataTypeName" : "text",
+    "description" : "Entidad territorial fundamental de la división político-administrativa del Estado colombiano, donde ocurrieron los hechos. También corresponde a la ciudad, distrito, municipio, pueblo o sitio específico, donde ocurrieron los hechos. Fuera de Colombia: entidad territorial que se establece por división política-administrativa de un estado federal donde ocurrieron los hechos (esto de acuerdo a clasificación internacional).",
+    "fieldName" : "municipio_del_hecho_dane",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 132849943,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Zona Bananera",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Bogotá, D.C.",
+        "count" : "73046"
+      }, {
+        "item" : "Medellín",
+        "count" : "17056"
+      }, {
+        "item" : "Barranquilla",
+        "count" : "8744"
+      }, {
+        "item" : "Cali",
+        "count" : "7982"
+      }, {
+        "item" : "Soacha",
+        "count" : "7345"
+      }, {
+        "item" : "Ibagué",
+        "count" : "7190"
+      }, {
+        "item" : "Villavicencio",
+        "count" : "6290"
+      }, {
+        "item" : "Cartagena de Indias",
+        "count" : "5870"
+      }, {
+        "item" : "Bucaramanga",
+        "count" : "5446"
+      }, {
+        "item" : "Santiago de Cali",
+        "count" : "4861"
+      }, {
+        "item" : "Pasto",
+        "count" : "4603"
+      }, {
+        "item" : "Valledupar",
+        "count" : "4062"
+      }, {
+        "item" : "Neiva",
+        "count" : "4061"
+      }, {
+        "item" : "Santa Marta",
+        "count" : "3876"
+      }, {
+        "item" : "Pereira",
+        "count" : "3830"
+      }, {
+        "item" : "Yopal",
+        "count" : "3207"
+      }, {
+        "item" : "Cúcuta",
+        "count" : "3120"
+      }, {
+        "item" : "Manizales",
+        "count" : "2800"
+      }, {
+        "item" : "Tunja",
+        "count" : "2752"
+      }, {
+        "item" : "Popayán",
+        "count" : "2732"
+      } ],
+      "smallest" : "Abejorral",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165413,
+    "name" : "Departamento del hecho DANE",
+    "dataTypeName" : "text",
+    "description" : "Para Colombia: Entidad territorial de primer nivel de la división político-administrativa del Estado que agrupa municipios y áreas no municipalizadas (departamento), donde ocurrieron los hechos. Fuera de Colombia: entidad territorial que se establece por división política-administrativa del país donde ocurrieron los hechos (esto de acuerdo a clasificación internacional).",
+    "fieldName" : "departamento_del_hecho_dane",
+    "position" : 22,
+    "renderTypeName" : "text",
+    "tableColumnId" : 132849944,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Vichada",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Bogotá, D.C.",
+        "count" : "73046"
+      }, {
+        "item" : "Antioquia",
+        "count" : "33263"
+      }, {
+        "item" : "Cundinamarca",
+        "count" : "29323"
+      }, {
+        "item" : "Valle del Cauca",
+        "count" : "24253"
+      }, {
+        "item" : "Santander",
+        "count" : "15637"
+      }, {
+        "item" : "Tolima",
+        "count" : "15372"
+      }, {
+        "item" : "Atlántico",
+        "count" : "14140"
+      }, {
+        "item" : "Boyacá",
+        "count" : "10512"
+      }, {
+        "item" : "Meta",
+        "count" : "9495"
+      }, {
+        "item" : "Norte de Santander",
+        "count" : "9006"
+      }, {
+        "item" : "Bolívar",
+        "count" : "8658"
+      }, {
+        "item" : "Huila",
+        "count" : "8653"
+      }, {
+        "item" : "Nariño",
+        "count" : "7527"
+      }, {
+        "item" : "Cesar",
+        "count" : "6788"
+      }, {
+        "item" : "Casanare",
+        "count" : "6267"
+      }, {
+        "item" : "Magdalena",
+        "count" : "6200"
+      }, {
+        "item" : "Cauca",
+        "count" : "6084"
+      }, {
+        "item" : "Risaralda",
+        "count" : "6039"
+      }, {
+        "item" : "Caldas",
+        "count" : "5178"
+      }, {
+        "item" : "Córdoba",
+        "count" : "4329"
+      } ],
+      "smallest" : "Amazonas",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165414,
+    "name" : "Código Dane Departamento",
+    "dataTypeName" : "text",
+    "description" : "División Político Administrativa (DIVIPOLA). Es una codificación estándar, numérica, que identifica a las entidades territoriales dándole a cada departamento, una identidad única, inconfundible y homogénea.",
+    "fieldName" : "codigo_dane_departamento",
+    "position" : 23,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719106,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "999",
+      "null" : "0",
+      "top" : [ {
+        "item" : "11",
+        "count" : "73046"
+      }, {
+        "item" : "5",
+        "count" : "33263"
+      }, {
+        "item" : "25",
+        "count" : "29323"
+      }, {
+        "item" : "76",
+        "count" : "24253"
+      }, {
+        "item" : "68",
+        "count" : "15637"
+      }, {
+        "item" : "73",
+        "count" : "15372"
+      }, {
+        "item" : "8",
+        "count" : "14140"
+      }, {
+        "item" : "15",
+        "count" : "10512"
+      }, {
+        "item" : "50",
+        "count" : "9495"
+      }, {
+        "item" : "54",
+        "count" : "9006"
+      }, {
+        "item" : "13",
+        "count" : "8658"
+      }, {
+        "item" : "41",
+        "count" : "8653"
+      }, {
+        "item" : "52",
+        "count" : "7527"
+      }, {
+        "item" : "20",
+        "count" : "6788"
+      }, {
+        "item" : "85",
+        "count" : "6267"
+      }, {
+        "item" : "47",
+        "count" : "6200"
+      }, {
+        "item" : "19",
+        "count" : "6084"
+      }, {
+        "item" : "66",
+        "count" : "6039"
+      }, {
+        "item" : "17",
+        "count" : "5178"
+      }, {
+        "item" : "23",
+        "count" : "4329"
+      } ],
+      "smallest" : "11",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165415,
+    "name" : "Localidad del Hecho",
+    "dataTypeName" : "text",
+    "description" : "Localidad / Comuna: se denomina Localidad o Comuna a una unidad administrativa de una ciudad media o principal del país que agrupa sectores o barrios determinados. El término localidad se emplea en las ciudades que corresponden a Distritos Especiales como Bogotá y Cartagena, para el resto de las ciudades se emplea el término comuna. En este caso hace alusión a un lugar específico de una ciudad donde ocurrieron los hechos.",
+    "fieldName" : "localidad_del_hecho",
+    "position" : 24,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719105,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Usme",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Sin Información",
+        "count" : "154009"
+      }, {
+        "item" : "Sin información",
+        "count" : "110241"
+      }, {
+        "item" : "Kennedy",
+        "count" : "8253"
+      }, {
+        "item" : "Ciudad Bolívar",
+        "count" : "6505"
+      }, {
+        "item" : "Bosa",
+        "count" : "6227"
+      }, {
+        "item" : "Suba",
+        "count" : "5519"
+      }, {
+        "item" : "Engativá",
+        "count" : "5109"
+      }, {
+        "item" : "San Cristóbal",
+        "count" : "3839"
+      }, {
+        "item" : "Usme",
+        "count" : "3272"
+      }, {
+        "item" : "Rafael Uribe Uribe",
+        "count" : "2833"
+      }, {
+        "item" : "Usaquén",
+        "count" : "2355"
+      }, {
+        "item" : "Fontibón",
+        "count" : "2351"
+      }, {
+        "item" : "Puente Aranda",
+        "count" : "2087"
+      }, {
+        "item" : "Tunjuelito",
+        "count" : "1391"
+      }, {
+        "item" : "Santafé",
+        "count" : "1280"
+      }, {
+        "item" : "Chapinero",
+        "count" : "1182"
+      }, {
+        "item" : "Mártires",
+        "count" : "1142"
+      }, {
+        "item" : "Barrios Unidos",
+        "count" : "1124"
+      }, {
+        "item" : "Teusaquillo",
+        "count" : "1097"
+      }, {
+        "item" : "Los Mártires",
+        "count" : "800"
+      } ],
+      "smallest" : "Antonio Nariño",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165416,
+    "name" : "Zona del Hecho",
+    "dataTypeName" : "text",
+    "description" : "Clasificación del territorio que diferencia los espacios comprendidos dentro del casco urbano de un municipio y los centros poblados (zona urbana), de los que están fuera de él (zona rural). Explícitamente se refiere a la zona donde se presentaron los hechos.",
+    "fieldName" : "zona_del_hecho",
+    "position" : 25,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719104,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Sin información",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Cabecera municipal",
+        "count" : "226143"
+      }, {
+        "item" : "Sin información",
+        "count" : "49663"
+      }, {
+        "item" : "Parte rural (vereda y campo)",
+        "count" : "30462"
+      }, {
+        "item" : "Centro poblado(corregimiento, inspección de policía y caserío)",
+        "count" : "15567"
+      } ],
+      "smallest" : "Cabecera municipal",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165417,
+    "name" : "Escenario del Hecho",
+    "dataTypeName" : "text",
+    "description" : "Clasificación del lugar donde ocurrieron los hechos.",
+    "fieldName" : "escenario_del_hecho",
+    "position" : 26,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719103,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Zonas de actividades agropecuarias",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Vivienda",
+        "count" : "120992"
+      }, {
+        "item" : "Calle (autopista, avenida, dentro de la ciudad)",
+        "count" : "107129"
+      }, {
+        "item" : "Vía pública",
+        "count" : "23827"
+      }, {
+        "item" : "Sin información",
+        "count" : "11891"
+      }, {
+        "item" : "Carretera (fuera de la ciudad)",
+        "count" : "11739"
+      }, {
+        "item" : "Establecimiento comercial (tienda, centro comercial, almacen)",
+        "count" : "9021"
+      }, {
+        "item" : "Lugares de esparcimiento con expendio de alcohol",
+        "count" : "6196"
+      }, {
+        "item" : "Centros educativos",
+        "count" : "4683"
+      }, {
+        "item" : "Lugar de trabajo",
+        "count" : "4193"
+      }, {
+        "item" : "Centros de reclusión",
+        "count" : "3713"
+      }, {
+        "item" : "Áreas deportivas y/o recreativas",
+        "count" : "3064"
+      }, {
+        "item" : "Finca, granja, hacienda",
+        "count" : "2123"
+      }, {
+        "item" : "Espacios terrestres al aire libre (bosque, potrero, montaña, playa, etc.)",
+        "count" : "1880"
+      }, {
+        "item" : "Lugares de hospedaje (hoteles, campamentos y otros tipos de hospedaje no permanente, moteles, etc.)",
+        "count" : "1801"
+      }, {
+        "item" : "Vehículo servicio público",
+        "count" : "1620"
+      }, {
+        "item" : "Guarniciones militares y/o de policía",
+        "count" : "1183"
+      }, {
+        "item" : "Terminales de pasajeros",
+        "count" : "1168"
+      }, {
+        "item" : "Centro de atención médica (hospital, clínica, consultorio, etc.)",
+        "count" : "1000"
+      }, {
+        "item" : "Establecimientos de expendio de comidas (restaurantes, asaderos, salsamentarias, etc.)",
+        "count" : "825"
+      }, {
+        "item" : "Parqueaderos, estacionamientos",
+        "count" : "689"
+      } ],
+      "smallest" : "Ambulancia - transporte sanitario",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165418,
+    "name" : "Actividad Durante el Hecho",
+    "dataTypeName" : "text",
+    "description" : "Clasificación de las tareas u operaciones que se encontraba realizando la persona al momento de la lesión.",
+    "fieldName" : "actividad_durante_el_hecho",
+    "position" : 27,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719102,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Sin información",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Actividades de desplazamiento de un lugar a otro",
+        "count" : "152989"
+      }, {
+        "item" : "Actividades vitales o relacionadas con el cuidado personal",
+        "count" : "72905"
+      }, {
+        "item" : "Actividades de trabajo doméstico no pagado para el uso del propio hogar",
+        "count" : "30172"
+      }, {
+        "item" : "Actividades relacionadas con el trabajo remunerado",
+        "count" : "17560"
+      }, {
+        "item" : "Actividades relacionadas con la asistencia a eventos culturales, de entretenimiento y/o deportivos",
+        "count" : "15269"
+      }, {
+        "item" : "Sin información",
+        "count" : "9629"
+      }, {
+        "item" : "Actividades ilícitas o delictivas",
+        "count" : "7214"
+      }, {
+        "item" : "Actividades relacionadas con el cuidado no pagado de miembros del hogar",
+        "count" : "5003"
+      }, {
+        "item" : "Actividades de tiempo libre",
+        "count" : "4304"
+      }, {
+        "item" : "Actividades relacionadas con el estudio y el aprendizaje",
+        "count" : "3658"
+      }, {
+        "item" : "Durante una retención legal (preso detenido)",
+        "count" : "2178"
+      }, {
+        "item" : "Actividades relacionadas con los deportes y el ejercicio físico",
+        "count" : "665"
+      }, {
+        "item" : "Durante una retención ilegal (secuestro)",
+        "count" : "99"
+      }, {
+        "item" : "Actividades relacionadas con manifestaciones públicas (marchas, protestas, etc.)",
+        "count" : "87"
+      }, {
+        "item" : "Actividades relacionadas con enfrentamientos armados",
+        "count" : "85"
+      }, {
+        "item" : "Misión humanitaria, médica y/o sanitaria",
+        "count" : "18"
+      } ],
+      "smallest" : "Actividades de desplazamiento de un lugar a otro",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165419,
+    "name" : "Circunstancia del Hecho",
+    "dataTypeName" : "text",
+    "description" : "Establece una relación entre la víctima y la situación del entorno en el momento de los hechos. Dicha relación con el entorno está determinada fundamentalmente por la posibilidad de reconocer la presencia o ausencia de intervención humana. No aplica para los contextos de Violencia Intrafamiliar.",
+    "fieldName" : "circunstancia_del_hecho",
+    "position" : 28,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719101,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Violencia sociopolítica",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Riña",
+        "count" : "59600"
+      }, {
+        "item" : "Intolerancia",
+        "count" : "51391"
+      }, {
+        "item" : "Abuso sexual",
+        "count" : "25016"
+      }, {
+        "item" : "Violencia de pareja",
+        "count" : "20389"
+      }, {
+        "item" : "Celos",
+        "count" : "17575"
+      }, {
+        "item" : "Desobedecer señales de tránsito",
+        "count" : "15350"
+      }, {
+        "item" : "Sin información",
+        "count" : "15195"
+      }, {
+        "item" : "Embriaguez (alcohólica y no alcohólica)",
+        "count" : "11777"
+      }, {
+        "item" : "Conflicto familiar",
+        "count" : "10796"
+      }, {
+        "item" : "Hurto",
+        "count" : "9616"
+      }, {
+        "item" : "Exceso de velocidad",
+        "count" : "8026"
+      }, {
+        "item" : "Violencia entre otros familiares",
+        "count" : "7700"
+      }, {
+        "item" : "Retención legal",
+        "count" : "5662"
+      }, {
+        "item" : "Amenaza o intimidación",
+        "count" : "5381"
+      }, {
+        "item" : "Violencia a niños, niñas y adolescentes",
+        "count" : "4947"
+      }, {
+        "item" : "Abuso de autoridad",
+        "count" : "3563"
+      }, {
+        "item" : "Acceso carnal violento",
+        "count" : "3348"
+      }, {
+        "item" : "Cruzar sin observar",
+        "count" : "3344"
+      }, {
+        "item" : "Adelantar cerrando",
+        "count" : "2768"
+      }, {
+        "item" : "Intervención legal",
+        "count" : "2430"
+      } ],
+      "smallest" : "Abandono",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165420,
+    "name" : "Contexto de Violencia",
+    "dataTypeName" : "text",
+    "description" : "Se refiere al contexto de violencia no fatal en la cual se produce la lesión o agresión (violencia interpersonal, presunto delito sexual, violencia intrafamiliar, lesiones por eventos de transporte, lesiones accidentales).",
+    "fieldName" : "contexto_de_violencia",
+    "position" : 29,
+    "renderTypeName" : "text",
+    "tableColumnId" : 132849942,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "8 Lesiones Accidentales",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1 Lesiones no Fatales por Violencia Interpersonal",
+        "count" : "134280"
+      }, {
+        "item" : "6 Lesiones no Fatales por Violencia de Pareja",
+        "count" : "66387"
+      }, {
+        "item" : "7 Lesiones por Eventos de Transporte",
+        "count" : "46955"
+      }, {
+        "item" : "2 Exámenes Medicolegales por Presunto Delito Sexual",
+        "count" : "35270"
+      }, {
+        "item" : "4 Lesiones no Fatales por Violencia entre otros Familiares",
+        "count" : "17692"
+      }, {
+        "item" : "3 Lesiones no Fatales contra Niños, Niñas y Adolescentes por Violencia Intrafamiliar",
+        "count" : "13065"
+      }, {
+        "item" : "5 Lesiones no Fatales contra el Adulto Mayor por Violencia Intrafamiliar",
+        "count" : "5085"
+      }, {
+        "item" : "8 Lesiones Accidentales",
+        "count" : "3101"
+      } ],
+      "smallest" : "1 Lesiones no Fatales por Violencia Interpersonal",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165421,
+    "name" : "Mecanismo Causal",
+    "dataTypeName" : "text",
+    "description" : "Corresponde a la clasificación de los tipos de mecanismos fisiopatológicos que conllevaron a la lesión de la persona. Se clasifican los casos de lesiones de acuerdo a la causa principal que la originó, pueden ser por algún tipo de trauma o lesión externa. Las lesiones que la o el perito médico evalúa en el cuerpo de la persona examinada son producidas por la acción de diferentes agentes traumáticos. De la forma como estos agentes traumáticos sean utilizados y de las características del área afectada, dependerán los diferentes mecanismos de lesión, que a su vez tendrán una representación anatomopatológica.  Nota: No aplica para el contexto de violencia: Presunto Delito Sexual.",
+    "fieldName" : "mecanismo_causal",
+    "position" : 30,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719100,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Tóxico",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Contundente",
+        "count" : "107581"
+      }, {
+        "item" : "Mecanismo múltiple",
+        "count" : "79058"
+      }, {
+        "item" : "Por determinar",
+        "count" : "50900"
+      }, {
+        "item" : "No aplica",
+        "count" : "35270"
+      }, {
+        "item" : "Corto contundente",
+        "count" : "13345"
+      }, {
+        "item" : "Corto punzante",
+        "count" : "11766"
+      }, {
+        "item" : "Abrasivo",
+        "count" : "10210"
+      }, {
+        "item" : "Cortante",
+        "count" : "5767"
+      }, {
+        "item" : "Proyectil de arma de fuego",
+        "count" : "5270"
+      }, {
+        "item" : "Biodinámico",
+        "count" : "919"
+      }, {
+        "item" : "Térmico",
+        "count" : "463"
+      }, {
+        "item" : "Agentes y mecanismo explosivo",
+        "count" : "390"
+      }, {
+        "item" : "Punzante",
+        "count" : "364"
+      }, {
+        "item" : "Agente químico irritante",
+        "count" : "165"
+      }, {
+        "item" : "Eléctrico",
+        "count" : "98"
+      }, {
+        "item" : "Generadores de asfixia",
+        "count" : "78"
+      }, {
+        "item" : "Agentes y mecanismos biológicos",
+        "count" : "66"
+      }, {
+        "item" : "Tóxico",
+        "count" : "65"
+      }, {
+        "item" : "Agente químico tóxico",
+        "count" : "33"
+      }, {
+        "item" : "Agente químico corrosivo",
+        "count" : "27"
+      } ],
+      "smallest" : "Abrasivo",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165422,
+    "name" : "Diagnostico Topográfico de la Lesión",
+    "dataTypeName" : "text",
+    "description" : "Zona anatómica general establecida por la valoración médico legal, donde se produjo la lesión. Nota: No aplica para el contexto de violencia: Presunto Delito Sexual. La presente variable no la captura el usuario de los sistemas de información, es la agrupación de la variable Región anatómica, realizada por el GCRNV.",
+    "fieldName" : "diagnostico_topografico_de_la_lesion",
+    "position" : 31,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719099,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Trauma facial",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Politraumatismo",
+        "count" : "159161"
+      }, {
+        "item" : "Por determinar",
+        "count" : "63145"
+      }, {
+        "item" : "No aplica",
+        "count" : "35270"
+      }, {
+        "item" : "Trauma de miembros",
+        "count" : "26161"
+      }, {
+        "item" : "Trauma facial",
+        "count" : "21077"
+      }, {
+        "item" : "Piel y faneras",
+        "count" : "6949"
+      }, {
+        "item" : "Trauma de tórax",
+        "count" : "3959"
+      }, {
+        "item" : "Trauma craneano",
+        "count" : "3452"
+      }, {
+        "item" : "Trauma de cuello",
+        "count" : "1509"
+      }, {
+        "item" : "Trauma de abdomen",
+        "count" : "708"
+      }, {
+        "item" : "Trauma área pélvica",
+        "count" : "444"
+      } ],
+      "smallest" : "No aplica",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165423,
+    "name" : "Sexo del Presunto Agresor",
+    "dataTypeName" : "text",
+    "description" : "Se refiere a la variable biológica que clasifica a la población en hombres y mujeres. En este caso específico hace referencia al sexo de la víctima, contenido en el documento de identificación. Desde la perspectiva biológica, el sexo se refiere a las características genéticas, endocrinas y morfológicas del cuerpo. ",
+    "fieldName" : "sexo_del_presunto_agresor",
+    "position" : 32,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719098,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Transgénero",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Hombre",
+        "count" : "202998"
+      }, {
+        "item" : "Mujer",
+        "count" : "51750"
+      }, {
+        "item" : "No aplica",
+        "count" : "50056"
+      }, {
+        "item" : "Sin información",
+        "count" : "9322"
+      }, {
+        "item" : "Indeterminado",
+        "count" : "5524"
+      }, {
+        "item" : "No sabe",
+        "count" : "1704"
+      }, {
+        "item" : "Intersexual",
+        "count" : "308"
+      }, {
+        "item" : "Transgénero",
+        "count" : "146"
+      }, {
+        "item" : "No Binario",
+        "count" : "27"
+      } ],
+      "smallest" : "Hombre",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165424,
+    "name" : "Presunto Agresor",
+    "dataTypeName" : "text",
+    "description" : "Caracterización de la persona que se presume, o se sabe, ha sido el causante de la lesión. Dicha caracterización se establece en función de la relación existente entre la persona agredida y la persona agresora, de acuerdo con los grados de cercanía entre ellos; va desde los lazos de consanguinidad, hasta el desconocimiento absoluto de la persona agresora por parte de la víctima. Nota: no aplica para los contextos de violencia: Lesiones por Eventos de Transporte y Lesiones Accidentales.",
+    "fieldName" : "presunto_agresor",
+    "position" : 33,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719097,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Yerno",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No aplica",
+        "count" : "50056"
+      }, {
+        "item" : "Sin información",
+        "count" : "45677"
+      }, {
+        "item" : "Conocido sin ningún trato",
+        "count" : "40036"
+      }, {
+        "item" : "Ex compañero(a) permanente",
+        "count" : "29229"
+      }, {
+        "item" : "Compañero(a) permanente",
+        "count" : "22759"
+      }, {
+        "item" : "Vecino",
+        "count" : "19861"
+      }, {
+        "item" : "Agresor desconocido",
+        "count" : "12666"
+      }, {
+        "item" : "Policía",
+        "count" : "10083"
+      }, {
+        "item" : "Padre",
+        "count" : "7890"
+      }, {
+        "item" : "Amigo(a)",
+        "count" : "6963"
+      }, {
+        "item" : "Hermano(a)",
+        "count" : "6546"
+      }, {
+        "item" : "Ex novio(a)",
+        "count" : "6192"
+      }, {
+        "item" : "Padrastro",
+        "count" : "5847"
+      }, {
+        "item" : "Esposo(a)",
+        "count" : "5566"
+      }, {
+        "item" : "Madre",
+        "count" : "5347"
+      }, {
+        "item" : "Hijo(a)",
+        "count" : "4756"
+      }, {
+        "item" : "Novio(a)",
+        "count" : "4297"
+      }, {
+        "item" : "Otros familiares civiles o consanguíneos",
+        "count" : "4101"
+      }, {
+        "item" : "Tío(a)",
+        "count" : "3689"
+      }, {
+        "item" : "Compañero(a) de estudio",
+        "count" : "3490"
+      } ],
+      "smallest" : "Abuelo(a)",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165432,
+    "name" : "Factor Desencadenante de la Agresión",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "factor_desencadenante_de_la_agresi_n",
+    "position" : 34,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156331244,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Sin información",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Sin información",
+        "count" : "187225"
+      }, {
+        "item" : "Sin Información",
+        "count" : "134610"
+      } ],
+      "smallest" : "Abandono",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165425,
+    "name" : "Condición de la Víctima",
+    "dataTypeName" : "text",
+    "description" : "Clasificación del rol de la víctima según la forma del desplazamiento en el momento del evento de transporte. Aplica para el contexto de Lesiones por Eventos de Transporte.",
+    "fieldName" : "condicion_de_la_victima",
+    "position" : 35,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719096,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Peatón",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No aplica",
+        "count" : "274880"
+      }, {
+        "item" : "Conductor",
+        "count" : "28576"
+      }, {
+        "item" : "Pasajero",
+        "count" : "11000"
+      }, {
+        "item" : "Peatón",
+        "count" : "7378"
+      }, {
+        "item" : "Sin información",
+        "count" : "1"
+      } ],
+      "smallest" : "Conductor",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165426,
+    "name" : "Medio de Desplazamiento o Transporte",
+    "dataTypeName" : "text",
+    "description" : "Medio de desplazamiento utilizado por la víctima en el momento del evento de transporte. No aplica para el Peatón.",
+    "fieldName" : "medio_de_desplazamiento_o_transporte",
+    "position" : 36,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719095,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Volqueta",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No aplica",
+        "count" : "282258"
+      }, {
+        "item" : "Motocicleta",
+        "count" : "30074"
+      }, {
+        "item" : "Automóvil",
+        "count" : "2965"
+      }, {
+        "item" : "Bicicleta",
+        "count" : "2599"
+      }, {
+        "item" : "Bus",
+        "count" : "1484"
+      }, {
+        "item" : "Buseta",
+        "count" : "722"
+      }, {
+        "item" : "Camioneta",
+        "count" : "637"
+      }, {
+        "item" : "Camión - Furgón",
+        "count" : "222"
+      }, {
+        "item" : "Motocarro",
+        "count" : "183"
+      }, {
+        "item" : "Campero",
+        "count" : "107"
+      }, {
+        "item" : "Patineta eléctrica",
+        "count" : "100"
+      }, {
+        "item" : "Articulado (transporte masivo)",
+        "count" : "81"
+      }, {
+        "item" : "Sin información",
+        "count" : "68"
+      }, {
+        "item" : "Tractocamión",
+        "count" : "56"
+      }, {
+        "item" : "Mototriciclo",
+        "count" : "56"
+      }, {
+        "item" : "Ambulancia",
+        "count" : "55"
+      }, {
+        "item" : "Microbus",
+        "count" : "44"
+      }, {
+        "item" : "Motociclo",
+        "count" : "36"
+      }, {
+        "item" : "Volqueta",
+        "count" : "18"
+      }, {
+        "item" : "Tracción animal",
+        "count" : "18"
+      } ],
+      "smallest" : "Ambulancia",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165427,
+    "name" : "Servicio del Vehículo",
+    "dataTypeName" : "text",
+    "description" : "Tipo de servicio que presta el medio de desplazamiento en el que se movilizaba la víctima al momento del evento de transporte. No aplica para el Peatón.",
+    "fieldName" : "servicio_del_vehiculo",
+    "position" : 37,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719094,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Sin información",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No aplica",
+        "count" : "284977"
+      }, {
+        "item" : "Particular",
+        "count" : "33085"
+      }, {
+        "item" : "Público",
+        "count" : "2873"
+      }, {
+        "item" : "Sin información",
+        "count" : "468"
+      }, {
+        "item" : "Oficial",
+        "count" : "432"
+      } ],
+      "smallest" : "No aplica",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165428,
+    "name" : "Clase o Tipo de Accidente",
+    "dataTypeName" : "text",
+    "description" : "Es cualquier tipo de evento que involucra a un medio diseñado fundamentalmente para llevar personas o bienes de un lugar a otro, o usado primordialmente para ese fin en el momento del evento.",
+    "fieldName" : "clase_o_tipo_de_accidente",
+    "position" : 38,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719093,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Volcamiento",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No aplica",
+        "count" : "274880"
+      }, {
+        "item" : "Choque",
+        "count" : "36306"
+      }, {
+        "item" : "Atropello",
+        "count" : "7378"
+      }, {
+        "item" : "Volcamiento",
+        "count" : "1491"
+      }, {
+        "item" : "Caída del ocupante",
+        "count" : "1071"
+      }, {
+        "item" : "Lesión dentro de vehículo",
+        "count" : "563"
+      }, {
+        "item" : "Caída del vehículo a un precipicio",
+        "count" : "130"
+      }, {
+        "item" : "Hundimiento",
+        "count" : "6"
+      }, {
+        "item" : "Incendio",
+        "count" : "4"
+      }, {
+        "item" : "Sin información",
+        "count" : "3"
+      }, {
+        "item" : "Caída de aeronave",
+        "count" : "2"
+      }, {
+        "item" : "Explosión",
+        "count" : "1"
+      } ],
+      "smallest" : "Aterrizaje forzoso",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165429,
+    "name" : "Objeto de Colisión",
+    "dataTypeName" : "text",
+    "description" : "Objeto contra el cual choca el medio de desplazamiento en el que se transportaba la víctima al momento del evento. Para los casos en los cuales la víctima es un peatón, el “objeto de colisión” será el tipo de vehículo causante de la lesión.",
+    "fieldName" : "objeto_de_colision",
+    "position" : 39,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719092,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Volqueta",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No aplica",
+        "count" : "278148"
+      }, {
+        "item" : "Automóvil",
+        "count" : "15353"
+      }, {
+        "item" : "Motocicleta",
+        "count" : "13672"
+      }, {
+        "item" : "Camioneta",
+        "count" : "5173"
+      }, {
+        "item" : "Camión - Furgón",
+        "count" : "2443"
+      }, {
+        "item" : "Bus",
+        "count" : "1467"
+      }, {
+        "item" : "Tractocamión",
+        "count" : "1099"
+      }, {
+        "item" : "Buseta",
+        "count" : "1060"
+      }, {
+        "item" : "Objeto fijo",
+        "count" : "817"
+      }, {
+        "item" : "Sin información",
+        "count" : "461"
+      }, {
+        "item" : "Volqueta",
+        "count" : "353"
+      }, {
+        "item" : "Semoviente",
+        "count" : "328"
+      }, {
+        "item" : "Bicicleta",
+        "count" : "308"
+      }, {
+        "item" : "Motocarro",
+        "count" : "226"
+      }, {
+        "item" : "Ambulancia",
+        "count" : "214"
+      }, {
+        "item" : "Campero",
+        "count" : "198"
+      }, {
+        "item" : "Animal en vía",
+        "count" : "117"
+      }, {
+        "item" : "Microbus",
+        "count" : "54"
+      }, {
+        "item" : "Microbús",
+        "count" : "43"
+      }, {
+        "item" : "Remolque",
+        "count" : "42"
+      } ],
+      "smallest" : "Ambulancia",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165430,
+    "name" : "Servicio del Objeto de Colisión",
+    "dataTypeName" : "text",
+    "description" : "Tipo de servicio que presta el objeto de colisión contra el que choca el medio de desplazamiento en el que se movilizaba la víctima al momento del evento de transporte. ",
+    "fieldName" : "servicio_del_objeto_de_colision",
+    "position" : 40,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719091,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Sin información",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No aplica",
+        "count" : "279781"
+      }, {
+        "item" : "Particular",
+        "count" : "33138"
+      }, {
+        "item" : "Público",
+        "count" : "6560"
+      }, {
+        "item" : "Sin información",
+        "count" : "1781"
+      }, {
+        "item" : "Oficial",
+        "count" : "485"
+      }, {
+        "item" : "No reportado",
+        "count" : "83"
+      }, {
+        "item" : "Diplomático o consular",
+        "count" : "7"
+      } ],
+      "smallest" : "Diplomático o consular",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165431,
+    "name" : "Días de Incapacidad Medicolegal",
+    "dataTypeName" : "text",
+    "description" : "Es el parámetro forense en Colombia basado en el tiempo en días que toma la reparación de las lesiones, en el marco de un proceso judicial por lesiones no fatales. Ante la variabilidad de los tiempos de reparación del mismo tipo de lesiones, en días, semanas o meses, se hace necesario realizar abordajes individualizados para establecer los tiempos de reparación de estas. Nota: No aplica para el contexto de violencia correspondiente a Presunto Delito Sexual.",
+    "fieldName" : "dias_de_incapacidad_medicolegal",
+    "position" : 41,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155719090,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Sin días de incapacidad",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1 a 30",
+        "count" : "195075"
+      }, {
+        "item" : "Sin días de incapacidad",
+        "count" : "53853"
+      }, {
+        "item" : "No aplica",
+        "count" : "35270"
+      }, {
+        "item" : "31 a 90",
+        "count" : "33005"
+      }, {
+        "item" : "Más de 90",
+        "count" : "4632"
+      } ],
+      "smallest" : "1 a 30",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  }, {
+    "id" : 604165433,
+    "name" : "Pueblo Indígena",
+    "dataTypeName" : "text",
+    "description" : "Grupo de familias de ascendencia amerindia que tiene conciencia de su identidad y conserva valores, rasgos, usos y costumbres de su cultura, así como las formas de gobierno, gestión, control social o sistemas normativos propios que lo distinguen de otros grupos étnicos",
+    "fieldName" : "pueblo_indigena",
+    "position" : 42,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156331245,
+    "cachedContents" : {
+      "non_null" : "290281",
+      "largest" : "Yurutí",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Sin información",
+        "count" : "184415"
+      }, {
+        "item" : "No Diligenciado",
+        "count" : "132566"
+      }, {
+        "item" : "Wayuu",
+        "count" : "660"
+      }, {
+        "item" : "Nasa - Páez",
+        "count" : "589"
+      }, {
+        "item" : "Pasto",
+        "count" : "518"
+      }, {
+        "item" : "Coyaima-Natagaima",
+        "count" : "202"
+      }, {
+        "item" : "Tikuna",
+        "count" : "199"
+      }, {
+        "item" : "Embera-Chamí",
+        "count" : "198"
+      }, {
+        "item" : "Inga",
+        "count" : "190"
+      }, {
+        "item" : "Senú",
+        "count" : "173"
+      }, {
+        "item" : "Kankuamo",
+        "count" : "125"
+      }, {
+        "item" : "Embera",
+        "count" : "125"
+      }, {
+        "item" : "Uitoto",
+        "count" : "103"
+      }, {
+        "item" : "Guambiano",
+        "count" : "99"
+      }, {
+        "item" : "Sikuani",
+        "count" : "99"
+      }, {
+        "item" : "Kubeo",
+        "count" : "91"
+      }, {
+        "item" : "Arhuaco",
+        "count" : "87"
+      }, {
+        "item" : "Embera Katío",
+        "count" : "84"
+      }, {
+        "item" : "Kamëntsá",
+        "count" : "83"
+      }, {
+        "item" : "Kurripaco",
+        "count" : "75"
+      } ],
+      "smallest" : "Achagua",
+      "count" : "290281",
+      "cardinality" : "290281"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Creative Commons Attribution | Share Alike 4.0 International",
+    "logoUrl" : "images/licenses/cc30bysa.png",
+    "termsLink" : "http://creativecommons.org/licenses/by-sa/4.0/legalcode"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Información de la Entidad" : {
+        "Municipio" : "Bogotá D.C.",
+        "Nombre de la Entidad" : "Instituto Nacional de Medicina Legal y Ciencias Forenses, Bogotá D.C.",
+        "DIVIPOLA Municipio" : "11001",
+        "Orden" : "Nacional",
+        "Sector" : "Justicia y Derecho",
+        "Área o dependencia" : "Grupo Nacional de Analítica y Gobernanza de Datos",
+        "Departamento" : "Bogotá D.C."
+      },
+      "Información de Datos" : {
+        "Cobertura Geográfica" : "Nacional",
+        "Idioma" : "Español",
+        "Frecuencia de Actualización" : "Mensual"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "yqq2-9fsj",
+    "displayName" : "Instituto Nacional de Medicina Legal y Ciencias Forenses",
+    "profileImageUrlLarge" : "/api/users/yqq2-9fsj/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/yqq2-9fsj/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/yqq2-9fsj/profile_images/TINY",
+    "screenName" : "Instituto Nacional de Medicina Legal y Ciencias Forenses",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "yqq2-9fsj",
+    "displayName" : "Instituto Nacional de Medicina Legal y Ciencias Forenses",
+    "profileImageUrlLarge" : "/api/users/yqq2-9fsj/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/yqq2-9fsj/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/yqq2-9fsj/profile_images/TINY",
+    "screenName" : "Instituto Nacional de Medicina Legal y Ciencias Forenses",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "lesiones no fatales", "medicina legal", "información preliminar", "2025", "2026" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

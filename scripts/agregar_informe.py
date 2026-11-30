@@ -284,7 +284,40 @@ def main(base, salida):
                                 "agresor_det", "escenario", "escenario_ciclo", "zona", "dia_hora", "mes",
                                 "nna517_dept", "etnia", "nacimiento", "circunstancia", "discapacidad",
                                 "sexo_banda", "agresor_banda", "sexo_banda_dept")}
-    for r in filas(os.path.join(src, "hyqu-diue.csv")):
+    # 2015–2024: cifras definitivas (hyqu-diue). 2025–2026: información preliminar de lesiones
+    # no fatales (79dd-d24f) filtrada a exámenes por presunto delito sexual; sus columnas se
+    # renombran a las del dataset definitivo.
+    prelim = {
+        "presunto_agresor": "presunto_agresor_detallado",
+        "sexo_del_presunto_agresor": "sexo_del_agresor",
+        "grupo_de_edad_de_la_victima": "grupo_de_edad_quinquenal",
+        "edad_judicial": "grupo_de_edad_judicial",
+        "pais_de_nacimiento_de_la_victima": "pais_de_nacimiento",
+        "circunstancia_del_hecho": "circunstancia_del_hecho_detallada",
+    }
+    fuentes_ml = [(os.path.join(src, "hyqu-diue.csv"), {}, None)]
+    ruta_pre = os.path.join(src, "79dd-d24f_medlegal_preliminar_delito_sexual.csv")
+    if os.path.exists(ruta_pre):
+        fuentes_ml.append((ruta_pre, prelim, 2025))
+    anios_def, mes_max_pre = set(), {}
+
+    def filas_ml():
+        for ruta, ren, desde in fuentes_ml:
+            for r in filas(ruta):
+                if ren:
+                    r = {ren.get(k, k): v for k, v in r.items()}
+                y = anio(r["a_o_del_hecho"])
+                if desde is None:
+                    anios_def.add(y)
+                elif y is None or y < desde or y in anios_def:
+                    continue
+                else:
+                    mes = n(r["mes_del_hecho"])
+                    if mes in MESES:
+                        mes_max_pre[y] = max(mes_max_pre.get(y, 0), MESES.index(mes) + 1)
+                yield r
+
+    for r in filas_ml():
         y = anio(r["a_o_del_hecho"])
         if not y:
             continue
@@ -327,8 +360,9 @@ def main(base, salida):
         c["nacimiento"][(y, "Colombia" if pn == "colombia" else "Venezuela" if pn == "venezuela" else "Sin información" if "sin" in pn else "Otro país")] += 1
         c["circunstancia"][(y, r["circunstancia_del_hecho_detallada"].strip().capitalize())] += 1
         di = n(r["tipo_de_discapacidad"])
-        c["discapacidad"][(y, "Ninguna" if di == "ninguna" else "Con discapacidad")] += 1
+        c["discapacidad"][(y, "Ninguna" if di in ("ninguna", "sin discapacidad") else "Con discapacidad")] += 1
     D["medlegal"] = {k: tabla(v) for k, v in c.items()}
+    ml_pre = {str(y): m for y, m in sorted(mes_max_pre.items())}
     print("Medicina Legal listo")
 
     # Fiscalía: víctimas Título IV, por año del hecho
@@ -399,10 +433,11 @@ def main(base, salida):
 
     D["meta"] = {
         "generado": "2026-11-30",
+        "ml_preliminar": ml_pre,
         "fuentes": {
             "policia": "Policía Nacional – DIJIN, Reporte delitos sexuales (fpe5-yrmw), 2010 a jul. 2026",
             "mindefensa": "Ministerio de Defensa, Delitos sexuales (bz43-8ahq), víctimas, hasta oct. 2026",
-            "medlegal": "Medicina Legal, Exámenes por presunto delito sexual (hyqu-diue), 2015–2024 definitivas",
+            "medlegal": "Medicina Legal, Exámenes por presunto delito sexual (hyqu-diue), 2015–2024 definitivas; 2025–2026 preliminares (79dd-d24f)",
             "fiscalia": "Fiscalía General, Víctimas V3 (hr73-zqjf), Título IV del Código Penal",
             "capturas": "Policía Nacional – DIPON, Capturas por delitos sexuales contra NNA (6u2i-cstb)",
             "cnmh": "Centro Nacional de Memoria Histórica, SIEVCAC violencia sexual (k9qg-2svz, gtg9-672t)",

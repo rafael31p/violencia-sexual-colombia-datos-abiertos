@@ -10,7 +10,7 @@ Estudio estadístico de las denuncias y registros de delitos sexuales y acoso se
 |---|---|---|
 | 01 Resumen | ¿Cómo cambió el año elegido frente al de comparación? | Fichas con diferencias en % y en puntos porcentuales |
 | 02 Tendencia | ¿Crece o baja la violencia sexual? ¿Coinciden las fuentes? | Series por fuente, variación interanual, índice 2015 = 100, TCAC |
-| 03 Territorio | ¿Dónde se concentra? ¿En la ciudad o en el campo? ¿En qué lugar? | **Mapa de Colombia por departamento** (7 indicadores, año elegido y cambio frente al año de comparación), mapas de calor departamento × año, tasa por 100.000 menores, % rural, escenario del hecho, correlación de Pearson entre fuentes |
+| 03 Territorio | ¿Dónde se concentra? ¿En la ciudad o en el campo? ¿En qué lugar? | **Mapa de Colombia por departamento** (7 indicadores, año elegido y cambio frente al año de comparación; si un indicador no tiene datos para ese año, el informe lo dice y ofrece los que sí tienen), mapas de calor departamento × año, tasa por 100.000 menores, % rural, escenario del hecho, correlación de Pearson entre fuentes |
 | 04 Armas | ¿Qué medios usan los agresores? | Mapas de calor arma × año y departamento × arma |
 | 05 Víctimas | ¿Quiénes son, por sexo y edad? | Pirámide por sexo y rango de edad (0–9, 10–17, 18–24, 25–34, 35–44, 45–54, 55–64, 65+), mapa de calor rango de edad × año para mujeres y para hombres, % mujeres y % menores por fuente, grupos vulnerables |
 | 06 Agresores | ¿Quiénes agreden y a quién? | Relación con la víctima, mapa de calor agresor × rango de edad de la víctima, filtrable por sexo (V de Cramér), capturas, conflicto armado |
@@ -51,6 +51,7 @@ datos/
 scripts/
   descargar.sh          Descarga paginada de los datasets completos (API SODA)
   descargar_fiscalia.sh Descarga filtrada del Título IV de la Fiscalía
+  descargar_medlegal_preliminar.sh  Descarga los exámenes sexuales preliminares 2025–2026 de Medicina Legal
   descargar_mapa.sh     Descarga los límites departamentales del DANE
   geo_svg.py            Proyecta los límites a trazados SVG (informe/mapa_colombia.json)
   resumir.py            Genera datos/resumenes/
@@ -65,6 +66,7 @@ Requisitos: `bash`, `curl` y Python 3.9 o superior, sin dependencias externas.
 ```bash
 bash scripts/descargar.sh datos fpe5-yrmw bz43-8ahq hyqu-diue 6u2i-cstb k9qg-2svz gtg9-672t ji8i-4anb
 bash scripts/descargar_fiscalia.sh datos
+bash scripts/descargar_medlegal_preliminar.sh datos
 python -I scripts/resumir.py datos
 python -I scripts/agregar_informe.py datos informe/datos_informe.json
 bash scripts/descargar_mapa.sh datos/geo
@@ -79,6 +81,7 @@ python -I scripts/construir_informe.py informe/plantilla.html informe/datos_info
 | Reporte Delitos sexuales Policía Nacional | DIJIN – Policía Nacional | https://www.datos.gov.co/d/fpe5-yrmw |
 | Delitos sexuales | Ministerio de Defensa | https://www.datos.gov.co/d/bz43-8ahq |
 | Exámenes médico legales por presunto delito sexual 2015–2024 | Medicina Legal | https://www.datos.gov.co/d/hyqu-diue |
+| Lesiones no fatales, información preliminar ene. 2025 – sep. 2026 (filtrado a exámenes por presunto delito sexual) | Medicina Legal | https://www.datos.gov.co/d/79dd-d24f |
 | Víctimas Fiscalía V3 (filtrado al Título IV) | Fiscalía General de la Nación | https://www.datos.gov.co/d/hr73-zqjf |
 | Capturas por delitos sexuales contra NNA | DIPON – Policía Nacional | https://www.datos.gov.co/d/6u2i-cstb |
 | SIEVCAC: casos y víctimas de violencia sexual | Centro Nacional de Memoria Histórica | https://www.datos.gov.co/d/k9qg-2svz · https://www.datos.gov.co/d/gtg9-672t |
@@ -92,6 +95,8 @@ Datos descargados el 30 de noviembre de 2026.
 - Todas las cifras reflejan solo lo que llegó a una institución. El subregistro de la violencia sexual es alto.
 - Las fuentes miden cosas distintas (denuncias, exámenes, víctimas en procesos) y no se suman.
 - 2026 es un año parcial.
+- Medicina Legal 2025 y 2026 (hasta septiembre) son cifras preliminares: suelen aumentar cuando el Instituto las consolida, así que una caída frente a 2024 puede deberse en parte a eso. En el informe esos años llevan asterisco.
+- Para la tasa de 2025 y 2026 se usa la población de 5 a 16 años de 2024, la última publicada por el Ministerio de Educación.
 - La tasa por 100.000 menores es aproximada: el numerador cubre de 5 a 17 años y el denominador, de 5 a 16.
 - Los datos públicos no incluyen la edad del agresor.
 - Solo Medicina Legal permite separar a las víctimas adultas por rango de edad. La Policía publica tres grupos (0–11, 12–17 y 18+) y la Fiscalía cinco.
