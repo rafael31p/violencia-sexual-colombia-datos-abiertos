@@ -1,0 +1,584 @@
+{
+  "id" : "hr73-zqjf",
+  "name" : "Víctimas Fiscalía - V3",
+  "assetType" : "dataset",
+  "attribution" : "Fiscalía General de la Nación, Bogotá D.C.",
+  "attributionLink" : "https://www.fiscalia.gov.co/colombia/gestion/estadisticas",
+  "averageRating" : 0,
+  "category" : "Justicia y Derecho",
+  "createdAt" : 1779727100,
+  "description" : "Desagregado de intervinientes vinculados como víctimas, una persona puede estar registrada varias veces, cada uno de estos registros es diferente y único.\nPara efectos de este conjunto, cada uno de estos registros únicos se contabiliza de manera individual y se denomina “víctima”. Esta identificación corresponde a la variable “ID_VICTIMA_ANONIMIZADO”, la cual permite diferenciar cada registro dentro del sistema.\n\nEste conjunto de datos corresponde a las víctimas creadas en procesos desde el año 2010, con corte al último día del mes ya finalizado. \n\nLos datos aquí expuestos son de carácter estadístico, público e informativo, y tienen como finalidad facilitar la consulta y el análisis general de los presuntos hechos delictivos, que han dado origen a procesos penales registrados en el SPOA, sin que ello implique una afirmación definitiva de los hechos, conductas asociadas o cualquiera de los datos que caracterizan o describen los procesos, victimas y procesados; durante el ejercicio de la acción penal.\n\nLa Fiscalía General de la Nación publica esta información siguiendo estrictamente las figuras y procedimientos establecidos en los Códigos Penal y de Procedimiento Penal, por lo que no se hace responsable por el uso indebido o la interpretación inadecuada de la información aquí presentada.\n\nPor otra parte, se extiende invitación a la ciudadanía a realizar sus aportes respecto de la información publicada, estos resultan indispensables para continuar mejorando la calidad de los datos que se ponen a disposición de la ciudadanía. Por lo anterior, invitamos a diligenciar la presente encuesta la cual es de carácter anónimo y se realiza con el objetivo de conocer el nivel de satisfacción respecto de los datos abiertos publicados por la Fiscalía General de la Nación.\n\nENCUESTA - DATOS ABIERTOS MISIONALES DE LA FISCALÍA GENERAL DE LA NACIÓN.: Rellenar formulario\nhttps://forms.cloud.microsoft/r/k4gnDexGZW",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 631,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "CC_40_BY",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 42639175,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1791261224,
+  "publicationGroup" : 20397352,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1794002646,
+  "rowsUpdatedBy" : "ga7c-2t2m",
+  "tableId" : 20659190,
+  "totalTimesRated" : 0,
+  "viewCount" : 3564,
+  "viewLastModified" : 1794944610,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1781718949,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 7785167,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1781710845,
+    "targetAudience" : "public",
+    "workflowId" : 2188,
+    "reviewer" : {
+      "id" : "r4qn-dwdd",
+      "displayName" : "Ministerio de Tecnologías de la Información y las Comunicaciones - Datos Abiertos"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1781718949,
+      "failureCount" : 0,
+      "startedAt" : 1781718949,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "ga7c-2t2m",
+      "displayName" : "Fiscalía General de la Nación"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 647953930,
+    "name" : "ID VICTIMA ANONIMIZADO",
+    "dataTypeName" : "text",
+    "description" : "Identificador único de la víctima en el sistema de información SPOA. El anonimizado consiste en un parámetro técnico irreversible, mediante el cual se ocultan los datos de identificación, impidiendo la individualización de las víctimas.",
+    "fieldName" : "id_victima_anonimizado",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037710,
+    "format" : { }
+  }, {
+    "id" : 647953931,
+    "name" : "PROCESO ANONIMIZADO",
+    "dataTypeName" : "text",
+    "description" : "Identificador único del proceso en el sistema de información SPOA. El anonimizado consiste en un parámetro técnico irreversible, mediante el cual se ocultan los datos de identificación, impidiendo la individualización del mismo. Esta variable puede ser utilizada para realizar cruces entre los diferentes conjuntos de datos.",
+    "fieldName" : "proceso_anonimizado",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037715,
+    "format" : { }
+  }, {
+    "id" : 647953973,
+    "name" : "VINCULACION INTERVINIENTE",
+    "dataTypeName" : "text",
+    "description" : "Variable que indica si el procesado fue registrado por primera vez en el proceso dentro del Sistema de Información SPOA. Toma el valor VINCULACIÓN_ORIGEN cuando el primer registro del procesado ocurrió en el proceso analizado, y OTRA_VINCULACIÓN cuando el procesado había sido registrado previamente en otro proceso.",
+    "fieldName" : "vinculacion_interviniente",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 172590233,
+    "format" : { }
+  }, {
+    "id" : 647953932,
+    "name" : "ID DELITO",
+    "dataTypeName" : "text",
+    "description" : "Identificador único del delito dentro del sistema de información SPOA.",
+    "fieldName" : "deli_id",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037698,
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 647953933,
+    "name" : "DELITO",
+    "dataTypeName" : "text",
+    "description" : "Conducta especifica prohibida y penalizada por la Ley.",
+    "fieldName" : "delito",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037709,
+    "format" : { }
+  }, {
+    "id" : 647953934,
+    "name" : "TITULO DELITO",
+    "dataTypeName" : "text",
+    "description" : "Agrupación máxima que clasifica los delitos según el bien jurídico protegido.",
+    "fieldName" : "titulo_delito",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037713,
+    "format" : { }
+  }, {
+    "id" : 647953935,
+    "name" : "CAPITULO DELITO",
+    "dataTypeName" : "text",
+    "description" : "Subcategoría que organiza los tipos penales (delitos) específicos dentro de un mismo capítulo del Código Penal.",
+    "fieldName" : "capitulo_delito",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037719,
+    "format" : { }
+  }, {
+    "id" : 647953936,
+    "name" : "GRADO DELITO",
+    "dataTypeName" : "text",
+    "description" : "Variable que informa si el delito es clasificado como: Agravado, Ninguno, Sin información, Tentativa, Tentativa / Agravado.",
+    "fieldName" : "grado_delito",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 170297118,
+    "format" : { }
+  }, {
+    "id" : 647953937,
+    "name" : "OCCISO HOMICIDIO FEMINICIDIO",
+    "dataTypeName" : "text",
+    "description" : "Variable que caracteriza a las víctimas fallecidas, aplica únicamente para los delitos de homicidio y feminicidio.",
+    "fieldName" : "occiso_homi_femi",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 170297117,
+    "format" : { }
+  }, {
+    "id" : 647953938,
+    "name" : "CARACTERIZACION HOMICIDIO FEMINICIDIO",
+    "dataTypeName" : "text",
+    "description" : "Variable que informa la caracterización que aplica únicamente a Homicidio y Feminicidio:  Accidental,  Extraterritorialidad, Feminicidio, Homicidio Intencional O Con Dolo, Legítima Defensa, Muertes En Procedimientos De La Fuerza Pública Y Organismos De Policía Judicial, Natural, Por Determinar, Suicidio.",
+    "fieldName" : "caracterizacion_homicidio_femi",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 170297116,
+    "format" : { }
+  }, {
+    "id" : 647953939,
+    "name" : "MODALIDAD HOMICIDIO FEMINICIDIO",
+    "dataTypeName" : "text",
+    "description" : "Variable que contiene el siguiente listado:  Accidente Masivo, Acto Terrorista, Agresión Por Animales, Atacados Por Grupos Ilegales (Eln, Gao, Gdo, Disidencias, Entre Otros), Atraco, Autolesión Involuntaria, Bala Perdida, Caída (Alturas), Cuerpo En Estado De Descomposición, Desastre Natural,  Desastres Por Explosión De Gases, En Accidente De Trabajo O Laboral, En Accidente De Tránsito, En Actividad Deportiva, En Escenarios De Enfrentamiento Entre Actores Delictivos, En Secuestro, Enfrentamiento Armada Nacional - Crimen Organizado, Enfrentamiento Armada Nacional - Delincuencia Común, Enfrentamiento Armada Nacional - Subversión, Enfrentamiento Cti - Crimen Organizado, Enfrentamiento Cti - Delincuencia Común, Enfrentamiento Cti - Subversión, Enfrentamiento Ejército Nacional - Crimen Organizado, Enfrentamiento Ejército Nacional - Delincuencia Común, Enfrentamiento Ejército Nacional - Subversión, Enfrentamiento Policía Nacional - Delincuencia Común, Enfrentamiento Policía Nacional - Subversión, Enfrentamiento Policía Nacional -  Crimen Organizado, Enfrentamiento Unp - Crimen Organizado, Enfrentamiento Unp - Delincuencia Común, Enfrentamiento Unp - Subversión, Fosas Comunes, Inmersión (Ahogamiento En Rios, Piscinas, Mar), Intoxicación, Linchamiento, Manipulación De Explosivos, Manipulación Imprudente De Armas, No Aplica, Por Desnutrición, Por Determinar, Por Establecer, Presunta Responsabilidad En La Prestación De Servicios De Salud, Protesta Social, Quemado, Rayo, Restos Oseos, Riñas, Sicariato, Signos De Violencia Física (Tortura), Sobredosis, Violencia Domestica (Intrafamiliar), Violencia Sexual.",
+    "fieldName" : "modalidad_homicidio_femi",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 170297115,
+    "format" : { }
+  }, {
+    "id" : 647953940,
+    "name" : "PROCESO CONEXADO",
+    "dataTypeName" : "text",
+    "description" : "Relación procesal regulada por el artículo 51 del Código de Procedimiento Penal que faculta llevar bajo una misma cuerda procesal diferentes hechos o sujetos. Estadísticamente, esta variable indica que este proceso fue fusionado a otro proceso, también se le denomina caso_hijo.",
+    "fieldName" : "proceso_conexado",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037727,
+    "format" : { }
+  }, {
+    "id" : 647953941,
+    "name" : "PROCESO CON CONEXIDAD",
+    "dataTypeName" : "text",
+    "description" : "Relación procesal regulada por el artículo 51 del Código de Procedimiento Penal que faculta llevar bajo una misma cuerda procesal diferentes hechos o sujetos. Estadísticamente, esta variable indica que este proceso recibe la información de otros procesos, también se le denomina caso_padre.",
+    "fieldName" : "proceso_con_conexidad",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037737,
+    "format" : { }
+  }, {
+    "id" : 647953942,
+    "name" : "ES RUPTURA",
+    "dataTypeName" : "text",
+    "description" : "Evento jurídico regulado por el artículo 53 del Código de Procedimiento Penal en el cual se fractura la unidad procesal, obligando a tramitar los hechos o sujetos en expedientes separados. Lo que genera un nuevo proceso sobre los mismos hechos ocurridos",
+    "fieldName" : "es_ruptura",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037714,
+    "format" : { }
+  }, {
+    "id" : 647953943,
+    "name" : "ESTADO",
+    "dataTypeName" : "text",
+    "description" : "Variable institucional que determina la situación operativa de una investigación en el sistema de información misional al momento de la consulta. Esta condición clasifica el caso en dos categorías exclusivas: Activo, cuando la investigación registra actuaciones en desarrollo por parte del despacho a cargo; o Inactivo, cuando el proceso no presenta actividades en curso debido a la existencia de una decisión que suspende, detiene o da por terminado el trámite de la investigación.",
+    "fieldName" : "estado",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037701,
+    "format" : { }
+  }, {
+    "id" : 647953944,
+    "name" : "ETAPA",
+    "dataTypeName" : "text",
+    "description" : "Fases secuenciales e hitos jurídicos que recorre una noticia criminal dentro del flujo metodológico de la acción penal. Para efectos de medición estadística institucional, estos estados se clasifican y agrupan en cuatro macro etapas: Indagación, Investigación, Juicio y Ejecución de Penas.",
+    "fieldName" : "etapa",
+    "position" : 16,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037725,
+    "format" : { }
+  }, {
+    "id" : 647953945,
+    "name" : "TIPO NOTICIA",
+    "dataTypeName" : "text",
+    "description" : "Fuente por la que se da inicio a una investigación penal. Estadísticamente, estas son sus variables: Denuncia, Petición Especial, Compulsación de Copias, De Oficio, Actos Urgentes, Asistencia Judicial o Querella.",
+    "fieldName" : "tipo_noticia",
+    "position" : 17,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037734,
+    "format" : { }
+  }, {
+    "id" : 647953946,
+    "name" : "PROCEDIMIENTO ABREVIADO",
+    "dataTypeName" : "text",
+    "description" : "Mecanismo simplificado de juzgamiento penal de carácter ágil y expedito, regulado por la Ley 1826 de 2017 para conductas delictivas de alta frecuencia y menor complejidad punible.",
+    "fieldName" : "procedimiento_abreviado",
+    "position" : 18,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037699,
+    "format" : { }
+  }, {
+    "id" : 647953947,
+    "name" : "DEPENDENCIA",
+    "dataTypeName" : "text",
+    "description" : "Dependencia territorial de la FGN en donde se encuentra asignada la noticia criminal.",
+    "fieldName" : "seccional",
+    "position" : 19,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037723,
+    "format" : { }
+  }, {
+    "id" : 647953949,
+    "name" : "DEPARTAMENTO HECHO ORIGEN",
+    "dataTypeName" : "text",
+    "description" : "Departamento en donde presuntamente ocurrieron los hechos delictivos de los que tuvo conocimiento la FGN.",
+    "fieldName" : "departamento_hecho_origen",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037730,
+    "format" : { }
+  }, {
+    "id" : 647953950,
+    "name" : "MUNICIPIO HECHO ORIGEN",
+    "dataTypeName" : "text",
+    "description" : "Municipio en donde presuntamente ocurrieron los hechos delictivos de los que tuvo conocimiento la FGN.",
+    "fieldName" : "municipio_hecho_origen",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037703,
+    "format" : { }
+  }, {
+    "id" : 647953951,
+    "name" : "COD DANE HECHO ORIGEN",
+    "dataTypeName" : "text",
+    "description" : "Código DANE en donde presuntamente ocurrieron los hechos delictivos de los que tuvo conocimiento la FGN.",
+    "fieldName" : "cod_dane_hecho_origen",
+    "position" : 22,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037718,
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 647953952,
+    "name" : "AÑO HECHO ORIGEN",
+    "dataTypeName" : "text",
+    "description" : "Año en el que se cometieron los sucesos que configuraron la presunta conducta punible.",
+    "fieldName" : "a_o_hecho_origen",
+    "position" : 23,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037731,
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 647953953,
+    "name" : "MES HECHO ORIGEN",
+    "dataTypeName" : "text",
+    "description" : "Mes en el que se cometieron los sucesos que configuraron la presunta conducta punible.",
+    "fieldName" : "mes_hecho_origen",
+    "position" : 24,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037696,
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 647953954,
+    "name" : "TRIMESTRE HECHO ORIGEN",
+    "dataTypeName" : "text",
+    "description" : "Trimestre en el que se cometieron los sucesos que configuraron la presunta conducta punible.",
+    "fieldName" : "trimestre_hecho_origen",
+    "position" : 25,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037735,
+    "format" : { }
+  }, {
+    "id" : 647953955,
+    "name" : "AÑO CREACION ORIGEN",
+    "dataTypeName" : "text",
+    "description" : "Año en el que se registró el ingreso del proceso en el SPOA.",
+    "fieldName" : "a_o_creacion_origen",
+    "position" : 26,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037707,
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 647953956,
+    "name" : "MES CREACION ORIGEN",
+    "dataTypeName" : "text",
+    "description" : "Mes en el que se registró el ingreso del proceso en el SPOA.",
+    "fieldName" : "mes_creacion_origen",
+    "position" : 27,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037706,
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 647953957,
+    "name" : "TRIMESTRE CREACION ORIGEN",
+    "dataTypeName" : "text",
+    "description" : "Trimestre en el que se registró el ingreso del proceso en el SPOA.",
+    "fieldName" : "trimestre_creacion_origen",
+    "position" : 28,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037728,
+    "format" : { }
+  }, {
+    "id" : 647953958,
+    "name" : "SEXO",
+    "dataTypeName" : "text",
+    "description" : "Refiere a la información que aparece en el documento de identidad, (Hombre, Mujer, Trans y No binario).",
+    "fieldName" : "sexo",
+    "position" : 29,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037720,
+    "format" : { }
+  }, {
+    "id" : 647953959,
+    "name" : "APLICA LGBTI",
+    "dataTypeName" : "text",
+    "description" : "Variable que indica Si o No, dependiendo de los diferentes registros de Orientación, Identidad, Población especial, Caracterización.",
+    "fieldName" : "aplica_lgbti",
+    "position" : 30,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037705,
+    "format" : { }
+  }, {
+    "id" : 647953960,
+    "name" : "IDENTIDAD GENERO ORIENT. SEXUAL",
+    "dataTypeName" : "text",
+    "description" : "Variable que corresponde a los siguientes registros: Bisexual, Gay, Hombre trans, Intersexual, Lesbiana, Mujer trans, No binario, Otro, Población Lgbti, Sin información.",
+    "fieldName" : "identidad_genero_orient_sexual",
+    "position" : 31,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037736,
+    "format" : { }
+  }, {
+    "id" : 647953961,
+    "name" : "GRUPO ETARIO",
+    "dataTypeName" : "text",
+    "description" : "Variable que identifica a las víctimas en rangos de edad determinados: Niño, Niña. Población de 0 a 13 años. Adolescente de 14 a 17 años. Joven de 18 a 26 años. Adulto entre 27 y 59 años. Adulto mayor. Personas igual o mayor a 60 años. Este rango etario se aplica al interviniente victima con su edad al momento de ocurrencia del hecho",
+    "fieldName" : "grupo_etario",
+    "position" : 32,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037732,
+    "format" : { }
+  }, {
+    "id" : 647953962,
+    "name" : "VICTIMA NNA",
+    "dataTypeName" : "text",
+    "description" : "Identifica los procesos con victimas Niños, Niñas y Adolescentes (NNA). Se tienen en cuenta las víctimas que eran menores de edad en el momento de los hechos.",
+    "fieldName" : "victima_nna",
+    "position" : 33,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037711,
+    "format" : { }
+  }, {
+    "id" : 647953963,
+    "name" : "PAIS NACIMIENTO",
+    "dataTypeName" : "text",
+    "description" : "Variable en la que se registra el territorio geográfico en donde nació la víctima, independientemente de su nacionalidad actual o del país en donde reside.",
+    "fieldName" : "pais_nacimiento",
+    "position" : 34,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037733,
+    "format" : { }
+  }, {
+    "id" : 647953964,
+    "name" : "NIVEL EDUCATIVO",
+    "dataTypeName" : "text",
+    "description" : "Variable que registra la formación académica de la víctima.",
+    "fieldName" : "nivel_educativo",
+    "position" : 35,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037716,
+    "format" : { }
+  }, {
+    "id" : 647953965,
+    "name" : "ETNIA",
+    "dataTypeName" : "text",
+    "description" : "Refiere a si la persona registrada en el sistema alude pertenencia a algún grupo étnico:  indígena; líder organización indígena; indígena - sus etnias; Victimas indígenas.  Afrodescendiente; Afrodescendiente palenquero; Afrodescendiente raizal; Afrodescendientes; Comunidad Raizal.  Rom; Comunidad Rom o Gitano.",
+    "fieldName" : "etnia",
+    "position" : 36,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037704,
+    "format" : { }
+  }, {
+    "id" : 647953966,
+    "name" : "COMUNIDAD INDIGENA",
+    "dataTypeName" : "text",
+    "description" : "Variable que describe el nombre de la comunidad indígena a la que pertenece la víctima.",
+    "fieldName" : "comunidad_indigena",
+    "position" : 37,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037729,
+    "format" : { }
+  }, {
+    "id" : 647953967,
+    "name" : "RELIGIOSO",
+    "dataTypeName" : "text",
+    "description" : "Variable que registra la calidad, oficio o profesión de: Cardenales, Monseñor, Obispo, Religioso, Religioso Cristiano, Religioso Evangélico, Sacerdote.",
+    "fieldName" : "religioso",
+    "position" : 38,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037717,
+    "format" : { }
+  }, {
+    "id" : 647953968,
+    "name" : "PERIODISTA",
+    "dataTypeName" : "text",
+    "description" : "Variable que registra la calidad, oficio o profesión de: Comunicación Social; Comunicación Social Formación Básica En Periodismo; Comunicación Social- Periodismo; Especialización En Periodismo De Investigación; Especialización En Periodismo Económico; Especialización En Periodismo En Televisión; Especialización En Tecnología En Periodismo Deportivo; Especialización En Tecnología En Periodismo Político Y Económico; Periodista; Periodistas; Técnico Profesional En Locución Y Periodismo Electrónico; Técnico Profesional En Periodismo; Técnico Profesional En Periodismo Deportivo; Técnico Profesional En Radioperiodismo; Periodistas; Victimas Periodistas.",
+    "fieldName" : "periodista",
+    "position" : 39,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037721,
+    "format" : { }
+  }, {
+    "id" : 647953969,
+    "name" : "PROFESOR",
+    "dataTypeName" : "text",
+    "description" : "Variable que registra la calidad, oficio o profesión de: Profesores universitarios, Profesores de educación media, Profesores de educación básica, Profesores de preescolar, Instructores de educación especial, Docente/Profesor, Rector universidad, Licenciado, Docentes.",
+    "fieldName" : "profesor",
+    "position" : 40,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037700,
+    "format" : { }
+  }, {
+    "id" : 647953970,
+    "name" : "DDHH",
+    "dataTypeName" : "text",
+    "description" : "Variable que registra la calidad, oficio o profesión de: Defensor De Derechos Humanos; Líder Organización Campesina; Líder Organización Comunitaria; Líder Organización Social; Líder Organización Indígena; Líderes De Tierras; Víctimas Defensores De Ddhh.",
+    "fieldName" : "ddhh",
+    "position" : 41,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037726,
+    "format" : { }
+  }, {
+    "id" : 647953971,
+    "name" : "DISCAPACIDAD",
+    "dataTypeName" : "text",
+    "description" : "Variable que registra la discapacidad de: Motriz (Moverse o caminar); Motriz (Usar sus brazos y manos); Visual (Los ojos); Auditiva (Los oídos); Del lenguaje (La voz y el habla); Incapacidad para entender o aprender; Sistema nervioso (Problemas mentales, emocionales, de aprendizaje); Motriz (Bañarse, vestirse o alimentarse por sí mismo); Incapacidad en la piel; Cardiorrespiratoria y las defensas; Digestiva (La digestión, el metabolismo, las hormonas); Sistema reproductivo (El sistema genital y reproductivo); Los demás órganos de los sentidos (olfato, tacto y gusto); Ninguna.",
+    "fieldName" : "discapacidad",
+    "position" : 42,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037702,
+    "format" : { }
+  }, {
+    "id" : 647953972,
+    "name" : "FECHA CORTE DATOS",
+    "dataTypeName" : "text",
+    "description" : "Variable que informa la fecha en formato (dd/mm/aaaa) de corte de los datos. Los datos tendrán un corte mensual.",
+    "fieldName" : "fecha_actualizacion_datos",
+    "position" : 43,
+    "renderTypeName" : "text",
+    "tableColumnId" : 168037722,
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Creative Commons Attribution 4.0 International",
+    "logoUrl" : "images/licenses/cc30by.png",
+    "termsLink" : "http://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  "metadata" : {
+    "attachments" : [ {
+      "filename" : "DESCRIPCIÓN VARIABLES VÍCTIMAS.xlsx",
+      "assetId" : "532447bd-8a48-436b-86c3-85810f9d3a3d",
+      "name" : "DESCRIPCIÓN VARIABLES VÍCTIMAS.xlsx"
+    }, {
+      "filename" : "Paso a paso_Victimas.png",
+      "assetId" : "58ceb073-b2e8-4c7a-b45b-68e02d33c39d",
+      "name" : "Paso a paso_Victimas.png"
+    }, {
+      "filename" : "Acerca-de-esta-publicacion.pdf",
+      "assetId" : "4df42964-d6f2-46ef-a46f-43ab27c92ab1",
+      "name" : "Acerca-de-esta-publicacion.pdf"
+    }, {
+      "filename" : "Condiciones-de-Uso.pdf",
+      "assetId" : "124be55a-291d-4621-8412-eacd1a8d4cf1",
+      "name" : "Condiciones-de-Uso.pdf"
+    } ],
+    "custom_fields" : {
+      "Información de la Entidad" : {
+        "Municipio" : "Bogotá D.C.",
+        "Nombre de la Entidad" : "Fiscalía General de la Nación, Bogotá D.C.",
+        "DIVIPOLA Municipio" : "11001",
+        "Orden" : "Nacional",
+        "Área o dependencia" : "Dirección de Políticas y Estrategias",
+        "Departamento" : "Bogotá D.C."
+      },
+      "Información de Datos" : {
+        "Cobertura Geográfica" : "Nacional",
+        "Idioma" : "Español",
+        "Frecuencia de Actualización" : "Mensual"
+      }
+    },
+    "rowLabel" : "Registro de víctimas desagregadas de manera anonimizada, donde se encontrarán las diferentes variables jurídicas disponibles a fecha de corte de la información. Una persona puede estar registrada varias veces, cada uno de estos registros es diferente y único. Para efectos de este conjunto, cada uno de estos registros únicos se contabiliza de manera individual y se denomina “víctima”. Esta identificación corresponde a la variable “ID_VICTIMA_ANONIMIZADO”, la cual permite diferenciar cada registro dentro del sistema.",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "ga7c-2t2m",
+    "displayName" : "Fiscalía General de la Nación",
+    "profileImageUrlLarge" : "/api/users/ga7c-2t2m/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ga7c-2t2m/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ga7c-2t2m/profile_images/TINY",
+    "screenName" : "Fiscalía General de la Nación",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "ga7c-2t2m",
+    "displayName" : "Fiscalía General de la Nación",
+    "profileImageUrlLarge" : "/api/users/ga7c-2t2m/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ga7c-2t2m/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ga7c-2t2m/profile_images/TINY",
+    "screenName" : "Fiscalía General de la Nación",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "spoa", "víctimas", "codigo penal", "ley 906", "noticia criminal", "fiscalia", "fgn", "saasi fgn", "hechos" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

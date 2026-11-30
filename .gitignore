@@ -1,0 +1,9 @@
+# Datos crudos: superan el límite de 100 MB de GitHub. Se regeneran con scripts/descargar*.sh
+datos/csv/
+
+# Local
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

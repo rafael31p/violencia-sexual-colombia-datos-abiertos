@@ -1,0 +1,578 @@
+{
+  "id" : "6u2i-cstb",
+  "name" : "Capturas por delitos sexuales contra niños, niñas y adolescentes en Colombia",
+  "assetType" : "dataset",
+  "attribution" : "Dirección General de la Policía Nacional - DIPON, Bogotá D.C.",
+  "attributionLink" : "https://www.datos.gov.co/d/6u2i-cstb",
+  "averageRating" : 0,
+  "category" : "Seguridad y Defensa",
+  "createdAt" : 1632328455,
+  "description" : "Capturas realizadas por delitos sexuales contra niños, niñas y adolescentes en Colombia",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 695,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "CC_40_BY_SA",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 42064674,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1775772931,
+  "publicationGroup" : 18453390,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1783450250,
+  "rowsUpdatedBy" : "kvuz-hirr",
+  "tableId" : 20341017,
+  "totalTimesRated" : 0,
+  "viewCount" : 3987,
+  "viewLastModified" : 1783450249,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1632776900,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 7426589,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1632328764,
+    "targetAudience" : "public",
+    "workflowId" : 2188,
+    "reviewer" : {
+      "id" : "r4qn-dwdd",
+      "displayName" : "Ministerio de Tecnologías de la Información y las Comunicaciones - Datos Abiertos"
+    },
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1632776900,
+      "failureCount" : 0,
+      "startedAt" : 1632776900,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "kvuz-hirr",
+      "displayName" : "Dirección de Protección y Servicios Especiales"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 630473057,
+    "name" : "Fecha",
+    "dataTypeName" : "text",
+    "description" : "Momento en que se realizó la captura",
+    "fieldName" : "fecha",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 142682347,
+    "cachedContents" : {
+      "non_null" : "2221",
+      "largest" : "2026-06-29T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2026-05-31T00:00:00.000",
+        "count" : "69"
+      }, {
+        "item" : "2026-06-21T00:00:00.000",
+        "count" : "59"
+      }, {
+        "item" : "2026-03-08T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2026-05-21T00:00:00.000",
+        "count" : "25"
+      }, {
+        "item" : "2026-02-16T00:00:00.000",
+        "count" : "25"
+      }, {
+        "item" : "2026-02-24T00:00:00.000",
+        "count" : "24"
+      }, {
+        "item" : "2026-05-22T00:00:00.000",
+        "count" : "24"
+      }, {
+        "item" : "2026-02-05T00:00:00.000",
+        "count" : "23"
+      }, {
+        "item" : "2026-03-11T00:00:00.000",
+        "count" : "23"
+      }, {
+        "item" : "2026-03-03T00:00:00.000",
+        "count" : "22"
+      }, {
+        "item" : "2026-01-26T00:00:00.000",
+        "count" : "22"
+      }, {
+        "item" : "2026-01-30T00:00:00.000",
+        "count" : "22"
+      }, {
+        "item" : "2026-02-26T00:00:00.000",
+        "count" : "22"
+      }, {
+        "item" : "2026-05-25T00:00:00.000",
+        "count" : "22"
+      }, {
+        "item" : "2026-03-18T00:00:00.000",
+        "count" : "22"
+      }, {
+        "item" : "2026-05-07T00:00:00.000",
+        "count" : "21"
+      }, {
+        "item" : "2026-02-13T00:00:00.000",
+        "count" : "21"
+      }, {
+        "item" : "2026-04-29T00:00:00.000",
+        "count" : "21"
+      }, {
+        "item" : "2026-05-12T00:00:00.000",
+        "count" : "20"
+      }, {
+        "item" : "2026-03-26T00:00:00.000",
+        "count" : "20"
+      } ],
+      "smallest" : "2026-01-01T00:00:00.000",
+      "count" : "2221",
+      "cardinality" : "2221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630473058,
+    "name" : "País",
+    "dataTypeName" : "text",
+    "description" : "País donde se realizó la captura",
+    "fieldName" : "pais",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139559873,
+    "cachedContents" : {
+      "non_null" : "2221",
+      "largest" : "COLOMBIA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "COLOMBIA",
+        "count" : "2221"
+      } ],
+      "smallest" : "COLOMBIA",
+      "count" : "2221",
+      "cardinality" : "2221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630473065,
+    "name" : "Departamento",
+    "dataTypeName" : "text",
+    "description" : "Departamento donde se realiza la captura.",
+    "fieldName" : "departamento",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 166890133,
+    "cachedContents" : {
+      "non_null" : "2221",
+      "largest" : "VICHADA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "ANTIOQUIA",
+        "count" : "286"
+      }, {
+        "item" : "BOGOTA",
+        "count" : "255"
+      }, {
+        "item" : "VALLE",
+        "count" : "203"
+      }, {
+        "item" : "CUNDINAMARCA",
+        "count" : "133"
+      }, {
+        "item" : "SANTANDER",
+        "count" : "119"
+      }, {
+        "item" : "BOLÍVAR",
+        "count" : "86"
+      }, {
+        "item" : "META",
+        "count" : "84"
+      }, {
+        "item" : "MAGDALENA",
+        "count" : "80"
+      }, {
+        "item" : "CAUCA",
+        "count" : "80"
+      }, {
+        "item" : "BOYACÁ",
+        "count" : "71"
+      }, {
+        "item" : "CÓRDOBA",
+        "count" : "70"
+      }, {
+        "item" : "ATLÁNTICO",
+        "count" : "69"
+      }, {
+        "item" : "NARIÑO",
+        "count" : "68"
+      }, {
+        "item" : "TOLIMA",
+        "count" : "66"
+      }, {
+        "item" : "CESAR",
+        "count" : "64"
+      }, {
+        "item" : "HUILA",
+        "count" : "56"
+      }, {
+        "item" : "PUTUMAYO",
+        "count" : "47"
+      }, {
+        "item" : "RISARALDA",
+        "count" : "46"
+      }, {
+        "item" : "NORTE DE SANTANDER",
+        "count" : "41"
+      }, {
+        "item" : "CALDAS",
+        "count" : "38"
+      } ],
+      "smallest" : "AMAZONAS",
+      "count" : "2221",
+      "cardinality" : "2221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630473059,
+    "name" : "Municipio",
+    "dataTypeName" : "text",
+    "description" : "Municipio donde se realizó la captura",
+    "fieldName" : "municipio",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139559874,
+    "cachedContents" : {
+      "non_null" : "2221",
+      "largest" : "Zipaquirá",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Bogotá D.C.",
+        "count" : "255"
+      }, {
+        "item" : "Cali",
+        "count" : "97"
+      }, {
+        "item" : "Medellín",
+        "count" : "93"
+      }, {
+        "item" : "Villavicencio",
+        "count" : "50"
+      }, {
+        "item" : "Cartagena",
+        "count" : "46"
+      }, {
+        "item" : "Santa Marta",
+        "count" : "41"
+      }, {
+        "item" : "Bucaramanga",
+        "count" : "37"
+      }, {
+        "item" : "Popayán",
+        "count" : "37"
+      }, {
+        "item" : "Pasto",
+        "count" : "33"
+      }, {
+        "item" : "Montería",
+        "count" : "32"
+      }, {
+        "item" : "Barranquilla",
+        "count" : "30"
+      }, {
+        "item" : "Ibagué",
+        "count" : "28"
+      }, {
+        "item" : "Soacha",
+        "count" : "24"
+      }, {
+        "item" : "Valledupar",
+        "count" : "23"
+      }, {
+        "item" : "Neiva",
+        "count" : "20"
+      }, {
+        "item" : "Soledad",
+        "count" : "19"
+      }, {
+        "item" : "Pereira",
+        "count" : "19"
+      }, {
+        "item" : "Mocoa",
+        "count" : "18"
+      }, {
+        "item" : "Florencia",
+        "count" : "18"
+      }, {
+        "item" : "Palmira",
+        "count" : "17"
+      } ],
+      "smallest" : "Abejorral",
+      "count" : "2221",
+      "cardinality" : "2221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630473060,
+    "name" : "Delito",
+    "dataTypeName" : "text",
+    "description" : "Delito según como esté tipicado en el Código Penal Colombiano",
+    "fieldName" : "delito",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139559875,
+    "cachedContents" : {
+      "non_null" : "2221",
+      "largest" : "ARTÍCULO 219 A. UTILIZACIÓN O FACILITACIÓN DE MEDIOS DE COMUNICACIÓN PARA OFRECER SERVICIOS SEXUALES DE MENORES",
+      "null" : "0",
+      "top" : [ {
+        "item" : "ARTÍCULO 209. ACTOS SEXUALES CON MENOR DE 14 AÑOS",
+        "count" : "685"
+      }, {
+        "item" : "ARTÍCULO 208. ACCESO CARNAL ABUSIVO CON MENOR DE 14 AÑOS",
+        "count" : "487"
+      }, {
+        "item" : "ARTÍCULO 205. ACCESO CARNAL VIOLENTO",
+        "count" : "400"
+      }, {
+        "item" : "ARTÍCULO 206. ACTO SEXUAL VIOLENTO",
+        "count" : "233"
+      }, {
+        "item" : "ARTÍCULO 210. ACCESO CARNAL O ACTO SEXUAL ABUSIVO CON INCAPAZ DE RESISTIR",
+        "count" : "70"
+      }, {
+        "item" : "ARTÍCULO 218. PORNOGRAFÍA CON MENORES",
+        "count" : "50"
+      }, {
+        "item" : "ARTÍCULO 211. ACCESO CARNAL VIOLENTO (CIRCUNSTANCIAS AGRAVACIÓN)",
+        "count" : "39"
+      }, {
+        "item" : "ARTÍCULO 211. ACTOS SEXUALES CON MENOR DE 14 AÑOS (CIRCUNSTANCIAS DE AGRAVACIÓN)",
+        "count" : "38"
+      }, {
+        "item" : "ARTÍCULO 217 A. DEMANDA DE EXPLOTACION SEXUAL COMERCIAL DE PERSONA MENOR DE 18 AÑOS DE EDAD",
+        "count" : "35"
+      }, {
+        "item" : "ARTÍCULO 211. ACCESO CARNAL ABUSIVO CON MENOR DE 14 AÑOS (CIRCUNSTANCIAS AGRAVACIÓN)",
+        "count" : "34"
+      }, {
+        "item" : "ARTÍCULO 210 A. ACOSO SEXUAL",
+        "count" : "34"
+      }, {
+        "item" : "ARTÍCULO 207. ACCESO CARNAL O ACTO SEXUAL EN PERSONA PUESTA EN INCAPACIDAD DE RESISTIR",
+        "count" : "33"
+      }, {
+        "item" : "ARTÍCULO 211. ACCESO CARNAL O ACTO SEXUAL EN PERSONA PUESTA EN INCAPACIDAD DE RESISTIR  (CIRCUNSTANC",
+        "count" : "19"
+      }, {
+        "item" : "ARTÍCULO 211. ACTO SEXUAL VIOLENTO (CIRCUNSTANCIAS DE AGRAVACIÓN)",
+        "count" : "17"
+      }, {
+        "item" : "ARTÍCULO 213 A. PROXENETISMO CON MENOR DE EDAD",
+        "count" : "14"
+      }, {
+        "item" : "ARTÍCULO 212. ACCESO CARNAL",
+        "count" : "12"
+      }, {
+        "item" : "ARTÍCULO 212A. VIOLENCIA",
+        "count" : "5"
+      }, {
+        "item" : "ARTÍCULO 211. ACCESO CARNAL O ACTO SEXUAL ABUSIVO CON INCAPAZ DE RESISTIR (CIRCUNSTANCIAS AGRAVACIÓN",
+        "count" : "5"
+      }, {
+        "item" : "ARTÍCULO 217. ESTÍMULO A LA PROSTITUCIÓN DE MENORES",
+        "count" : "4"
+      }, {
+        "item" : "ARTÍCULO 213. INDUCCIÓN A LA PROSTITUCIÓN",
+        "count" : "4"
+      } ],
+      "smallest" : "ARTÍCULO 205. ACCESO CARNAL VIOLENTO",
+      "count" : "2221",
+      "cardinality" : "2221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630473061,
+    "name" : "Circunstancia de la Captura",
+    "dataTypeName" : "text",
+    "description" : "Describir si fue realizada por orde judicial o en flagrancia",
+    "fieldName" : "circunstacia_de_la_captura",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139559876,
+    "cachedContents" : {
+      "non_null" : "2221",
+      "largest" : "ORDEN JUDICIAL LEY 906",
+      "null" : "0",
+      "top" : [ {
+        "item" : "ORDEN JUDICIAL LEY 906",
+        "count" : "1673"
+      }, {
+        "item" : "FLAGRANCIA LEY 906",
+        "count" : "509"
+      }, {
+        "item" : "ORDEN JUDICIAL LEY 600",
+        "count" : "39"
+      } ],
+      "smallest" : "FLAGRANCIA LEY 906",
+      "count" : "2221",
+      "cardinality" : "2221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630473062,
+    "name" : "Nacionalidad",
+    "dataTypeName" : "text",
+    "description" : "Nacionalidad de la persona capturada",
+    "fieldName" : "nacionalidad",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139559877,
+    "cachedContents" : {
+      "non_null" : "2221",
+      "largest" : "VENEZUELA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "COLOMBIA",
+        "count" : "2128"
+      }, {
+        "item" : "VENEZUELA",
+        "count" : "47"
+      }, {
+        "item" : "-",
+        "count" : "26"
+      }, {
+        "item" : "ESTADOS UNIDOS DE AMERICA",
+        "count" : "7"
+      }, {
+        "item" : "PERU",
+        "count" : "6"
+      }, {
+        "item" : "ECUADOR",
+        "count" : "3"
+      }, {
+        "item" : "MEXICO",
+        "count" : "2"
+      }, {
+        "item" : "ISRAEL",
+        "count" : "2"
+      } ],
+      "smallest" : "-",
+      "count" : "2221",
+      "cardinality" : "2221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630473063,
+    "name" : "Género",
+    "dataTypeName" : "text",
+    "description" : "Describir el género de la persona capturada",
+    "fieldName" : "genero",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139559878,
+    "cachedContents" : {
+      "non_null" : "2221",
+      "largest" : "MASCULINO",
+      "null" : "0",
+      "top" : [ {
+        "item" : "MASCULINO",
+        "count" : "2164"
+      }, {
+        "item" : "FEMENINO",
+        "count" : "57"
+      } ],
+      "smallest" : "FEMENINO",
+      "count" : "2221",
+      "cardinality" : "2221"
+    },
+    "format" : { }
+  }, {
+    "id" : 630473064,
+    "name" : "Zona",
+    "dataTypeName" : "text",
+    "description" : "Descripción de la zona donde se realiza la captura",
+    "fieldName" : "zona",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139559879,
+    "cachedContents" : {
+      "non_null" : "2221",
+      "largest" : "URBANA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "URBANA",
+        "count" : "1989"
+      }, {
+        "item" : "RURAL",
+        "count" : "232"
+      } ],
+      "smallest" : "RURAL",
+      "count" : "2221",
+      "cardinality" : "2221"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Creative Commons Attribution | Share Alike 4.0 International",
+    "logoUrl" : "images/licenses/cc30bysa.png",
+    "termsLink" : "http://creativecommons.org/licenses/by-sa/4.0/legalcode"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Información de la Entidad" : {
+        "Municipio" : "Bogotá D.C.",
+        "Nombre de la Entidad" : "Dirección General de la Policía Nacional - DIPON, Bogotá D.C.",
+        "DIVIPOLA Municipio" : "11001",
+        "Orden" : "Nacional",
+        "Sector" : "Defensa",
+        "Área o dependencia" : "Área de pr",
+        "Departamento" : "Bogotá D.C."
+      },
+      "Información de Datos" : {
+        "Cobertura Geográfica" : "Nacional",
+        "Idioma" : "Español",
+        "Frecuencia de Actualización" : "Semestral"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "kvuz-hirr",
+    "displayName" : "Dirección de Protección y Servicios Especiales",
+    "profileImageUrlLarge" : "/api/users/kvuz-hirr/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/kvuz-hirr/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/kvuz-hirr/profile_images/TINY",
+    "screenName" : "Dirección de Protección y Servicios Especiales",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "kvuz-hirr",
+    "displayName" : "Dirección de Protección y Servicios Especiales",
+    "profileImageUrlLarge" : "/api/users/kvuz-hirr/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/kvuz-hirr/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/kvuz-hirr/profile_images/TINY",
+    "screenName" : "Dirección de Protección y Servicios Especiales",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "capturas", "niñas y niños", "sexual" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

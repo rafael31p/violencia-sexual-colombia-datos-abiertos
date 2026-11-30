@@ -1,0 +1,3206 @@
+{
+  "id" : "ji8i-4anb",
+  "name" : "MEN_ESTADISTICAS_EN_EDUCACION_EN_PREESCOLAR, BÁSICA Y MEDIA_POR_DEPARTAMENTO",
+  "assetType" : "dataset",
+  "attribution" : "Ministerio de Educación Nacional - MinEducación, Bogotá D.C.",
+  "attributionLink" : "http://www.mineducacion.gov.co",
+  "averageRating" : 0,
+  "category" : "Educación",
+  "createdAt" : 1477581585,
+  "description" : "El conjunto de datos contiene los principales indicadores de los niveles preescolar, básica y media discriminados por Departamento desde el año 2011 hasta 2024.\n\nEste conjunto de datos se puede relacionar con el de matrícula en educación preescolar, básica y media donde se presenta la caracterización de los estudiantes que permiten obtener información para comprender el comportamiento de los indicadores\n\nNOTA:  Para las tasas de cobertura bruta y neta  2019  y 2018 se realizarron con las proyecciones de población Censo 2018.\n\nlas cifras 2020 son preliminares sin inlcuir auditorias\n\nCabe mencionar que los datos de cada indicador esta con punto decimal, al momento de exportar los datos se multiplica por 100, para convertirlo a porcentajes.\n\npara mas detalle puede consultar las notas explicativas, publicadas en el portal, dar clic en el siguiente link http://bi.mineducacion.gov.co:8380/eportal/web/planeacion-basica/documentos?p_p_id=110_INSTANCE_ex7X&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-1&p_p_col_count=1&_110_INSTANCE_ex7X_struts_action=%2Fdocument_library_display%2Fview_file_entry&_110_INSTANCE_ex7X_redirect=http%3A%2F%2Fbi.mineducacion.gov.co%3A8380%2Feportal%2Fweb%2Fplaneacion-basica%2Fdocumentos%2F-%2Fdocument_library_display%2Fex7X%2Fview%2F111648%3F_110_INSTANCE_ex7X_redirect%3Dhttp%253A%252F%252Fbi.mineducacion.gov.co%253A8380%252Feportal%252Fweb%252Fplaneacion-basica%252Fdocumentos%253Fp_p_id%253D110_INSTANCE_ex7X%2526p_p_lifecycle%253D0%2526p_p_state%253Dnormal%2526p_p_mode%253Dview%2526p_p_col_id%253Dcolumn-1%2526p_p_col_count%253D1&_110_INSTANCE_ex7X_fileEntryId=111654",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 24257,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "CC_40_BY_SA",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 6,
+  "oid" : 35973266,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1607722479,
+  "publicationGroup" : 13874489,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1763069502,
+  "rowsUpdatedBy" : "ymvt-n7h8",
+  "tableId" : 17854654,
+  "totalTimesRated" : 0,
+  "viewCount" : 206393,
+  "viewLastModified" : 1779126728,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1533762202,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 3015943,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1533762202,
+    "targetAudience" : "public",
+    "workflowId" : 2188,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "ymvt-n7h8",
+      "displayName" : "Ministerio de Educación Nacional"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 513723380,
+    "name" : "AÑO",
+    "dataTypeName" : "number",
+    "description" : "Vigencia del indicador",
+    "fieldName" : "ano",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 39703971,
+    "width" : 120,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "2024",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2021",
+        "count" : "33"
+      }, {
+        "item" : "2022",
+        "count" : "33"
+      }, {
+        "item" : "2018",
+        "count" : "33"
+      }, {
+        "item" : "2012",
+        "count" : "33"
+      }, {
+        "item" : "2011",
+        "count" : "33"
+      }, {
+        "item" : "2016",
+        "count" : "33"
+      }, {
+        "item" : "2015",
+        "count" : "33"
+      }, {
+        "item" : "2024",
+        "count" : "33"
+      }, {
+        "item" : "2019",
+        "count" : "33"
+      }, {
+        "item" : "2023",
+        "count" : "33"
+      }, {
+        "item" : "2014",
+        "count" : "33"
+      }, {
+        "item" : "2013",
+        "count" : "33"
+      }, {
+        "item" : "2017",
+        "count" : "33"
+      }, {
+        "item" : "2020",
+        "count" : "33"
+      } ],
+      "smallest" : "2011",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "center"
+    }
+  }, {
+    "id" : 513723381,
+    "name" : "CÓDIGO_DEPARTAMENTO",
+    "dataTypeName" : "number",
+    "description" : "Código DANE del Departamento ",
+    "fieldName" : "c_digo_departamento",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 39703972,
+    "width" : 237,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "99",
+      "null" : "0",
+      "top" : [ {
+        "item" : "19",
+        "count" : "14"
+      }, {
+        "item" : "13",
+        "count" : "14"
+      }, {
+        "item" : "88",
+        "count" : "14"
+      }, {
+        "item" : "17",
+        "count" : "14"
+      }, {
+        "item" : "91",
+        "count" : "14"
+      }, {
+        "item" : "66",
+        "count" : "14"
+      }, {
+        "item" : "99",
+        "count" : "14"
+      }, {
+        "item" : "52",
+        "count" : "14"
+      }, {
+        "item" : "73",
+        "count" : "14"
+      }, {
+        "item" : "76",
+        "count" : "14"
+      }, {
+        "item" : "95",
+        "count" : "14"
+      }, {
+        "item" : "27",
+        "count" : "14"
+      }, {
+        "item" : "68",
+        "count" : "14"
+      }, {
+        "item" : "18",
+        "count" : "14"
+      }, {
+        "item" : "20",
+        "count" : "14"
+      }, {
+        "item" : "25",
+        "count" : "14"
+      }, {
+        "item" : "5",
+        "count" : "14"
+      }, {
+        "item" : "11",
+        "count" : "14"
+      }, {
+        "item" : "41",
+        "count" : "14"
+      }, {
+        "item" : "44",
+        "count" : "14"
+      } ],
+      "smallest" : "5",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "center"
+    }
+  }, {
+    "id" : 513723382,
+    "name" : "DEPARTAMENTO",
+    "dataTypeName" : "text",
+    "description" : "Nombre del Departamento",
+    "fieldName" : "departamento",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 39703973,
+    "width" : 244,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "Vichada",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Atlántico",
+        "count" : "14"
+      }, {
+        "item" : "Cundinamarca",
+        "count" : "14"
+      }, {
+        "item" : "Bolívar",
+        "count" : "14"
+      }, {
+        "item" : "Casanare",
+        "count" : "14"
+      }, {
+        "item" : "Guainía",
+        "count" : "14"
+      }, {
+        "item" : "Tolima",
+        "count" : "14"
+      }, {
+        "item" : "Meta",
+        "count" : "14"
+      }, {
+        "item" : "Antioquia",
+        "count" : "14"
+      }, {
+        "item" : "Chocó",
+        "count" : "14"
+      }, {
+        "item" : "Boyacá",
+        "count" : "14"
+      }, {
+        "item" : "Santander",
+        "count" : "14"
+      }, {
+        "item" : "Caquetá",
+        "count" : "14"
+      }, {
+        "item" : "Archipiélago de San Andrés, Providencia y Santa Catalina",
+        "count" : "14"
+      }, {
+        "item" : "Córdoba",
+        "count" : "14"
+      }, {
+        "item" : "Guaviare",
+        "count" : "14"
+      }, {
+        "item" : "Sucre",
+        "count" : "14"
+      }, {
+        "item" : "Arauca",
+        "count" : "14"
+      }, {
+        "item" : "Amazonas",
+        "count" : "14"
+      }, {
+        "item" : "Nariño",
+        "count" : "14"
+      }, {
+        "item" : "Magdalena",
+        "count" : "14"
+      } ],
+      "smallest" : "Amazonas",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 513723383,
+    "name" : "POBLACIÓN_5_16",
+    "dataTypeName" : "text",
+    "description" : "Población en edad teórica de estudiar (5 a 16 años) según proyecciones de población del DANE",
+    "fieldName" : "poblacion_5_16",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 115198790,
+    "width" : 189,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "98675",
+      "null" : "0",
+      "top" : [ {
+        "item" : "11920",
+        "count" : "2"
+      }, {
+        "item" : "10796",
+        "count" : "1"
+      }, {
+        "item" : "187946",
+        "count" : "1"
+      }, {
+        "item" : "81190",
+        "count" : "1"
+      }, {
+        "item" : "521917",
+        "count" : "1"
+      }, {
+        "item" : "217437",
+        "count" : "1"
+      }, {
+        "item" : "201443",
+        "count" : "1"
+      }, {
+        "item" : "331389",
+        "count" : "1"
+      }, {
+        "item" : "218194",
+        "count" : "1"
+      }, {
+        "item" : "263271",
+        "count" : "1"
+      }, {
+        "item" : "242194",
+        "count" : "1"
+      }, {
+        "item" : "80972",
+        "count" : "1"
+      }, {
+        "item" : "22538",
+        "count" : "1"
+      }, {
+        "item" : "12681",
+        "count" : "1"
+      }, {
+        "item" : "11002",
+        "count" : "1"
+      }, {
+        "item" : "145133",
+        "count" : "1"
+      }, {
+        "item" : "234116",
+        "count" : "1"
+      }, {
+        "item" : "161737",
+        "count" : "1"
+      }, {
+        "item" : "330046",
+        "count" : "1"
+      }, {
+        "item" : "92368",
+        "count" : "1"
+      } ],
+      "smallest" : "10726",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723454,
+    "name" : "TASA_MATRICULACIÓN_5_16",
+    "dataTypeName" : "number",
+    "description" : "Proporción de la población entre 5 y 16 años que se encuentra asistiendo al sistema educativo.\n\nCuando las proyecciones de población del DANE no capturan adecuadamente los flujos migratorios internos, puede alcanzar valores mayores al 100%.\n",
+    "fieldName" : "tasa_matriculacion_5_16",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049509,
+    "width" : 267,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "103.94",
+      "null" : "0",
+      "top" : [ {
+        "item" : "90.52",
+        "count" : "3"
+      }, {
+        "item" : "93.59",
+        "count" : "3"
+      }, {
+        "item" : "81.4",
+        "count" : "3"
+      }, {
+        "item" : "83.5",
+        "count" : "3"
+      }, {
+        "item" : "88.8",
+        "count" : "2"
+      }, {
+        "item" : "92.06",
+        "count" : "2"
+      }, {
+        "item" : "90.3",
+        "count" : "2"
+      }, {
+        "item" : "94.06",
+        "count" : "2"
+      }, {
+        "item" : "97.15",
+        "count" : "2"
+      }, {
+        "item" : "77.72",
+        "count" : "2"
+      }, {
+        "item" : "85.89",
+        "count" : "2"
+      }, {
+        "item" : "95.8",
+        "count" : "2"
+      }, {
+        "item" : "90.7",
+        "count" : "2"
+      }, {
+        "item" : "77.8",
+        "count" : "2"
+      }, {
+        "item" : "92.07",
+        "count" : "2"
+      }, {
+        "item" : "92.5",
+        "count" : "2"
+      }, {
+        "item" : "55.51",
+        "count" : "2"
+      }, {
+        "item" : "84.42",
+        "count" : "2"
+      }, {
+        "item" : "84",
+        "count" : "2"
+      }, {
+        "item" : "96.03",
+        "count" : "2"
+      } ],
+      "smallest" : "52.33",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723447,
+    "name" : "COBERTURA_NETA",
+    "dataTypeName" : "number",
+    "description" : "Es la relación entre el número de estudiantes matriculados en transición, primaria, secundaria y media que tienen la edad teórica (5 a 16 años) y el total de la población correspondiente a esa misma edad.\n\nCuando las proyecciones de población del DANE no capturan adecuadamente los flujos migratorios internos, puede alcanzar valores mayores al 100%.\n",
+    "fieldName" : "cobertura_neta",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049502,
+    "width" : 338,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "103.88",
+      "null" : "0",
+      "top" : [ {
+        "item" : "93.43",
+        "count" : "3"
+      }, {
+        "item" : "81.46",
+        "count" : "3"
+      }, {
+        "item" : "95.83",
+        "count" : "3"
+      }, {
+        "item" : "94.28",
+        "count" : "2"
+      }, {
+        "item" : "85.84",
+        "count" : "2"
+      }, {
+        "item" : "90.58",
+        "count" : "2"
+      }, {
+        "item" : "94.01",
+        "count" : "2"
+      }, {
+        "item" : "81.96",
+        "count" : "2"
+      }, {
+        "item" : "93.83",
+        "count" : "2"
+      }, {
+        "item" : "95.89",
+        "count" : "2"
+      }, {
+        "item" : "96.51",
+        "count" : "2"
+      }, {
+        "item" : "89.73",
+        "count" : "2"
+      }, {
+        "item" : "84.57",
+        "count" : "2"
+      }, {
+        "item" : "94.72",
+        "count" : "2"
+      }, {
+        "item" : "74.11",
+        "count" : "2"
+      }, {
+        "item" : "92.4",
+        "count" : "2"
+      }, {
+        "item" : "93.32",
+        "count" : "2"
+      }, {
+        "item" : "90.47",
+        "count" : "2"
+      }, {
+        "item" : "55.51",
+        "count" : "2"
+      }, {
+        "item" : "92.67",
+        "count" : "2"
+      } ],
+      "smallest" : "50.79",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723433,
+    "name" : "COBERTURA_NETA_TRANSICIÓN",
+    "dataTypeName" : "number",
+    "description" : "Es la relación entre el número de estudiantes matriculados en transición que tienen la edad teórica para cursar este nivel (5 años) y el total de la población correspondiente a esa misma edad.\n\nCuando las proyecciones de población del DANE no capturan adecuadamente los flujos migratorios internos, puede alcanzar valores mayores al 100%.\n",
+    "fieldName" : "cobertura_neta_transicion",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049488,
+    "width" : 283,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "88.28",
+      "null" : "0",
+      "top" : [ {
+        "item" : "59.17",
+        "count" : "3"
+      }, {
+        "item" : "68.48",
+        "count" : "2"
+      }, {
+        "item" : "70.66",
+        "count" : "2"
+      }, {
+        "item" : "57.87",
+        "count" : "2"
+      }, {
+        "item" : "55.21",
+        "count" : "2"
+      }, {
+        "item" : "46.22",
+        "count" : "2"
+      }, {
+        "item" : "61.65",
+        "count" : "2"
+      }, {
+        "item" : "65.58",
+        "count" : "2"
+      }, {
+        "item" : "73.12",
+        "count" : "2"
+      }, {
+        "item" : "58.96",
+        "count" : "2"
+      }, {
+        "item" : "51.39",
+        "count" : "2"
+      }, {
+        "item" : "59.59",
+        "count" : "2"
+      }, {
+        "item" : "45.44",
+        "count" : "2"
+      }, {
+        "item" : "54.05",
+        "count" : "2"
+      }, {
+        "item" : "53.13",
+        "count" : "2"
+      }, {
+        "item" : "68.01",
+        "count" : "2"
+      }, {
+        "item" : "71.27",
+        "count" : "2"
+      }, {
+        "item" : "67.15",
+        "count" : "2"
+      }, {
+        "item" : "67.38",
+        "count" : "2"
+      }, {
+        "item" : "67.51",
+        "count" : "2"
+      } ],
+      "smallest" : "19.22",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723437,
+    "name" : "COBERTURA_NETA_PRIMARIA",
+    "dataTypeName" : "number",
+    "description" : "Es la relación entre el número de estudiantes matriculados en primaria que tienen la edad teórica para cursar este nivel (6 a 10 años) y el total de la población correspondiente a esa misma edad.\n\nCuando las proyecciones de población del DANE no capturan adecuadamente los flujos migratorios internos, puede alcanzar valores mayores al 100%.\n",
+    "fieldName" : "cobertura_neta_primaria",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049492,
+    "width" : 257,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "102.76",
+      "null" : "0",
+      "top" : [ {
+        "item" : "93.79",
+        "count" : "3"
+      }, {
+        "item" : "92.31",
+        "count" : "3"
+      }, {
+        "item" : "91.19",
+        "count" : "2"
+      }, {
+        "item" : "83.99",
+        "count" : "2"
+      }, {
+        "item" : "82.17",
+        "count" : "2"
+      }, {
+        "item" : "76.41",
+        "count" : "2"
+      }, {
+        "item" : "92.85",
+        "count" : "2"
+      }, {
+        "item" : "91.01",
+        "count" : "2"
+      }, {
+        "item" : "91.40",
+        "count" : "2"
+      }, {
+        "item" : "85.86",
+        "count" : "2"
+      }, {
+        "item" : "74.82",
+        "count" : "2"
+      }, {
+        "item" : "90.32",
+        "count" : "2"
+      }, {
+        "item" : "92.96",
+        "count" : "2"
+      }, {
+        "item" : "88.03",
+        "count" : "2"
+      }, {
+        "item" : "76.54",
+        "count" : "2"
+      }, {
+        "item" : "93.29",
+        "count" : "2"
+      }, {
+        "item" : "87.47",
+        "count" : "2"
+      }, {
+        "item" : "89.17",
+        "count" : "2"
+      }, {
+        "item" : "102",
+        "count" : "2"
+      }, {
+        "item" : "97.81",
+        "count" : "2"
+      } ],
+      "smallest" : "51.12",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723458,
+    "name" : "COBERTURA_NETA_SECUNDARIA",
+    "dataTypeName" : "number",
+    "description" : "Es la relación entre el número de estudiantes matriculados en secundaria que tienen la edad teórica para cursar este nivel (11 a 14 años) y el total de la población correspondiente a esa misma edad.\n\nCuando las proyecciones de población del DANE no capturan adecuadamente los flujos migratorios internos, puede alcanzar valores mayores al 100%.\n",
+    "fieldName" : "cobertura_neta_secundaria",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049513,
+    "width" : 283,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "91.09",
+      "null" : "0",
+      "top" : [ {
+        "item" : "76.35",
+        "count" : "3"
+      }, {
+        "item" : "75.68",
+        "count" : "2"
+      }, {
+        "item" : "77.81",
+        "count" : "2"
+      }, {
+        "item" : "76.87",
+        "count" : "2"
+      }, {
+        "item" : "83.12",
+        "count" : "2"
+      }, {
+        "item" : "74.7",
+        "count" : "2"
+      }, {
+        "item" : "71.82",
+        "count" : "2"
+      }, {
+        "item" : "54.13",
+        "count" : "2"
+      }, {
+        "item" : "71.27",
+        "count" : "2"
+      }, {
+        "item" : "84.7",
+        "count" : "2"
+      }, {
+        "item" : "78.46",
+        "count" : "2"
+      }, {
+        "item" : "76.79",
+        "count" : "2"
+      }, {
+        "item" : "78.67",
+        "count" : "2"
+      }, {
+        "item" : "74.65",
+        "count" : "2"
+      }, {
+        "item" : "79.23",
+        "count" : "2"
+      }, {
+        "item" : "73.08",
+        "count" : "2"
+      }, {
+        "item" : "82.70",
+        "count" : "2"
+      }, {
+        "item" : "75.23",
+        "count" : "2"
+      }, {
+        "item" : "89.06",
+        "count" : "2"
+      }, {
+        "item" : "75.09",
+        "count" : "2"
+      } ],
+      "smallest" : "24.06",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723439,
+    "name" : "COBERTURA_NETA_MEDIA",
+    "dataTypeName" : "number",
+    "description" : "Es la relación entre el número de estudiantes matriculados en media que tienen la edad teórica para cursar este nivel (15 a 16 años) y el total de la población correspondiente a esa misma edad.\n\nCuando las proyecciones de población del DANE no capturan adecuadamente los flujos migratorios internos, puede alcanzar valores mayores al 100%.\n",
+    "fieldName" : "cobertura_neta_media",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049494,
+    "width" : 247,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "65.32",
+      "null" : "0",
+      "top" : [ {
+        "item" : "42.61",
+        "count" : "3"
+      }, {
+        "item" : "39.77",
+        "count" : "3"
+      }, {
+        "item" : "44.17",
+        "count" : "2"
+      }, {
+        "item" : "39.64",
+        "count" : "2"
+      }, {
+        "item" : "21.91",
+        "count" : "2"
+      }, {
+        "item" : "51.23",
+        "count" : "2"
+      }, {
+        "item" : "53.61",
+        "count" : "2"
+      }, {
+        "item" : "42.26",
+        "count" : "2"
+      }, {
+        "item" : "48.09",
+        "count" : "2"
+      }, {
+        "item" : "50.84",
+        "count" : "2"
+      }, {
+        "item" : "40.52",
+        "count" : "2"
+      }, {
+        "item" : "37.16",
+        "count" : "2"
+      }, {
+        "item" : "43.83",
+        "count" : "2"
+      }, {
+        "item" : "43.79",
+        "count" : "2"
+      }, {
+        "item" : "49.3",
+        "count" : "2"
+      }, {
+        "item" : "47.45",
+        "count" : "2"
+      }, {
+        "item" : "49.97",
+        "count" : "2"
+      }, {
+        "item" : "48.1",
+        "count" : "2"
+      }, {
+        "item" : "58.84",
+        "count" : "2"
+      }, {
+        "item" : "36.99",
+        "count" : "2"
+      } ],
+      "smallest" : "6.79",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723456,
+    "name" : "COBERTURA_BRUTA",
+    "dataTypeName" : "number",
+    "description" : "Es la relación entre el número de estudiantes matriculados en transición, primaria, secundaria y media respecto a la población en edad teórica para cursar estos niveles (5 a 16 años).\n\nEn algunos casos la demanda social es mayor a la población en edad teórica para cursar educación preescolar, básica y media  (5 a 16 años), explicada por estudiantes en extraedad, por lo que el indicador toma valores superiores al 100%.\n",
+    "fieldName" : "cobertura_bruta",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049511,
+    "width" : 393,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "123.04",
+      "null" : "0",
+      "top" : [ {
+        "item" : "96.32",
+        "count" : "4"
+      }, {
+        "item" : "96.69",
+        "count" : "3"
+      }, {
+        "item" : "97.78",
+        "count" : "2"
+      }, {
+        "item" : "104.68",
+        "count" : "2"
+      }, {
+        "item" : "100.66",
+        "count" : "2"
+      }, {
+        "item" : "106.4",
+        "count" : "2"
+      }, {
+        "item" : "101.72",
+        "count" : "2"
+      }, {
+        "item" : "94.76",
+        "count" : "2"
+      }, {
+        "item" : "95.76",
+        "count" : "2"
+      }, {
+        "item" : "93.62",
+        "count" : "2"
+      }, {
+        "item" : "100.22",
+        "count" : "2"
+      }, {
+        "item" : "102.5",
+        "count" : "2"
+      }, {
+        "item" : "101.54",
+        "count" : "2"
+      }, {
+        "item" : "111.61",
+        "count" : "2"
+      }, {
+        "item" : "103.67",
+        "count" : "2"
+      }, {
+        "item" : "102.48",
+        "count" : "2"
+      }, {
+        "item" : "103.53",
+        "count" : "2"
+      }, {
+        "item" : "106.28",
+        "count" : "2"
+      }, {
+        "item" : "101.86",
+        "count" : "2"
+      }, {
+        "item" : "106.49",
+        "count" : "2"
+      } ],
+      "smallest" : "59.79",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723442,
+    "name" : "COBERTURA_BRUTA_TRANSICIÓN",
+    "dataTypeName" : "number",
+    "description" : "Es la relación entre el número de estudiantes matriculados en transición respecto a la población en edad teórica para cursar este nivel (5 años).\n\nEn algunos casos la demanda social es mayor a la población en edad teórica para cursar este nivel (5 años), explicada por estudiantes en extraedad, por lo que el indicador toma valores superiores al 100%.\n",
+    "fieldName" : "cobertura_bruta_transicion",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049497,
+    "width" : 288,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "144.97",
+      "null" : "0",
+      "top" : [ {
+        "item" : "106.3",
+        "count" : "2"
+      }, {
+        "item" : "94.58",
+        "count" : "2"
+      }, {
+        "item" : "87.56",
+        "count" : "2"
+      }, {
+        "item" : "99.08",
+        "count" : "2"
+      }, {
+        "item" : "92.26",
+        "count" : "2"
+      }, {
+        "item" : "83.77",
+        "count" : "2"
+      }, {
+        "item" : "83.89",
+        "count" : "2"
+      }, {
+        "item" : "85.2",
+        "count" : "2"
+      }, {
+        "item" : "94.38",
+        "count" : "2"
+      }, {
+        "item" : "96.25",
+        "count" : "1"
+      }, {
+        "item" : "94.31",
+        "count" : "1"
+      }, {
+        "item" : "117.14",
+        "count" : "1"
+      }, {
+        "item" : "112.75",
+        "count" : "1"
+      }, {
+        "item" : "79.38",
+        "count" : "1"
+      }, {
+        "item" : "77.61",
+        "count" : "1"
+      }, {
+        "item" : "91.67",
+        "count" : "1"
+      }, {
+        "item" : "79.16",
+        "count" : "1"
+      }, {
+        "item" : "95.89",
+        "count" : "1"
+      }, {
+        "item" : "81.17",
+        "count" : "1"
+      }, {
+        "item" : "82.14",
+        "count" : "1"
+      } ],
+      "smallest" : "32.03",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723428,
+    "name" : "COBERTURA_BRUTA_PRIMARIA",
+    "dataTypeName" : "number",
+    "description" : "Es la relación entre el número de estudiantes matriculados en primaria respecto a la población en edad teórica para cursar este nivel (6 a 10 años).\n\nEn algunos casos la demanda social es mayor a la población en edad teórica para cursar este nivel (6 a 10 años), explicada por estudiantes en extraedad, por lo que el indicador toma valores superiores al 100%.\n",
+    "fieldName" : "cobertura_bruta_primaria",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049483,
+    "width" : 267,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "150.84",
+      "null" : "0",
+      "top" : [ {
+        "item" : "106.21",
+        "count" : "2"
+      }, {
+        "item" : "107.37",
+        "count" : "2"
+      }, {
+        "item" : "76.07",
+        "count" : "2"
+      }, {
+        "item" : "119.02",
+        "count" : "2"
+      }, {
+        "item" : "108.98",
+        "count" : "2"
+      }, {
+        "item" : "103.96",
+        "count" : "2"
+      }, {
+        "item" : "93.86",
+        "count" : "2"
+      }, {
+        "item" : "111.69",
+        "count" : "2"
+      }, {
+        "item" : "109.84",
+        "count" : "2"
+      }, {
+        "item" : "106.93",
+        "count" : "2"
+      }, {
+        "item" : "101.34",
+        "count" : "2"
+      }, {
+        "item" : "129.12",
+        "count" : "2"
+      }, {
+        "item" : "105.58",
+        "count" : "2"
+      }, {
+        "item" : "104.13",
+        "count" : "2"
+      }, {
+        "item" : "114.83",
+        "count" : "2"
+      }, {
+        "item" : "118.57",
+        "count" : "2"
+      }, {
+        "item" : "108.4",
+        "count" : "2"
+      }, {
+        "item" : "103.97",
+        "count" : "2"
+      }, {
+        "item" : "100.14",
+        "count" : "2"
+      }, {
+        "item" : "114.3",
+        "count" : "2"
+      } ],
+      "smallest" : "72.05",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723450,
+    "name" : "COBERTURA_BRUTA_SECUNDARIA",
+    "dataTypeName" : "number",
+    "description" : "Es la relación entre el número de estudiantes matriculados en secundaria respecto a la población en edad teórica para cursar este nivel (11 a 14 años).\n\nEn algunos casos la demanda social es mayor a la población en edad teórica para cursar este nivel (11 a 14 años), explicada por estudiantes en extraedad, por lo que el indicador toma valores superiores al 100%.\n",
+    "fieldName" : "cobertura_bruta_secundaria",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049505,
+    "width" : 285,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "126.23",
+      "null" : "0",
+      "top" : [ {
+        "item" : "106.3",
+        "count" : "3"
+      }, {
+        "item" : "105.96",
+        "count" : "2"
+      }, {
+        "item" : "99.47",
+        "count" : "2"
+      }, {
+        "item" : "108.63",
+        "count" : "2"
+      }, {
+        "item" : "107.54",
+        "count" : "2"
+      }, {
+        "item" : "110.95",
+        "count" : "2"
+      }, {
+        "item" : "111.24",
+        "count" : "2"
+      }, {
+        "item" : "111.81",
+        "count" : "2"
+      }, {
+        "item" : "106.98",
+        "count" : "2"
+      }, {
+        "item" : "101.13",
+        "count" : "2"
+      }, {
+        "item" : "113.31",
+        "count" : "2"
+      }, {
+        "item" : "117.06",
+        "count" : "2"
+      }, {
+        "item" : "105.6",
+        "count" : "2"
+      }, {
+        "item" : "105.22",
+        "count" : "2"
+      }, {
+        "item" : "110.57",
+        "count" : "2"
+      }, {
+        "item" : "106.48",
+        "count" : "2"
+      }, {
+        "item" : "102.87",
+        "count" : "2"
+      }, {
+        "item" : "94.27",
+        "count" : "2"
+      }, {
+        "item" : "105.88",
+        "count" : "2"
+      }, {
+        "item" : "98.73",
+        "count" : "2"
+      } ],
+      "smallest" : "43.77",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723438,
+    "name" : "COBERTURA_BRUTA_MEDIA",
+    "dataTypeName" : "number",
+    "description" : "Es la relación entre el número de estudiantes matriculados en media respecto a la población en edad teórica para cursar este nivel (15 a 16 años).\n\nEn algunos casos la demanda social es mayor a la población en edad teórica para cursar este nivel (15 a 16 años), explicada por estudiantes en extraedad, por lo que el indicador toma valores superiores al 100%.\n",
+    "fieldName" : "cobertura_bruta_media",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049493,
+    "width" : 352,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "107.3",
+      "null" : "0",
+      "top" : [ {
+        "item" : "74.99",
+        "count" : "2"
+      }, {
+        "item" : "90.92",
+        "count" : "2"
+      }, {
+        "item" : "76.86",
+        "count" : "2"
+      }, {
+        "item" : "84.94",
+        "count" : "2"
+      }, {
+        "item" : "95.86",
+        "count" : "2"
+      }, {
+        "item" : "84.06",
+        "count" : "2"
+      }, {
+        "item" : "100.81",
+        "count" : "2"
+      }, {
+        "item" : "56.24",
+        "count" : "2"
+      }, {
+        "item" : "87.61",
+        "count" : "2"
+      }, {
+        "item" : "83.2",
+        "count" : "2"
+      }, {
+        "item" : "81.77",
+        "count" : "2"
+      }, {
+        "item" : "71.87",
+        "count" : "2"
+      }, {
+        "item" : "75.5",
+        "count" : "2"
+      }, {
+        "item" : "87.74",
+        "count" : "2"
+      }, {
+        "item" : "67.01",
+        "count" : "2"
+      }, {
+        "item" : "85.64",
+        "count" : "2"
+      }, {
+        "item" : "88.49",
+        "count" : "1"
+      }, {
+        "item" : "79.37",
+        "count" : "1"
+      }, {
+        "item" : "37.78",
+        "count" : "1"
+      }, {
+        "item" : "84",
+        "count" : "1"
+      } ],
+      "smallest" : "23.92",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723395,
+    "name" : "TAMAÑO_PROMEDIO_DE_GRUPO",
+    "dataTypeName" : "number",
+    "description" : "Corresponde al número promedio de estudiantes por grupo. Para su cálculo considera la matrícula y el número de grupos tanto del sector oficial como del no oficial",
+    "fieldName" : "tamano_promedio_grupo",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 39703986,
+    "width" : 299,
+    "cachedContents" : {
+      "non_null" : "231",
+      "largest" : "32237",
+      "null" : "231",
+      "top" : [ {
+        "item" : "20.22",
+        "count" : "2"
+      }, {
+        "item" : "21.18",
+        "count" : "2"
+      }, {
+        "item" : "17.86",
+        "count" : "2"
+      }, {
+        "item" : "19.59",
+        "count" : "2"
+      }, {
+        "item" : "22.35",
+        "count" : "2"
+      }, {
+        "item" : "24.81",
+        "count" : "2"
+      }, {
+        "item" : "14.92",
+        "count" : "1"
+      }, {
+        "item" : "14.69",
+        "count" : "1"
+      }, {
+        "item" : "14.21",
+        "count" : "1"
+      }, {
+        "item" : "15.7",
+        "count" : "1"
+      }, {
+        "item" : "16.46",
+        "count" : "1"
+      }, {
+        "item" : "16.78",
+        "count" : "1"
+      }, {
+        "item" : "17.07",
+        "count" : "1"
+      }, {
+        "item" : "17.38",
+        "count" : "1"
+      }, {
+        "item" : "15.67",
+        "count" : "1"
+      }, {
+        "item" : "14.63",
+        "count" : "1"
+      }, {
+        "item" : "17.76",
+        "count" : "1"
+      }, {
+        "item" : "15.28",
+        "count" : "1"
+      }, {
+        "item" : "18.29",
+        "count" : "1"
+      }, {
+        "item" : "17.62",
+        "count" : "1"
+      } ],
+      "smallest" : "13.21",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723396,
+    "name" : "SEDES_CONECTADAS_A_INTERNET",
+    "dataTypeName" : "text",
+    "description" : "Indica el porcentaje de sedes oficiales de Una Entidad Territorial Certificada que se encuentran conectadas a una red de Internet.",
+    "fieldName" : "sedes_conectadas_a_internet",
+    "position" : 17,
+    "renderTypeName" : "text",
+    "tableColumnId" : 115198796,
+    "width" : 373,
+    "cachedContents" : {
+      "non_null" : "231",
+      "largest" : "99.86",
+      "null" : "231",
+      "top" : [ {
+        "item" : "32.01",
+        "count" : "2"
+      }, {
+        "item" : "79.17",
+        "count" : "2"
+      }, {
+        "item" : "30.49",
+        "count" : "2"
+      }, {
+        "item" : "16.67",
+        "count" : "2"
+      }, {
+        "item" : "16.36",
+        "count" : "2"
+      }, {
+        "item" : "33.44",
+        "count" : "2"
+      }, {
+        "item" : "8.3",
+        "count" : "2"
+      }, {
+        "item" : "30.69",
+        "count" : "2"
+      }, {
+        "item" : "10.73",
+        "count" : "1"
+      }, {
+        "item" : "47.77",
+        "count" : "1"
+      }, {
+        "item" : "26.42",
+        "count" : "1"
+      }, {
+        "item" : "95.39",
+        "count" : "1"
+      }, {
+        "item" : "30.51",
+        "count" : "1"
+      }, {
+        "item" : "49.46",
+        "count" : "1"
+      }, {
+        "item" : "99.44",
+        "count" : "1"
+      }, {
+        "item" : "11.9",
+        "count" : "1"
+      }, {
+        "item" : "27.8",
+        "count" : "1"
+      }, {
+        "item" : "42.16",
+        "count" : "1"
+      }, {
+        "item" : "25.83",
+        "count" : "1"
+      }, {
+        "item" : "29.7",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723445,
+    "name" : "DESERCIÓN",
+    "dataTypeName" : "number",
+    "description" : "Tasa de deserción intra - anual del sector oficial. Identifica la proporción de alumnos matriculados que por factores culturales, coyunturales o de prestación del servicio educativo, abandonan sus estudios durante el año lectivo.",
+    "fieldName" : "desercion",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049500,
+    "width" : 208,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "10.94",
+      "null" : "0",
+      "top" : [ {
+        "item" : "4.02",
+        "count" : "5"
+      }, {
+        "item" : "3.67",
+        "count" : "5"
+      }, {
+        "item" : "3.29",
+        "count" : "4"
+      }, {
+        "item" : "3.04",
+        "count" : "4"
+      }, {
+        "item" : "3.53",
+        "count" : "4"
+      }, {
+        "item" : "3.97",
+        "count" : "4"
+      }, {
+        "item" : "2.78",
+        "count" : "4"
+      }, {
+        "item" : "3.68",
+        "count" : "4"
+      }, {
+        "item" : "4.47",
+        "count" : "3"
+      }, {
+        "item" : "3.98",
+        "count" : "3"
+      }, {
+        "item" : "3.07",
+        "count" : "3"
+      }, {
+        "item" : "4.38",
+        "count" : "3"
+      }, {
+        "item" : "2.08",
+        "count" : "3"
+      }, {
+        "item" : "4.01",
+        "count" : "3"
+      }, {
+        "item" : "4.54",
+        "count" : "3"
+      }, {
+        "item" : "4.2",
+        "count" : "3"
+      }, {
+        "item" : "3.02",
+        "count" : "3"
+      }, {
+        "item" : "3.03",
+        "count" : "3"
+      }, {
+        "item" : "4.7",
+        "count" : "3"
+      }, {
+        "item" : "4.79",
+        "count" : "3"
+      } ],
+      "smallest" : "0.46",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723429,
+    "name" : "DESERCIÓN_TRANSICIÓN",
+    "dataTypeName" : "number",
+    "description" : "Tasa de deserción intra - anual del sector oficial en transición. Identifica la proporción de alumnos matriculados que por factores culturales, coyunturales o de prestación del servicio educativo, abandonan sus estudios durante el año lectivo.",
+    "fieldName" : "desercion_transicion",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049484,
+    "width" : 250,
+    "cachedContents" : {
+      "non_null" : "461",
+      "largest" : "20.84",
+      "null" : "1",
+      "top" : [ {
+        "item" : "2.83",
+        "count" : "4"
+      }, {
+        "item" : "3.59",
+        "count" : "4"
+      }, {
+        "item" : "2.99",
+        "count" : "4"
+      }, {
+        "item" : "4",
+        "count" : "4"
+      }, {
+        "item" : "5.31",
+        "count" : "3"
+      }, {
+        "item" : "3.53",
+        "count" : "3"
+      }, {
+        "item" : "3.16",
+        "count" : "3"
+      }, {
+        "item" : "2.13",
+        "count" : "3"
+      }, {
+        "item" : "3.24",
+        "count" : "3"
+      }, {
+        "item" : "6.62",
+        "count" : "3"
+      }, {
+        "item" : "1.8",
+        "count" : "3"
+      }, {
+        "item" : "4.92",
+        "count" : "3"
+      }, {
+        "item" : "4.01",
+        "count" : "3"
+      }, {
+        "item" : "4.81",
+        "count" : "3"
+      }, {
+        "item" : "3.67",
+        "count" : "3"
+      }, {
+        "item" : "4.49",
+        "count" : "3"
+      }, {
+        "item" : "2.01",
+        "count" : "3"
+      }, {
+        "item" : "3.55",
+        "count" : "3"
+      }, {
+        "item" : "2.03",
+        "count" : "3"
+      }, {
+        "item" : "4.63",
+        "count" : "3"
+      } ],
+      "smallest" : "0.29",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723452,
+    "name" : "DESERCIÓN_PRIMARIA",
+    "dataTypeName" : "number",
+    "description" : "Tasa de deserción intra - anual del sector oficial en primaria. Identifica la proporción de alumnos matriculados que por factores culturales, coyunturales o de prestación del servicio educativo, abandonan sus estudios durante el año lectivo.",
+    "fieldName" : "desercion_primaria",
+    "position" : 20,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049507,
+    "width" : 227,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "10.73",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2.97",
+        "count" : "6"
+      }, {
+        "item" : "1.96",
+        "count" : "6"
+      }, {
+        "item" : "3.4",
+        "count" : "5"
+      }, {
+        "item" : "4.36",
+        "count" : "5"
+      }, {
+        "item" : "3.59",
+        "count" : "4"
+      }, {
+        "item" : "2.99",
+        "count" : "4"
+      }, {
+        "item" : "3.09",
+        "count" : "4"
+      }, {
+        "item" : "2.24",
+        "count" : "4"
+      }, {
+        "item" : "2.34",
+        "count" : "3"
+      }, {
+        "item" : "2.87",
+        "count" : "3"
+      }, {
+        "item" : "2.45",
+        "count" : "3"
+      }, {
+        "item" : "3.74",
+        "count" : "3"
+      }, {
+        "item" : "2.54",
+        "count" : "3"
+      }, {
+        "item" : "2.69",
+        "count" : "3"
+      }, {
+        "item" : "2.38",
+        "count" : "3"
+      }, {
+        "item" : "1.29",
+        "count" : "3"
+      }, {
+        "item" : "2.17",
+        "count" : "3"
+      }, {
+        "item" : "3.83",
+        "count" : "3"
+      }, {
+        "item" : "2.37",
+        "count" : "3"
+      }, {
+        "item" : "2.48",
+        "count" : "3"
+      } ],
+      "smallest" : "0.34",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723441,
+    "name" : "DESERCIÓN_SECUNDARIA",
+    "dataTypeName" : "number",
+    "description" : "Tasa de deserción intra - anual del sector oficial en secundaria. Identifica la proporción de alumnos matriculados que por factores culturales, coyunturales o de prestación del servicio educativo, abandonan sus estudios durante el año lectivo.",
+    "fieldName" : "desercion_secundaria",
+    "position" : 21,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049496,
+    "width" : 246,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "13.18",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3.6",
+        "count" : "4"
+      }, {
+        "item" : "5.69",
+        "count" : "3"
+      }, {
+        "item" : "4.87",
+        "count" : "3"
+      }, {
+        "item" : "4.68",
+        "count" : "3"
+      }, {
+        "item" : "4.77",
+        "count" : "3"
+      }, {
+        "item" : "3.93",
+        "count" : "3"
+      }, {
+        "item" : "5.01",
+        "count" : "3"
+      }, {
+        "item" : "5.33",
+        "count" : "3"
+      }, {
+        "item" : "3.79",
+        "count" : "3"
+      }, {
+        "item" : "5.05",
+        "count" : "3"
+      }, {
+        "item" : "4.67",
+        "count" : "3"
+      }, {
+        "item" : "3.4",
+        "count" : "3"
+      }, {
+        "item" : "4.9",
+        "count" : "3"
+      }, {
+        "item" : "3.43",
+        "count" : "3"
+      }, {
+        "item" : "2.66",
+        "count" : "3"
+      }, {
+        "item" : "5.17",
+        "count" : "3"
+      }, {
+        "item" : "4.75",
+        "count" : "3"
+      }, {
+        "item" : "4.55",
+        "count" : "2"
+      }, {
+        "item" : "3.72",
+        "count" : "2"
+      }, {
+        "item" : "4.7",
+        "count" : "2"
+      } ],
+      "smallest" : "0.38",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723435,
+    "name" : "DESERCIÓN_MEDIA",
+    "dataTypeName" : "number",
+    "description" : "Tasa de deserción intra - anual del sector oficial en media. Identifica la proporción de alumnos matriculados que por factores culturales, coyunturales o de prestación del servicio educativo, abandonan sus estudios durante el año lectivo.",
+    "fieldName" : "desercion_media",
+    "position" : 22,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049490,
+    "width" : 200,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "29.89",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2.07",
+        "count" : "6"
+      }, {
+        "item" : "2.33",
+        "count" : "5"
+      }, {
+        "item" : "2.51",
+        "count" : "5"
+      }, {
+        "item" : "3.06",
+        "count" : "4"
+      }, {
+        "item" : "2.38",
+        "count" : "4"
+      }, {
+        "item" : "3.02",
+        "count" : "4"
+      }, {
+        "item" : "3.1",
+        "count" : "4"
+      }, {
+        "item" : "2.48",
+        "count" : "4"
+      }, {
+        "item" : "3.71",
+        "count" : "4"
+      }, {
+        "item" : "2.67",
+        "count" : "4"
+      }, {
+        "item" : "2.63",
+        "count" : "4"
+      }, {
+        "item" : "2.8",
+        "count" : "4"
+      }, {
+        "item" : "2.77",
+        "count" : "4"
+      }, {
+        "item" : "2.7",
+        "count" : "3"
+      }, {
+        "item" : "3.13",
+        "count" : "3"
+      }, {
+        "item" : "2.46",
+        "count" : "3"
+      }, {
+        "item" : "3.75",
+        "count" : "3"
+      }, {
+        "item" : "3.31",
+        "count" : "3"
+      }, {
+        "item" : "2.82",
+        "count" : "3"
+      }, {
+        "item" : "2.32",
+        "count" : "3"
+      } ],
+      "smallest" : "0.42",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723448,
+    "name" : "APROBACIÓN",
+    "dataTypeName" : "number",
+    "description" : "Tasa de aprobación de estudiantes del sector oficial. Identifica el porcentaje de alumnos en educación preescolar, básica y media que aprueba de acuerdo con los planes y programas de estudio vigentes.",
+    "fieldName" : "aprobacion",
+    "position" : 23,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049503,
+    "width" : 386,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "99.08",
+      "null" : "0",
+      "top" : [ {
+        "item" : "89.34",
+        "count" : "4"
+      }, {
+        "item" : "90.56",
+        "count" : "4"
+      }, {
+        "item" : "88.68",
+        "count" : "4"
+      }, {
+        "item" : "87.49",
+        "count" : "4"
+      }, {
+        "item" : "88.13",
+        "count" : "4"
+      }, {
+        "item" : "87.41",
+        "count" : "3"
+      }, {
+        "item" : "91.68",
+        "count" : "3"
+      }, {
+        "item" : "88.95",
+        "count" : "3"
+      }, {
+        "item" : "88.64",
+        "count" : "3"
+      }, {
+        "item" : "95.83",
+        "count" : "3"
+      }, {
+        "item" : "92.39",
+        "count" : "3"
+      }, {
+        "item" : "96.29",
+        "count" : "3"
+      }, {
+        "item" : "89.08",
+        "count" : "3"
+      }, {
+        "item" : "93.27",
+        "count" : "3"
+      }, {
+        "item" : "90.55",
+        "count" : "3"
+      }, {
+        "item" : "87.45",
+        "count" : "3"
+      }, {
+        "item" : "88.53",
+        "count" : "3"
+      }, {
+        "item" : "93.5",
+        "count" : "3"
+      }, {
+        "item" : "89.46",
+        "count" : "3"
+      }, {
+        "item" : "89.97",
+        "count" : "2"
+      } ],
+      "smallest" : "72.00",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723443,
+    "name" : "APROBACIÓN_TRANSICIÓN",
+    "dataTypeName" : "number",
+    "description" : "Tasa de aprobación de estudiantes del sector oficial en transición.  Identifica el porcentaje de alumnos en este nivel educativo que aprueba de acuerdo con los planes y programas de estudio vigentes.",
+    "fieldName" : "aprobacion_transicion",
+    "position" : 24,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049498,
+    "width" : 250,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "13.13",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "42"
+      }, {
+        "item" : "0.06",
+        "count" : "8"
+      }, {
+        "item" : "0.23",
+        "count" : "8"
+      }, {
+        "item" : "0.27",
+        "count" : "7"
+      }, {
+        "item" : "0.19",
+        "count" : "7"
+      }, {
+        "item" : "0.21",
+        "count" : "7"
+      }, {
+        "item" : "0.26",
+        "count" : "7"
+      }, {
+        "item" : "0.46",
+        "count" : "7"
+      }, {
+        "item" : "0.22",
+        "count" : "6"
+      }, {
+        "item" : "0.81",
+        "count" : "6"
+      }, {
+        "item" : "0.29",
+        "count" : "6"
+      }, {
+        "item" : "0.03",
+        "count" : "6"
+      }, {
+        "item" : "0.15",
+        "count" : "6"
+      }, {
+        "item" : "0.42",
+        "count" : "6"
+      }, {
+        "item" : "0.12",
+        "count" : "6"
+      }, {
+        "item" : "0.07",
+        "count" : "6"
+      }, {
+        "item" : "0.3",
+        "count" : "6"
+      }, {
+        "item" : "0.34",
+        "count" : "5"
+      }, {
+        "item" : "0.2",
+        "count" : "5"
+      }, {
+        "item" : "0.33",
+        "count" : "5"
+      } ],
+      "smallest" : "0",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723457,
+    "name" : "APROBACIÓN_PRIMARIA",
+    "dataTypeName" : "number",
+    "description" : "Tasa de aprobación de estudiantes del sector oficial en primaria.  Identifica el porcentaje de alumnos en este nivel educativo que aprueba de acuerdo con los planes y programas de estudio vigentes.",
+    "fieldName" : "aprobacion_primaria",
+    "position" : 25,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049512,
+    "width" : 233,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "99.06",
+      "null" : "0",
+      "top" : [ {
+        "item" : "91.59",
+        "count" : "4"
+      }, {
+        "item" : "91.51",
+        "count" : "3"
+      }, {
+        "item" : "93.44",
+        "count" : "3"
+      }, {
+        "item" : "93.88",
+        "count" : "3"
+      }, {
+        "item" : "89.26",
+        "count" : "3"
+      }, {
+        "item" : "92.43",
+        "count" : "3"
+      }, {
+        "item" : "91.34",
+        "count" : "3"
+      }, {
+        "item" : "89.53",
+        "count" : "3"
+      }, {
+        "item" : "91.13",
+        "count" : "3"
+      }, {
+        "item" : "92.31",
+        "count" : "3"
+      }, {
+        "item" : "91.48",
+        "count" : "3"
+      }, {
+        "item" : "90.8",
+        "count" : "3"
+      }, {
+        "item" : "92.49",
+        "count" : "3"
+      }, {
+        "item" : "91.46",
+        "count" : "3"
+      }, {
+        "item" : "93.77",
+        "count" : "2"
+      }, {
+        "item" : "95.24",
+        "count" : "2"
+      }, {
+        "item" : "85.57",
+        "count" : "2"
+      }, {
+        "item" : "92.3",
+        "count" : "2"
+      }, {
+        "item" : "89.23",
+        "count" : "2"
+      }, {
+        "item" : "92.98",
+        "count" : "2"
+      } ],
+      "smallest" : "70.72",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723430,
+    "name" : "APROBACIÓN_SECUNDARIA",
+    "dataTypeName" : "number",
+    "description" : "Tasa de aprobación de estudiantes del sector oficial en secundaria.  Identifica el porcentaje de alumnos en este nivel educativo que aprueba de acuerdo con los planes y programas de estudio vigentes.",
+    "fieldName" : "aprobacion_secundaria",
+    "position" : 26,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049485,
+    "width" : 264,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "13.18",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3.6",
+        "count" : "4"
+      }, {
+        "item" : "5.69",
+        "count" : "3"
+      }, {
+        "item" : "4.87",
+        "count" : "3"
+      }, {
+        "item" : "4.68",
+        "count" : "3"
+      }, {
+        "item" : "4.77",
+        "count" : "3"
+      }, {
+        "item" : "3.93",
+        "count" : "3"
+      }, {
+        "item" : "5.01",
+        "count" : "3"
+      }, {
+        "item" : "5.33",
+        "count" : "3"
+      }, {
+        "item" : "3.79",
+        "count" : "3"
+      }, {
+        "item" : "5.05",
+        "count" : "3"
+      }, {
+        "item" : "4.67",
+        "count" : "3"
+      }, {
+        "item" : "3.4",
+        "count" : "3"
+      }, {
+        "item" : "4.9",
+        "count" : "3"
+      }, {
+        "item" : "3.43",
+        "count" : "3"
+      }, {
+        "item" : "2.66",
+        "count" : "3"
+      }, {
+        "item" : "5.17",
+        "count" : "3"
+      }, {
+        "item" : "4.75",
+        "count" : "3"
+      }, {
+        "item" : "4.55",
+        "count" : "2"
+      }, {
+        "item" : "3.72",
+        "count" : "2"
+      }, {
+        "item" : "4.7",
+        "count" : "2"
+      } ],
+      "smallest" : "0.38",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723434,
+    "name" : "APROBACIÓN_MEDIA",
+    "dataTypeName" : "number",
+    "description" : "Tasa de aprobación de estudiantes del sector oficial en media.  Identifica el porcentaje de alumnos en este nivel educativo que aprueba de acuerdo con los planes y programas de estudio vigentes.",
+    "fieldName" : "aprobacion_media",
+    "position" : 27,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049489,
+    "width" : 224,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "99.49",
+      "null" : "0",
+      "top" : [ {
+        "item" : "91",
+        "count" : "4"
+      }, {
+        "item" : "91.76",
+        "count" : "4"
+      }, {
+        "item" : "91.03",
+        "count" : "3"
+      }, {
+        "item" : "91.1",
+        "count" : "3"
+      }, {
+        "item" : "92.04",
+        "count" : "3"
+      }, {
+        "item" : "92.55",
+        "count" : "3"
+      }, {
+        "item" : "90.76",
+        "count" : "3"
+      }, {
+        "item" : "91.26",
+        "count" : "3"
+      }, {
+        "item" : "91.52",
+        "count" : "3"
+      }, {
+        "item" : "93.2",
+        "count" : "3"
+      }, {
+        "item" : "90.79",
+        "count" : "3"
+      }, {
+        "item" : "96.07",
+        "count" : "3"
+      }, {
+        "item" : "88.39",
+        "count" : "3"
+      }, {
+        "item" : "92.5",
+        "count" : "3"
+      }, {
+        "item" : "88.25",
+        "count" : "2"
+      }, {
+        "item" : "95.9",
+        "count" : "2"
+      }, {
+        "item" : "94.5",
+        "count" : "2"
+      }, {
+        "item" : "92.05",
+        "count" : "2"
+      }, {
+        "item" : "89.06",
+        "count" : "2"
+      }, {
+        "item" : "96.72",
+        "count" : "2"
+      } ],
+      "smallest" : "62.63",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723449,
+    "name" : "REPROBACIÓN",
+    "dataTypeName" : "number",
+    "description" : "Tasa de reprobación de estudiantes del sector oficial. Identifica el porcentaje de alumnos en educación preescolar, básica y media que reprueba de acuerdo con los planes y programas de estudio vigentes.",
+    "fieldName" : "reprobacion",
+    "position" : 28,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049504,
+    "width" : 196,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "19.32",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.01",
+        "count" : "5"
+      }, {
+        "item" : "0",
+        "count" : "4"
+      }, {
+        "item" : "8.92",
+        "count" : "4"
+      }, {
+        "item" : "6.86",
+        "count" : "4"
+      }, {
+        "item" : "6.48",
+        "count" : "3"
+      }, {
+        "item" : "5.14",
+        "count" : "3"
+      }, {
+        "item" : "6.56",
+        "count" : "3"
+      }, {
+        "item" : "6.14",
+        "count" : "3"
+      }, {
+        "item" : "0.03",
+        "count" : "3"
+      }, {
+        "item" : "6.7",
+        "count" : "3"
+      }, {
+        "item" : "6.19",
+        "count" : "3"
+      }, {
+        "item" : "6.07",
+        "count" : "3"
+      }, {
+        "item" : "5.06",
+        "count" : "3"
+      }, {
+        "item" : "8.91",
+        "count" : "3"
+      }, {
+        "item" : "7.09",
+        "count" : "3"
+      }, {
+        "item" : "5.83",
+        "count" : "2"
+      }, {
+        "item" : "12.91",
+        "count" : "2"
+      }, {
+        "item" : "7.02",
+        "count" : "2"
+      }, {
+        "item" : "7.67",
+        "count" : "2"
+      }, {
+        "item" : "7.12",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723451,
+    "name" : "REPROBACIÓN_TRANSICIÓN",
+    "dataTypeName" : "number",
+    "description" : "Tasa de reprobación de estudiantes del sector oficial en transición.  Identifica el porcentaje de alumnos en este nivel educativo que reprueba de acuerdo con los planes y programas de estudio vigentes.",
+    "fieldName" : "reprobacion_transicion",
+    "position" : 29,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049506,
+    "width" : 280,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "17.01",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "36"
+      }, {
+        "item" : "0.06",
+        "count" : "8"
+      }, {
+        "item" : "0.27",
+        "count" : "7"
+      }, {
+        "item" : "0.46",
+        "count" : "7"
+      }, {
+        "item" : "0.26",
+        "count" : "6"
+      }, {
+        "item" : "0.17",
+        "count" : "6"
+      }, {
+        "item" : "0.42",
+        "count" : "6"
+      }, {
+        "item" : "0.07",
+        "count" : "6"
+      }, {
+        "item" : "0.08",
+        "count" : "5"
+      }, {
+        "item" : "0.23",
+        "count" : "5"
+      }, {
+        "item" : "0.4",
+        "count" : "5"
+      }, {
+        "item" : "0.25",
+        "count" : "5"
+      }, {
+        "item" : "0.36",
+        "count" : "5"
+      }, {
+        "item" : "0.77",
+        "count" : "5"
+      }, {
+        "item" : "0.34",
+        "count" : "5"
+      }, {
+        "item" : "0.2",
+        "count" : "5"
+      }, {
+        "item" : "0.15",
+        "count" : "5"
+      }, {
+        "item" : "0.81",
+        "count" : "5"
+      }, {
+        "item" : "0.35",
+        "count" : "4"
+      }, {
+        "item" : "0.3",
+        "count" : "4"
+      } ],
+      "smallest" : "0",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723432,
+    "name" : "REPROBACIÓN_PRIMARIA",
+    "dataTypeName" : "number",
+    "description" : "Tasa de reprobación de estudiantes del sector oficial en primaria.  Identifica el porcentaje de alumnos en este nivel educativo que reprueba de acuerdo con los planes y programas de estudio vigentes.",
+    "fieldName" : "reprobacion_primaria",
+    "position" : 30,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049487,
+    "width" : 251,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "99.06",
+      "null" : "0",
+      "top" : [ {
+        "item" : "91.59",
+        "count" : "4"
+      }, {
+        "item" : "91.51",
+        "count" : "3"
+      }, {
+        "item" : "93.44",
+        "count" : "3"
+      }, {
+        "item" : "93.88",
+        "count" : "3"
+      }, {
+        "item" : "89.26",
+        "count" : "3"
+      }, {
+        "item" : "92.43",
+        "count" : "3"
+      }, {
+        "item" : "91.34",
+        "count" : "3"
+      }, {
+        "item" : "89.53",
+        "count" : "3"
+      }, {
+        "item" : "91.13",
+        "count" : "3"
+      }, {
+        "item" : "92.31",
+        "count" : "3"
+      }, {
+        "item" : "91.48",
+        "count" : "3"
+      }, {
+        "item" : "90.8",
+        "count" : "3"
+      }, {
+        "item" : "92.49",
+        "count" : "3"
+      }, {
+        "item" : "91.46",
+        "count" : "3"
+      }, {
+        "item" : "93.77",
+        "count" : "2"
+      }, {
+        "item" : "95.24",
+        "count" : "2"
+      }, {
+        "item" : "85.57",
+        "count" : "2"
+      }, {
+        "item" : "92.3",
+        "count" : "2"
+      }, {
+        "item" : "89.23",
+        "count" : "2"
+      }, {
+        "item" : "92.98",
+        "count" : "2"
+      } ],
+      "smallest" : "70.72",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723440,
+    "name" : "REPROBACIÓN_SECUNDARIA",
+    "dataTypeName" : "number",
+    "description" : "Tasa de reprobación de estudiantes del sector oficial en secundaria.  Identifica el porcentaje de alumnos en este nivel educativo que reprueba de acuerdo con los planes y programas de estudio vigentes.",
+    "fieldName" : "reprobacion_secundaria",
+    "position" : 31,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049495,
+    "width" : 272,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "24.57",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "15"
+      }, {
+        "item" : "0.76",
+        "count" : "3"
+      }, {
+        "item" : "13.68",
+        "count" : "3"
+      }, {
+        "item" : "11.36",
+        "count" : "3"
+      }, {
+        "item" : "7.89",
+        "count" : "3"
+      }, {
+        "item" : "9.7",
+        "count" : "3"
+      }, {
+        "item" : "10.65",
+        "count" : "3"
+      }, {
+        "item" : "10.2",
+        "count" : "2"
+      }, {
+        "item" : "10.52",
+        "count" : "2"
+      }, {
+        "item" : "7.5",
+        "count" : "2"
+      }, {
+        "item" : "12.06",
+        "count" : "2"
+      }, {
+        "item" : "8.17",
+        "count" : "2"
+      }, {
+        "item" : "10.25",
+        "count" : "2"
+      }, {
+        "item" : "0.17",
+        "count" : "2"
+      }, {
+        "item" : "12.39",
+        "count" : "2"
+      }, {
+        "item" : "10.06",
+        "count" : "2"
+      }, {
+        "item" : "12.14",
+        "count" : "2"
+      }, {
+        "item" : "14.28",
+        "count" : "2"
+      }, {
+        "item" : "12.01",
+        "count" : "2"
+      }, {
+        "item" : "4.75",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723455,
+    "name" : "REPROBACIÓN_MEDIA",
+    "dataTypeName" : "number",
+    "description" : "Tasa de reprobación de estudiantes del sector oficial en media.  Identifica el porcentaje de alumnos en este nivel educativo que reprueba de acuerdo con los planes y programas de estudio vigentes.",
+    "fieldName" : "reprobacion_media",
+    "position" : 32,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049510,
+    "width" : 239,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "17.91",
+      "null" : "0",
+      "top" : [ {
+        "item" : "5.48",
+        "count" : "5"
+      }, {
+        "item" : "5.18",
+        "count" : "4"
+      }, {
+        "item" : "0",
+        "count" : "4"
+      }, {
+        "item" : "5.19",
+        "count" : "4"
+      }, {
+        "item" : "8.49",
+        "count" : "3"
+      }, {
+        "item" : "5.66",
+        "count" : "3"
+      }, {
+        "item" : "3.52",
+        "count" : "3"
+      }, {
+        "item" : "6.04",
+        "count" : "3"
+      }, {
+        "item" : "5.39",
+        "count" : "3"
+      }, {
+        "item" : "6.34",
+        "count" : "3"
+      }, {
+        "item" : "5.28",
+        "count" : "2"
+      }, {
+        "item" : "5.25",
+        "count" : "2"
+      }, {
+        "item" : "7.48",
+        "count" : "2"
+      }, {
+        "item" : "6.39",
+        "count" : "2"
+      }, {
+        "item" : "7.64",
+        "count" : "2"
+      }, {
+        "item" : "4.55",
+        "count" : "2"
+      }, {
+        "item" : "5.71",
+        "count" : "2"
+      }, {
+        "item" : "5.83",
+        "count" : "2"
+      }, {
+        "item" : "2.27",
+        "count" : "2"
+      }, {
+        "item" : "5.68",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723436,
+    "name" : "REPITENCIA",
+    "dataTypeName" : "number",
+    "description" : "Tasa de repitencia del sector oficial. Corresponde al porcentaje de alumnos matriculados en un año escolar en transición, primaria, secundaria y media que se encuentran repitiendo el mismo grado cursado el año anterior.",
+    "fieldName" : "repitencia",
+    "position" : 33,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049491,
+    "width" : 220,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "17.37",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3.9",
+        "count" : "4"
+      }, {
+        "item" : "1.08",
+        "count" : "4"
+      }, {
+        "item" : "1.1",
+        "count" : "3"
+      }, {
+        "item" : "1.04",
+        "count" : "3"
+      }, {
+        "item" : "1.73",
+        "count" : "3"
+      }, {
+        "item" : "1.03",
+        "count" : "3"
+      }, {
+        "item" : "1.9",
+        "count" : "3"
+      }, {
+        "item" : "2.4",
+        "count" : "3"
+      }, {
+        "item" : "3.59",
+        "count" : "3"
+      }, {
+        "item" : "1.69",
+        "count" : "3"
+      }, {
+        "item" : "1.07",
+        "count" : "3"
+      }, {
+        "item" : "0.92",
+        "count" : "3"
+      }, {
+        "item" : "6.81",
+        "count" : "3"
+      }, {
+        "item" : "4.32",
+        "count" : "3"
+      }, {
+        "item" : "1.21",
+        "count" : "3"
+      }, {
+        "item" : "1.23",
+        "count" : "3"
+      }, {
+        "item" : "1.41",
+        "count" : "3"
+      }, {
+        "item" : "2.04",
+        "count" : "3"
+      }, {
+        "item" : "2.16",
+        "count" : "3"
+      }, {
+        "item" : "3.82",
+        "count" : "3"
+      } ],
+      "smallest" : "0.1",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723444,
+    "name" : "REPITENCIA_TRANSICIÓN",
+    "dataTypeName" : "number",
+    "description" : "Tasa de repitencia del sector oficial. Corresponde al porcentaje de alumnos matriculados en transición que se encuentran repitiendo el mismo grado cursado el año anterior.",
+    "fieldName" : "repitencia_transicion",
+    "position" : 34,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049499,
+    "width" : 250,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "17.01",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "36"
+      }, {
+        "item" : "0.06",
+        "count" : "8"
+      }, {
+        "item" : "0.27",
+        "count" : "7"
+      }, {
+        "item" : "0.46",
+        "count" : "7"
+      }, {
+        "item" : "0.26",
+        "count" : "6"
+      }, {
+        "item" : "0.17",
+        "count" : "6"
+      }, {
+        "item" : "0.42",
+        "count" : "6"
+      }, {
+        "item" : "0.07",
+        "count" : "6"
+      }, {
+        "item" : "0.08",
+        "count" : "5"
+      }, {
+        "item" : "0.23",
+        "count" : "5"
+      }, {
+        "item" : "0.4",
+        "count" : "5"
+      }, {
+        "item" : "0.25",
+        "count" : "5"
+      }, {
+        "item" : "0.36",
+        "count" : "5"
+      }, {
+        "item" : "0.77",
+        "count" : "5"
+      }, {
+        "item" : "0.34",
+        "count" : "5"
+      }, {
+        "item" : "0.2",
+        "count" : "5"
+      }, {
+        "item" : "0.15",
+        "count" : "5"
+      }, {
+        "item" : "0.81",
+        "count" : "5"
+      }, {
+        "item" : "0.35",
+        "count" : "4"
+      }, {
+        "item" : "0.3",
+        "count" : "4"
+      } ],
+      "smallest" : "0",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723431,
+    "name" : "REPITENCIA_PRIMARIA",
+    "dataTypeName" : "number",
+    "description" : "Tasa de repitencia del sector oficial. Corresponde al porcentaje de alumnos matriculados en primaria que se encuentran repitiendo el mismo grado cursado el año anterior.",
+    "fieldName" : "repitencia_primaria",
+    "position" : 35,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049486,
+    "width" : 229,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "22.77",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1.06",
+        "count" : "8"
+      }, {
+        "item" : "0.86",
+        "count" : "5"
+      }, {
+        "item" : "1.28",
+        "count" : "5"
+      }, {
+        "item" : "1.21",
+        "count" : "4"
+      }, {
+        "item" : "0.82",
+        "count" : "4"
+      }, {
+        "item" : "2.49",
+        "count" : "3"
+      }, {
+        "item" : "7.56",
+        "count" : "3"
+      }, {
+        "item" : "2.97",
+        "count" : "3"
+      }, {
+        "item" : "1.57",
+        "count" : "3"
+      }, {
+        "item" : "1.7",
+        "count" : "3"
+      }, {
+        "item" : "3.26",
+        "count" : "3"
+      }, {
+        "item" : "4.41",
+        "count" : "3"
+      }, {
+        "item" : "3.7",
+        "count" : "3"
+      }, {
+        "item" : "0.69",
+        "count" : "3"
+      }, {
+        "item" : "1.35",
+        "count" : "3"
+      }, {
+        "item" : "2.31",
+        "count" : "3"
+      }, {
+        "item" : "1.36",
+        "count" : "3"
+      }, {
+        "item" : "0.78",
+        "count" : "3"
+      }, {
+        "item" : "1.05",
+        "count" : "3"
+      }, {
+        "item" : "0.72",
+        "count" : "3"
+      } ],
+      "smallest" : "0.06",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723446,
+    "name" : "REPITENCIA_SECUNDARIA",
+    "dataTypeName" : "number",
+    "description" : "Tasa de repitencia del sector oficial. Corresponde al porcentaje de alumnos matriculados en secundaria que se encuentran repitiendo el mismo grado cursado el año anterior.",
+    "fieldName" : "repitencia_secundaria",
+    "position" : 36,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049501,
+    "width" : 242,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "25.22",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1.52",
+        "count" : "3"
+      }, {
+        "item" : "2.18",
+        "count" : "3"
+      }, {
+        "item" : "1.6",
+        "count" : "3"
+      }, {
+        "item" : "1.78",
+        "count" : "3"
+      }, {
+        "item" : "2.03",
+        "count" : "3"
+      }, {
+        "item" : "3.2",
+        "count" : "3"
+      }, {
+        "item" : "1.66",
+        "count" : "3"
+      }, {
+        "item" : "2.71",
+        "count" : "3"
+      }, {
+        "item" : "1.96",
+        "count" : "3"
+      }, {
+        "item" : "1.39",
+        "count" : "3"
+      }, {
+        "item" : "1.84",
+        "count" : "3"
+      }, {
+        "item" : "1.7",
+        "count" : "3"
+      }, {
+        "item" : "2.88",
+        "count" : "2"
+      }, {
+        "item" : "4.1",
+        "count" : "2"
+      }, {
+        "item" : "2.4",
+        "count" : "2"
+      }, {
+        "item" : "2.61",
+        "count" : "2"
+      }, {
+        "item" : "8.55",
+        "count" : "2"
+      }, {
+        "item" : "9.96",
+        "count" : "2"
+      }, {
+        "item" : "1.11",
+        "count" : "2"
+      }, {
+        "item" : "3.75",
+        "count" : "2"
+      } ],
+      "smallest" : "0.11",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  }, {
+    "id" : 513723453,
+    "name" : "REPITENCIA_MEDIA",
+    "dataTypeName" : "number",
+    "description" : "Tasa de repitencia del sector oficial. Corresponde al porcentaje de alumnos matriculados en media que se encuentran repitiendo el mismo grado cursado el año anterior.",
+    "fieldName" : "repitencia_media",
+    "position" : 37,
+    "renderTypeName" : "number",
+    "tableColumnId" : 125049508,
+    "width" : 216,
+    "cachedContents" : {
+      "non_null" : "462",
+      "largest" : "16.39",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.54",
+        "count" : "5"
+      }, {
+        "item" : "1.01",
+        "count" : "5"
+      }, {
+        "item" : "1.1",
+        "count" : "5"
+      }, {
+        "item" : "0.65",
+        "count" : "5"
+      }, {
+        "item" : "1.37",
+        "count" : "4"
+      }, {
+        "item" : "0.68",
+        "count" : "4"
+      }, {
+        "item" : "0.73",
+        "count" : "4"
+      }, {
+        "item" : "1.55",
+        "count" : "4"
+      }, {
+        "item" : "0.8",
+        "count" : "4"
+      }, {
+        "item" : "1.34",
+        "count" : "4"
+      }, {
+        "item" : "0.63",
+        "count" : "4"
+      }, {
+        "item" : "1.17",
+        "count" : "3"
+      }, {
+        "item" : "3.37",
+        "count" : "3"
+      }, {
+        "item" : "1.27",
+        "count" : "3"
+      }, {
+        "item" : "1.12",
+        "count" : "3"
+      }, {
+        "item" : "3.74",
+        "count" : "3"
+      }, {
+        "item" : "1.29",
+        "count" : "3"
+      }, {
+        "item" : "0.64",
+        "count" : "3"
+      }, {
+        "item" : "3.17",
+        "count" : "3"
+      }, {
+        "item" : "4.23",
+        "count" : "3"
+      } ],
+      "smallest" : "0",
+      "count" : "462",
+      "cardinality" : "462"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "align" : "right"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Creative Commons Attribution | Share Alike 4.0 International",
+    "logoUrl" : "images/licenses/cc30bysa.png",
+    "termsLink" : "http://creativecommons.org/licenses/by-sa/4.0/legalcode"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Información de la Entidad" : {
+        "Municipio" : "Bogotá D.C.",
+        "Nombre de la Entidad" : "Ministerio de Educación Nacional - MinEducación, Bogotá D.C.",
+        "DIVIPOLA Municipio" : "11001",
+        "Orden" : "Nacional",
+        "Sector" : "Educación",
+        "Departamento" : "Bogotá D.C."
+      },
+      "Información de Datos" : {
+        "Cobertura Geográfica" : "Nacional",
+        "Idioma" : "Español",
+        "Frecuencia de Actualización" : "Anual"
+      }
+    }
+  },
+  "owner" : {
+    "id" : "ymvt-n7h8",
+    "displayName" : "Ministerio de Educación Nacional",
+    "profileImageUrlLarge" : "/api/users/ymvt-n7h8/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ymvt-n7h8/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ymvt-n7h8/profile_images/TINY",
+    "screenName" : "Ministerio de Educación Nacional",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : {
+    "orderBys" : [ {
+      "ascending" : true,
+      "expression" : {
+        "columnId" : 513723380,
+        "type" : "column"
+      }
+    } ]
+  },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "ymvt-n7h8",
+    "displayName" : "Ministerio de Educación Nacional",
+    "profileImageUrlLarge" : "/api/users/ymvt-n7h8/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ymvt-n7h8/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ymvt-n7h8/profile_images/TINY",
+    "screenName" : "Ministerio de Educación Nacional",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "ministerio educación", "estadísticas preescolar básica media", "departamento" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

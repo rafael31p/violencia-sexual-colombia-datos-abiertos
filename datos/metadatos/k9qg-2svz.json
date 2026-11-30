@@ -1,0 +1,1691 @@
+{
+  "id" : "k9qg-2svz",
+  "name" : "Sistema de Información de Eventos de Violencia del Conflicto Armado SIEVCAC - Casos VS Violencia Sexual",
+  "assetType" : "dataset",
+  "attribution" : "Centro de Memoria Histórica, Bogotá D.C.",
+  "attributionLink" : "https://micrositios.centrodememoriahistorica.gov.co/observatorio/portal-de-datos/base-de-datos/",
+  "averageRating" : 0,
+  "category" : "Inclusión Social y Reconciliación",
+  "createdAt" : 1638282840,
+  "description" : "Casos o hechos victimizantes para el tipo de violencia VS Violencia Sexual, con corte a 30 - 09 - 2026",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 611,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "CC_40_BY_SA",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41171136,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1740671978,
+  "publicationGroup" : 18519938,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1795105292,
+  "rowsUpdatedBy" : "dhtv-h7gs",
+  "tableId" : 19795664,
+  "totalTimesRated" : 0,
+  "viewCount" : 1800,
+  "viewLastModified" : 1795105284,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1639121627,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 6772042,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1639091907,
+    "targetAudience" : "public",
+    "workflowId" : 2188,
+    "reviewer" : {
+      "id" : "r4qn-dwdd",
+      "displayName" : "Ministerio de Tecnologías de la Información y las Comunicaciones - Datos Abiertos"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1639121627,
+      "failureCount" : 0,
+      "startedAt" : 1639121627,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "dhtv-h7gs",
+      "displayName" : "Ronal Martinez"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 606687902,
+    "name" : "ID Caso",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "id_caso",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156260,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "1161441",
+      "null" : "0",
+      "top" : [ {
+        "item" : "732576",
+        "count" : "1"
+      }, {
+        "item" : "721404",
+        "count" : "1"
+      }, {
+        "item" : "444581",
+        "count" : "1"
+      }, {
+        "item" : "369952",
+        "count" : "1"
+      }, {
+        "item" : "362507",
+        "count" : "1"
+      }, {
+        "item" : "362941",
+        "count" : "1"
+      }, {
+        "item" : "367085",
+        "count" : "1"
+      }, {
+        "item" : "362617",
+        "count" : "1"
+      }, {
+        "item" : "360727",
+        "count" : "1"
+      }, {
+        "item" : "721393",
+        "count" : "1"
+      }, {
+        "item" : "366961",
+        "count" : "1"
+      }, {
+        "item" : "374094",
+        "count" : "1"
+      }, {
+        "item" : "373155",
+        "count" : "1"
+      }, {
+        "item" : "371528",
+        "count" : "1"
+      }, {
+        "item" : "362196",
+        "count" : "1"
+      }, {
+        "item" : "1096044",
+        "count" : "1"
+      }, {
+        "item" : "365207",
+        "count" : "1"
+      }, {
+        "item" : "878010",
+        "count" : "1"
+      }, {
+        "item" : "374572",
+        "count" : "1"
+      }, {
+        "item" : "361564",
+        "count" : "1"
+      } ],
+      "smallest" : "235240",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687903,
+    "name" : "ID Caso Relacionado",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "id_caso_relacionado",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 140156261,
+    "cachedContents" : {
+      "non_null" : "1664",
+      "largest" : "CR201799878",
+      "null" : "15178",
+      "top" : [ {
+        "item" : "CR047996",
+        "count" : "2"
+      }, {
+        "item" : "CR2017721678",
+        "count" : "2"
+      }, {
+        "item" : "CR2017710639",
+        "count" : "2"
+      }, {
+        "item" : "CR2017289598",
+        "count" : "2"
+      }, {
+        "item" : "CR035205",
+        "count" : "2"
+      }, {
+        "item" : "CR040002",
+        "count" : "2"
+      }, {
+        "item" : "CR040016",
+        "count" : "2"
+      }, {
+        "item" : "CR2017710613",
+        "count" : "2"
+      }, {
+        "item" : "CR2017732849",
+        "count" : "2"
+      }, {
+        "item" : "CR000230",
+        "count" : "1"
+      }, {
+        "item" : "CR000346",
+        "count" : "1"
+      }, {
+        "item" : "CR000330",
+        "count" : "1"
+      }, {
+        "item" : "CR000405",
+        "count" : "1"
+      }, {
+        "item" : "CR000453",
+        "count" : "1"
+      }, {
+        "item" : "CR000187",
+        "count" : "1"
+      }, {
+        "item" : "CR000006",
+        "count" : "1"
+      }, {
+        "item" : "CR000328",
+        "count" : "1"
+      }, {
+        "item" : "CR002092",
+        "count" : "1"
+      }, {
+        "item" : "CR000246",
+        "count" : "1"
+      }, {
+        "item" : "CR000085",
+        "count" : "1"
+      } ],
+      "smallest" : "CR000002",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687904,
+    "name" : "Año",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "a_o",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156262,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "2025",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2002",
+        "count" : "1450"
+      }, {
+        "item" : "2003",
+        "count" : "1281"
+      }, {
+        "item" : "2000",
+        "count" : "1167"
+      }, {
+        "item" : "2004",
+        "count" : "1128"
+      }, {
+        "item" : "2001",
+        "count" : "1122"
+      }, {
+        "item" : "2005",
+        "count" : "928"
+      }, {
+        "item" : "2014",
+        "count" : "672"
+      }, {
+        "item" : "0",
+        "count" : "668"
+      }, {
+        "item" : "1999",
+        "count" : "592"
+      }, {
+        "item" : "2006",
+        "count" : "554"
+      }, {
+        "item" : "1998",
+        "count" : "464"
+      }, {
+        "item" : "2007",
+        "count" : "449"
+      }, {
+        "item" : "2013",
+        "count" : "427"
+      }, {
+        "item" : "2008",
+        "count" : "421"
+      }, {
+        "item" : "1997",
+        "count" : "409"
+      }, {
+        "item" : "2012",
+        "count" : "399"
+      }, {
+        "item" : "2009",
+        "count" : "323"
+      }, {
+        "item" : "2015",
+        "count" : "322"
+      }, {
+        "item" : "2010",
+        "count" : "319"
+      }, {
+        "item" : "2011",
+        "count" : "316"
+      } ],
+      "smallest" : "0",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687905,
+    "name" : "Mes",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "mes",
+    "position" : 4,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156263,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "12",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "2054"
+      }, {
+        "item" : "6",
+        "count" : "1466"
+      }, {
+        "item" : "3",
+        "count" : "1397"
+      }, {
+        "item" : "11",
+        "count" : "1351"
+      }, {
+        "item" : "5",
+        "count" : "1349"
+      }, {
+        "item" : "2",
+        "count" : "1339"
+      }, {
+        "item" : "8",
+        "count" : "1280"
+      }, {
+        "item" : "10",
+        "count" : "1195"
+      }, {
+        "item" : "12",
+        "count" : "1190"
+      }, {
+        "item" : "7",
+        "count" : "1152"
+      }, {
+        "item" : "4",
+        "count" : "1125"
+      }, {
+        "item" : "9",
+        "count" : "1117"
+      }, {
+        "item" : "0",
+        "count" : "827"
+      } ],
+      "smallest" : "0",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687906,
+    "name" : "Día",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "d_a",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156264,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "31",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "2845"
+      }, {
+        "item" : "15",
+        "count" : "1020"
+      }, {
+        "item" : "0",
+        "count" : "960"
+      }, {
+        "item" : "20",
+        "count" : "833"
+      }, {
+        "item" : "10",
+        "count" : "797"
+      }, {
+        "item" : "5",
+        "count" : "535"
+      }, {
+        "item" : "25",
+        "count" : "531"
+      }, {
+        "item" : "18",
+        "count" : "512"
+      }, {
+        "item" : "16",
+        "count" : "510"
+      }, {
+        "item" : "12",
+        "count" : "496"
+      }, {
+        "item" : "17",
+        "count" : "469"
+      }, {
+        "item" : "28",
+        "count" : "427"
+      }, {
+        "item" : "8",
+        "count" : "411"
+      }, {
+        "item" : "14",
+        "count" : "405"
+      }, {
+        "item" : "23",
+        "count" : "404"
+      }, {
+        "item" : "11",
+        "count" : "403"
+      }, {
+        "item" : "3",
+        "count" : "388"
+      }, {
+        "item" : "19",
+        "count" : "383"
+      }, {
+        "item" : "13",
+        "count" : "379"
+      }, {
+        "item" : "22",
+        "count" : "368"
+      } ],
+      "smallest" : "0",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687928,
+    "name" : "Código DANE de Municipio",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "c_digo_dane_de_municipio",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 157090053,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "EXPAN",
+      "null" : "0",
+      "top" : [ {
+        "item" : "86865",
+        "count" : "479"
+      }, {
+        "item" : "76109",
+        "count" : "446"
+      }, {
+        "item" : "00000",
+        "count" : "394"
+      }, {
+        "item" : "05001",
+        "count" : "352"
+      }, {
+        "item" : "52540",
+        "count" : "294"
+      }, {
+        "item" : "47001",
+        "count" : "291"
+      }, {
+        "item" : "47555",
+        "count" : "282"
+      }, {
+        "item" : "52835",
+        "count" : "265"
+      }, {
+        "item" : "47980",
+        "count" : "263"
+      }, {
+        "item" : "05045",
+        "count" : "214"
+      }, {
+        "item" : "05837",
+        "count" : "178"
+      }, {
+        "item" : "13894",
+        "count" : "170"
+      }, {
+        "item" : "27001",
+        "count" : "164"
+      }, {
+        "item" : "05055",
+        "count" : "162"
+      }, {
+        "item" : "44001",
+        "count" : "155"
+      }, {
+        "item" : "47288",
+        "count" : "154"
+      }, {
+        "item" : "54810",
+        "count" : "148"
+      }, {
+        "item" : "20001",
+        "count" : "132"
+      }, {
+        "item" : "47053",
+        "count" : "132"
+      }, {
+        "item" : "44090",
+        "count" : "128"
+      } ],
+      "smallest" : "00000",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687908,
+    "name" : "Municipio",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "municipio",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 140156266,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "ZONA BANANERA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "VALLE DEL GUAMUEZ",
+        "count" : "479"
+      }, {
+        "item" : "SIN INFORMACION",
+        "count" : "454"
+      }, {
+        "item" : "BUENAVENTURA",
+        "count" : "446"
+      }, {
+        "item" : "MEDELLIN",
+        "count" : "352"
+      }, {
+        "item" : "POLICARPA",
+        "count" : "294"
+      }, {
+        "item" : "SANTA MARTA",
+        "count" : "291"
+      }, {
+        "item" : "PLATO",
+        "count" : "282"
+      }, {
+        "item" : "SAN ANDRES DE TUMACO",
+        "count" : "265"
+      }, {
+        "item" : "ZONA BANANERA",
+        "count" : "263"
+      }, {
+        "item" : "APARTADO",
+        "count" : "214"
+      }, {
+        "item" : "ARGELIA",
+        "count" : "214"
+      }, {
+        "item" : "TURBO",
+        "count" : "178"
+      }, {
+        "item" : "ZAMBRANO",
+        "count" : "170"
+      }, {
+        "item" : "QUIBDO",
+        "count" : "164"
+      }, {
+        "item" : "RIOHACHA",
+        "count" : "155"
+      }, {
+        "item" : "FUNDACION",
+        "count" : "154"
+      }, {
+        "item" : "TIBU",
+        "count" : "148"
+      }, {
+        "item" : "ARACATACA",
+        "count" : "132"
+      }, {
+        "item" : "VALLEDUPAR",
+        "count" : "132"
+      }, {
+        "item" : "DIBULLA",
+        "count" : "128"
+      } ],
+      "smallest" : "ABEJORRAL",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687909,
+    "name" : "Departamento",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "departamento",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 140156267,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "VICHADA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "ANTIOQUIA",
+        "count" : "3086"
+      }, {
+        "item" : "MAGDALENA",
+        "count" : "1782"
+      }, {
+        "item" : "NARIÑO",
+        "count" : "1129"
+      }, {
+        "item" : "BOLIVAR",
+        "count" : "1012"
+      }, {
+        "item" : "PUTUMAYO",
+        "count" : "875"
+      }, {
+        "item" : "VALLE DEL CAUCA",
+        "count" : "864"
+      }, {
+        "item" : "CAUCA",
+        "count" : "807"
+      }, {
+        "item" : "CHOCO",
+        "count" : "759"
+      }, {
+        "item" : "CAQUETA",
+        "count" : "744"
+      }, {
+        "item" : "NORTE DE SANTANDER",
+        "count" : "727"
+      }, {
+        "item" : "CESAR",
+        "count" : "535"
+      }, {
+        "item" : "TOLIMA",
+        "count" : "460"
+      }, {
+        "item" : "META",
+        "count" : "456"
+      }, {
+        "item" : "LA GUAJIRA",
+        "count" : "439"
+      }, {
+        "item" : "SANTANDER",
+        "count" : "435"
+      }, {
+        "item" : "SIN INFORMACION",
+        "count" : "394"
+      }, {
+        "item" : "CORDOBA",
+        "count" : "354"
+      }, {
+        "item" : "SUCRE",
+        "count" : "317"
+      }, {
+        "item" : "CUNDINAMARCA",
+        "count" : "227"
+      }, {
+        "item" : "HUILA",
+        "count" : "202"
+      } ],
+      "smallest" : "AMAZONAS",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687910,
+    "name" : "Región",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "regi_n",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 140156268,
+    "cachedContents" : {
+      "non_null" : "16780",
+      "largest" : "VALLE DE SAN JUAN",
+      "null" : "62",
+      "top" : [ {
+        "item" : "SIERRA NEVADA DE SANTA MARTA",
+        "count" : "1565"
+      }, {
+        "item" : "ANDEN PACIFICO SUR",
+        "count" : "990"
+      }, {
+        "item" : "URABA",
+        "count" : "969"
+      }, {
+        "item" : "ORIENTE ANTIOQUEÑO",
+        "count" : "787"
+      }, {
+        "item" : "BAJO PUTUMAYO",
+        "count" : "769"
+      }, {
+        "item" : "CIENAGA GRANDE DE SANTA MARTA",
+        "count" : "741"
+      }, {
+        "item" : "MAGDALENA MEDIO",
+        "count" : "703"
+      }, {
+        "item" : "MONTES DE MARIA",
+        "count" : "653"
+      }, {
+        "item" : "PATIA",
+        "count" : "572"
+      }, {
+        "item" : "FLORENCIA Y AREA DE INFLUENCIA",
+        "count" : "538"
+      }, {
+        "item" : "CATATUMBO",
+        "count" : "498"
+      }, {
+        "item" : "VALLE DE ABURRA",
+        "count" : "451"
+      }, {
+        "item" : "ARIARI GUAYABERO",
+        "count" : "438"
+      }, {
+        "item" : "NORTE DEL CAUCA",
+        "count" : "426"
+      }, {
+        "item" : "SIN INFORMACION",
+        "count" : "394"
+      }, {
+        "item" : "EJE CAFETERO",
+        "count" : "350"
+      }, {
+        "item" : "ATRATO",
+        "count" : "317"
+      }, {
+        "item" : "SUR DEL TOLIMA",
+        "count" : "258"
+      }, {
+        "item" : "PIEDEMONTE LLANERO",
+        "count" : "228"
+      }, {
+        "item" : "NORDESTE ANTIOQUEÑO",
+        "count" : "224"
+      } ],
+      "smallest" : "ALTA GUAJIRA",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687911,
+    "name" : "Modalidad",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "modalidad",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 140156269,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "RUTA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "DESCONOCIDA",
+        "count" : "14069"
+      }, {
+        "item" : "ASALTO",
+        "count" : "1059"
+      }, {
+        "item" : "RETENCIÓN",
+        "count" : "781"
+      }, {
+        "item" : "RETENCIÓN/EJECUCIÓN",
+        "count" : "472"
+      }, {
+        "item" : "COERCIÓN",
+        "count" : "162"
+      }, {
+        "item" : "INTERCEPTACIÓN",
+        "count" : "82"
+      }, {
+        "item" : "ENGAÑO",
+        "count" : "47"
+      }, {
+        "item" : "INCURSIÓN",
+        "count" : "40"
+      }, {
+        "item" : "RETÉN",
+        "count" : "33"
+      }, {
+        "item" : "CITACIÓN",
+        "count" : "28"
+      }, {
+        "item" : "RUTA",
+        "count" : "14"
+      }, {
+        "item" : "ENGAÑO LABORAL",
+        "count" : "13"
+      }, {
+        "item" : "OTRA",
+        "count" : "13"
+      }, {
+        "item" : "REUNIÓN PÚBLICA",
+        "count" : "13"
+      }, {
+        "item" : "CHANTAJE",
+        "count" : "12"
+      }, {
+        "item" : "ATAQUE INDISCRIMINADO",
+        "count" : "3"
+      }, {
+        "item" : "OFRECIMIENTO LABORAL",
+        "count" : "1"
+      } ],
+      "smallest" : "ASALTO",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687912,
+    "name" : "Presunto Responsable",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "presunto_responsable",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 140156270,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "OTRO",
+      "null" : "0",
+      "top" : [ {
+        "item" : "GUERRILLA",
+        "count" : "5524"
+      }, {
+        "item" : "GRUPO PARAMILITAR",
+        "count" : "5112"
+      }, {
+        "item" : "DESCONOCIDO",
+        "count" : "3962"
+      }, {
+        "item" : "GRUPO POSDESMOVILIZACIÓN",
+        "count" : "1253"
+      }, {
+        "item" : "GRUPO ARMADO NO IDENTIFICADO",
+        "count" : "612"
+      }, {
+        "item" : "AGENTE DEL ESTADO",
+        "count" : "314"
+      }, {
+        "item" : "BANDOLERISMO",
+        "count" : "25"
+      }, {
+        "item" : "AGENTE DEL ESTADO - GRUPO PARAMILITAR",
+        "count" : "20"
+      }, {
+        "item" : "OTRO",
+        "count" : "9"
+      }, {
+        "item" : "CRIMEN ORGANIZADO",
+        "count" : "7"
+      }, {
+        "item" : "AGENTE DEL ESTADO - GRUPO POSDESMOVILIZACIÓN",
+        "count" : "3"
+      }, {
+        "item" : "AGENTE EXTRANJERO",
+        "count" : "1"
+      } ],
+      "smallest" : "AGENTE DEL ESTADO",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687913,
+    "name" : "Descripción Presunto Responsable",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "descripci_n_presunto",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 140156271,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "URABEÑOS/AUTODEFENSAS GAITANISTAS DE COLOMBIA/ÁGUILAS NEGRAS/CLAN ÚSUGA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NO IDENTIFICADO",
+        "count" : "5755"
+      }, {
+        "item" : "NO IDENTIFICADA",
+        "count" : "4763"
+      }, {
+        "item" : "NO APLICA",
+        "count" : "4455"
+      }, {
+        "item" : "AUTODEFENSAS UNIDAS DE COLOMBIA AUC",
+        "count" : "355"
+      }, {
+        "item" : "ELN",
+        "count" : "321"
+      }, {
+        "item" : "FARC",
+        "count" : "299"
+      }, {
+        "item" : "EJÉRCITO NACIONAL",
+        "count" : "181"
+      }, {
+        "item" : "PRESENCIA GAO SIN ATRIBUCIÓN",
+        "count" : "149"
+      }, {
+        "item" : "OTRO",
+        "count" : "142"
+      }, {
+        "item" : "DISIDENCIA FARC",
+        "count" : "123"
+      }, {
+        "item" : "URABEÑOS/AUTODEFENSAS GAITANISTAS DE COLOMBIA/ÁGUILAS NEGRAS/CLAN ÚSUGA",
+        "count" : "113"
+      }, {
+        "item" : "POLICÍA NACIONAL",
+        "count" : "55"
+      }, {
+        "item" : "AUTODEFENSAS CAMPESINAS DEL MAGDALENA MEDIO",
+        "count" : "22"
+      }, {
+        "item" : "LOS RASTROJOS",
+        "count" : "17"
+      }, {
+        "item" : "BLOQUE CENTRAL BOLÍVAR",
+        "count" : "14"
+      }, {
+        "item" : "AUTODEFENSAS CAMPESINAS DEL SUR DEL CESAR",
+        "count" : "10"
+      }, {
+        "item" : "AUTODEFENSAS CAMPESINAS DE CÓRDOBA Y URABÁ (ACCU)",
+        "count" : "9"
+      }, {
+        "item" : "DISIDENCIA EPL",
+        "count" : "6"
+      }, {
+        "item" : "ARMADA NACIONAL",
+        "count" : "6"
+      }, {
+        "item" : "AUTODEFENSAS CAMPESINAS DE META Y VICHADA",
+        "count" : "6"
+      } ],
+      "smallest" : "ARMADA NACIONAL",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687914,
+    "name" : "Abandono o Despojo Forzado de Tierras",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "abandono_o_despojo_forzado",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156272,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.0",
+        "count" : "16702"
+      }, {
+        "item" : "1",
+        "count" : "140"
+      } ],
+      "smallest" : "0",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687915,
+    "name" : "Amenaza o Intimidación",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "amenaza_o_intimidaci_n",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156273,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.0",
+        "count" : "14927"
+      }, {
+        "item" : "1",
+        "count" : "1915"
+      } ],
+      "smallest" : "0",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687916,
+    "name" : "Ataque Contra Misión Médica",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "ataque_contra_misi_n_m_dica",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156274,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "0",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.0",
+        "count" : "16842"
+      } ],
+      "smallest" : "0",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687917,
+    "name" : "Confinamiento o Restricción a la Movilidad",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "confinamiento_o_restricci",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156275,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.0",
+        "count" : "16818"
+      }, {
+        "item" : "1",
+        "count" : "24"
+      } ],
+      "smallest" : "0",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687918,
+    "name" : "Desplazamiento Forzado",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "desplazamiento_forzado",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156276,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.0",
+        "count" : "15293"
+      }, {
+        "item" : "1",
+        "count" : "1549"
+      } ],
+      "smallest" : "0",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687919,
+    "name" : "Extorsión",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "extorsi_n",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156277,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.0",
+        "count" : "16651"
+      }, {
+        "item" : "1",
+        "count" : "191"
+      } ],
+      "smallest" : "0",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687920,
+    "name" : "Lesionados Civiles",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "lesionados_civiles",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156278,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "9",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.0",
+        "count" : "16557"
+      }, {
+        "item" : "1",
+        "count" : "225"
+      }, {
+        "item" : "2",
+        "count" : "37"
+      }, {
+        "item" : "3",
+        "count" : "12"
+      }, {
+        "item" : "5",
+        "count" : "4"
+      }, {
+        "item" : "4",
+        "count" : "3"
+      }, {
+        "item" : "9",
+        "count" : "1"
+      }, {
+        "item" : "7",
+        "count" : "1"
+      }, {
+        "item" : "6",
+        "count" : "1"
+      }, {
+        "item" : "8",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687921,
+    "name" : "Pillaje",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "pillaje",
+    "position" : 20,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156279,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.0",
+        "count" : "16575"
+      }, {
+        "item" : "1",
+        "count" : "267"
+      } ],
+      "smallest" : "0",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687922,
+    "name" : "Tortura",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "tortura",
+    "position" : 21,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156280,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "40",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.0",
+        "count" : "15605"
+      }, {
+        "item" : "1",
+        "count" : "993"
+      }, {
+        "item" : "2",
+        "count" : "140"
+      }, {
+        "item" : "3",
+        "count" : "51"
+      }, {
+        "item" : "4",
+        "count" : "27"
+      }, {
+        "item" : "5",
+        "count" : "9"
+      }, {
+        "item" : "6",
+        "count" : "6"
+      }, {
+        "item" : "11",
+        "count" : "3"
+      }, {
+        "item" : "8",
+        "count" : "2"
+      }, {
+        "item" : "12",
+        "count" : "2"
+      }, {
+        "item" : "10",
+        "count" : "1"
+      }, {
+        "item" : "40",
+        "count" : "1"
+      }, {
+        "item" : "7",
+        "count" : "1"
+      }, {
+        "item" : "9",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687923,
+    "name" : "Violencia Basada en Género",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "violencia_basada_en_g_nero",
+    "position" : 22,
+    "renderTypeName" : "text",
+    "tableColumnId" : 140156281,
+    "cachedContents" : {
+      "non_null" : "348",
+      "largest" : "VIOLENCIA PSICOLÓGICA",
+      "null" : "16494",
+      "top" : [ {
+        "item" : "VIOLENCIA FÍSICA",
+        "count" : "148"
+      }, {
+        "item" : "DISCRIMINACIÓN POR GÉNERO",
+        "count" : "79"
+      }, {
+        "item" : "TRABAJO DOMÉSTICO FORZADO",
+        "count" : "51"
+      }, {
+        "item" : "VIOLENCIA PSICOLÓGICA",
+        "count" : "47"
+      }, {
+        "item" : "MATRIMONIO O COHABITACIÓN FORZADA",
+        "count" : "21"
+      }, {
+        "item" : "VIOLENCIA ECONÓMICA Y/O PATRIMONIAL",
+        "count" : "2"
+      } ],
+      "smallest" : "DISCRIMINACIÓN POR GÉNERO",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687924,
+    "name" : "Otro Hecho Simultáneo",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "otro_hecho_simult_neo",
+    "position" : 23,
+    "renderTypeName" : "text",
+    "tableColumnId" : 140156282,
+    "cachedContents" : {
+      "non_null" : "247",
+      "largest" : "VIOLENCIA PSICOLÓGICA - VIOLENCIA FÍSICA - ESTIGMATIZACIÓN - TORTURA",
+      "null" : "16595",
+      "top" : [ {
+        "item" : "ESTIGMATIZACIÓN",
+        "count" : "33"
+      }, {
+        "item" : "ESTIGMATIZACIÓN / SEÑALAMIENTO",
+        "count" : "22"
+      }, {
+        "item" : "VIOLENCIA PSICOLÓGICA",
+        "count" : "22"
+      }, {
+        "item" : "ESTIGMATIZACIÓN - SEÑALAMIENTO",
+        "count" : "16"
+      }, {
+        "item" : "TORTURA",
+        "count" : "15"
+      }, {
+        "item" : "INTENTO DE RECLUTAMIENTO",
+        "count" : "14"
+      }, {
+        "item" : "VIOLENCIA FÍSICA",
+        "count" : "14"
+      }, {
+        "item" : "INTOXICACIÓN CON DROGAS",
+        "count" : "8"
+      }, {
+        "item" : "ESTIGMATIZACIÓN/SEÑALAMIENTO",
+        "count" : "7"
+      }, {
+        "item" : "DISCRIMINACIÓN POR GÉNERO",
+        "count" : "6"
+      }, {
+        "item" : "OCULTAMIENTO DE CADÁVER",
+        "count" : "5"
+      }, {
+        "item" : "CONTAGIO DE ETS",
+        "count" : "5"
+      }, {
+        "item" : "ESTIGMATIZACIÓN/ SEÑALAMIENTO",
+        "count" : "4"
+      }, {
+        "item" : "SEÑALAMIENTO - ESTIGMATIZACIÓN",
+        "count" : "3"
+      }, {
+        "item" : "VIOLENCIA FÍSICA - VIOLENCIA PSICOLÓGICA",
+        "count" : "3"
+      }, {
+        "item" : "DETENCIÓN ARBITRARIA",
+        "count" : "3"
+      }, {
+        "item" : "INTENTO DE OCULTAMIENTO DE CADÁVER",
+        "count" : "3"
+      }, {
+        "item" : "ASESINATO SELECTIVO",
+        "count" : "3"
+      }, {
+        "item" : "VENTA A BAJO PRECIO",
+        "count" : "3"
+      }, {
+        "item" : "VIOLENCIA PSICOLÓGICA - DISCRIMINACIÓN POR GÉNERO",
+        "count" : "3"
+      } ],
+      "smallest" : "18 RETENIDOS ARBITRARIAMENTE",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687925,
+    "name" : "Total de Víctimas del Caso",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "total_de_v_ctimas_del_caso",
+    "position" : 24,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140156283,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "largest" : "31",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1.0",
+        "count" : "16353"
+      }, {
+        "item" : "2",
+        "count" : "300"
+      }, {
+        "item" : "3",
+        "count" : "85"
+      }, {
+        "item" : "4",
+        "count" : "50"
+      }, {
+        "item" : "5",
+        "count" : "18"
+      }, {
+        "item" : "10",
+        "count" : "7"
+      }, {
+        "item" : "7",
+        "count" : "7"
+      }, {
+        "item" : "6",
+        "count" : "6"
+      }, {
+        "item" : "9",
+        "count" : "4"
+      }, {
+        "item" : "8",
+        "count" : "3"
+      }, {
+        "item" : "15",
+        "count" : "2"
+      }, {
+        "item" : "16",
+        "count" : "2"
+      }, {
+        "item" : "17",
+        "count" : "2"
+      }, {
+        "item" : "31",
+        "count" : "2"
+      }, {
+        "item" : "11",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687926,
+    "name" : "Tipo de Armas",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "tipo_de_armas",
+    "position" : 25,
+    "renderTypeName" : "text",
+    "tableColumnId" : 140156284,
+    "cachedContents" : {
+      "non_null" : "16829",
+      "largest" : "USO DE QUEMICOS Y TIXICOS",
+      "null" : "13",
+      "top" : [ {
+        "item" : "ND",
+        "count" : "15189"
+      }, {
+        "item" : "ARMA DE FUEGO",
+        "count" : "1015"
+      }, {
+        "item" : "ARMA CORTO PUNZANTE",
+        "count" : "216"
+      }, {
+        "item" : "ARMA CORTO PUNZANTE - ARMA DE FUEGO",
+        "count" : "120"
+      }, {
+        "item" : "OBJETO CONTUNDENTE",
+        "count" : "82"
+      }, {
+        "item" : "ARMA DE FUEGO - OBJETO CONTUNDENTE",
+        "count" : "31"
+      }, {
+        "item" : "ARMA CORTO PUNZANTE - OBJETO CONTUNDENTE",
+        "count" : "23"
+      }, {
+        "item" : "ASFIXIA MEC NICA",
+        "count" : "22"
+      }, {
+        "item" : "USO DE QUEMICOS Y TIXICOS",
+        "count" : "15"
+      }, {
+        "item" : "ARMA DE FUEGO - USO DE QUEMICOS Y TIXICOS",
+        "count" : "11"
+      }, {
+        "item" : "OTRA",
+        "count" : "11"
+      }, {
+        "item" : "MATERIAL INCENDIARIO",
+        "count" : "10"
+      }, {
+        "item" : "ASFIXIA MEC NICA - OBJETO CONTUNDENTE",
+        "count" : "9"
+      }, {
+        "item" : "ARMA DE FUEGO - MATERIAL INCENDIARIO",
+        "count" : "8"
+      }, {
+        "item" : "NA",
+        "count" : "8"
+      }, {
+        "item" : "ARMA CORTO PUNZANTE - ARMA DE FUEGO - USO DE QUEMICOS Y TIXICOS",
+        "count" : "8"
+      }, {
+        "item" : "ARMA CORTO PUNZANTE - ARMA DE FUEGO - OBJETO CONTUNDENTE",
+        "count" : "7"
+      }, {
+        "item" : "ARMA CORTO PUNZANTE - ARMA DE FUEGO - MATERIAL INCENDIARIO",
+        "count" : "6"
+      }, {
+        "item" : "ARMA CORTO PUNZANTE - USO DE QUEMICOS Y TIXICOS",
+        "count" : "5"
+      }, {
+        "item" : "ARMA CORTO PUNZANTE - ASFIXIA MEC NICA",
+        "count" : "4"
+      } ],
+      "smallest" : "ARMA CORTO PUNZANTE",
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  }, {
+    "id" : 606687927,
+    "name" : "latitud-longitud",
+    "dataTypeName" : "point",
+    "description" : "",
+    "fieldName" : "latitud_longitud",
+    "position" : 26,
+    "renderTypeName" : "point",
+    "tableColumnId" : 142980080,
+    "cachedContents" : {
+      "non_null" : "16842",
+      "null" : "0",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -76.77067026, 0.42012589 ],
+          "type" : "Point"
+        },
+        "count" : "465"
+      }, {
+        "item" : {
+          "coordinates" : [ -72.0, 4.0 ],
+          "type" : "Point"
+        },
+        "count" : "394"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.61103107, 6.257590259 ],
+          "type" : "Point"
+        },
+        "count" : "325"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.11872832, 3.493340766 ],
+          "type" : "Point"
+        },
+        "count" : "308"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.48134359, 1.735354202 ],
+          "type" : "Point"
+        },
+        "count" : "291"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.88527855, 11.12189436 ],
+          "type" : "Point"
+        },
+        "count" : "283"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.60181576, 9.76945611 ],
+          "type" : "Point"
+        },
+        "count" : "280"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.17798317, 10.79634658 ],
+          "type" : "Point"
+        },
+        "count" : "256"
+      }, {
+        "item" : {
+          "coordinates" : [ -78.61540963, 1.574550638 ],
+          "type" : "Point"
+        },
+        "count" : "233"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.58236264, 7.86047815 ],
+          "type" : "Point"
+        },
+        "count" : "207"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.88067037, 9.745147021 ],
+          "type" : "Point"
+        },
+        "count" : "169"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.09469795, 5.708114524 ],
+          "type" : "Point"
+        },
+        "count" : "162"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.5740377, 8.173851745 ],
+          "type" : "Point"
+        },
+        "count" : "162"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.88406518, 10.45937818 ],
+          "type" : "Point"
+        },
+        "count" : "152"
+      }, {
+        "item" : {
+          "coordinates" : [ -72.95876315, 11.24297214 ],
+          "type" : "Point"
+        },
+        "count" : "150"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.87972257, 10.64490877 ],
+          "type" : "Point"
+        },
+        "count" : "130"
+      }, {
+        "item" : {
+          "coordinates" : [ -72.79925855, 8.713507237 ],
+          "type" : "Point"
+        },
+        "count" : "123"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.45784764, 10.21890277 ],
+          "type" : "Point"
+        },
+        "count" : "121"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.41251197, 10.43303399 ],
+          "type" : "Point"
+        },
+        "count" : "120"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.65015147, 5.7543229 ],
+          "type" : "Point"
+        },
+        "count" : "119"
+      } ],
+      "count" : "16842",
+      "cardinality" : "16842"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Creative Commons Attribution | Share Alike 4.0 International",
+    "logoUrl" : "images/licenses/cc30bysa.png",
+    "termsLink" : "http://creativecommons.org/licenses/by-sa/4.0/legalcode"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Información de la Entidad" : {
+        "Municipio" : "Bogotá D.C.",
+        "Nombre de la Entidad" : "Centro Nacional de Memoria Histórica - CNMH, Bogotá D.C.",
+        "DIVIPOLA Municipio" : "11001",
+        "Orden" : "Nacional",
+        "Sector" : "Inclusión Social y Reconciliación",
+        "Área o dependencia" : "Observatorio de Memoria y Conflicto",
+        "Departamento" : "Bogotá D.C."
+      },
+      "Información de Datos" : {
+        "Cobertura Geográfica" : "Nacional",
+        "Idioma" : "Español",
+        "Frecuencia de Actualización" : "Semestral"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "dhtv-h7gs",
+    "displayName" : "Ronal Martinez",
+    "profileImageUrlLarge" : "/api/users/dhtv-h7gs/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/dhtv-h7gs/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/dhtv-h7gs/profile_images/TINY",
+    "screenName" : "Ronal Martinez",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "dhtv-h7gs",
+    "displayName" : "Ronal Martinez",
+    "profileImageUrlLarge" : "/api/users/dhtv-h7gs/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/dhtv-h7gs/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/dhtv-h7gs/profile_images/TINY",
+    "screenName" : "Ronal Martinez",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "cnmh", "centro nacional de memoria histórica" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

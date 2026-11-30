@@ -1,0 +1,623 @@
+{
+  "id" : "bz43-8ahq",
+  "name" : "DELITOS SEXUALES",
+  "assetType" : "dataset",
+  "attribution" : "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "attributionLink" : "https://www.mindefensa.gov.co/",
+  "averageRating" : 0,
+  "category" : "Seguridad y Defensa",
+  "createdAt" : 1656950664,
+  "description" : "Son todos aquellos comprendidos en el Título IV “Delitos contra la libertad, integridad y formación sexuales” del Código Penal Colombiano, Ley 599 de 2000 (art. 205 al 219), que incluye los delitos relacionados con la violación, actos sexuales abusivos y de la explotación sexual. Se mide en víctimas.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 2927,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "CC_40_BY_SA",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 39147177,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1671569444,
+  "publicationGroup" : 18768114,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1794950037,
+  "rowsUpdatedBy" : "g7xk-p77r",
+  "tableId" : 18996515,
+  "totalTimesRated" : 0,
+  "viewCount" : 20493,
+  "viewLastModified" : 1794949532,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1657654412,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 5179448,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1656951984,
+    "targetAudience" : "public",
+    "workflowId" : 2188,
+    "reviewer" : {
+      "id" : "r4qn-dwdd",
+      "displayName" : "Ministerio de Tecnologías de la Información y las Comunicaciones - Datos Abiertos"
+    },
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1657654412,
+      "failureCount" : 0,
+      "startedAt" : 1657654412,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "g7xk-p77r",
+      "displayName" : "Observatorio MDN"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 569391229,
+    "name" : "FECHA HECHO",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "fecha_hecho",
+    "position" : 1,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 142857521,
+    "cachedContents" : {
+      "non_null" : "454111",
+      "largest" : "2026-10-31T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2021-01-01T00:00:00.000",
+        "count" : "447"
+      }, {
+        "item" : "2018-01-01T00:00:00.000",
+        "count" : "426"
+      }, {
+        "item" : "2023-01-01T00:00:00.000",
+        "count" : "378"
+      }, {
+        "item" : "2017-01-01T00:00:00.000",
+        "count" : "361"
+      }, {
+        "item" : "2019-01-01T00:00:00.000",
+        "count" : "324"
+      }, {
+        "item" : "2016-01-01T00:00:00.000",
+        "count" : "316"
+      }, {
+        "item" : "2020-01-01T00:00:00.000",
+        "count" : "311"
+      }, {
+        "item" : "2025-01-01T00:00:00.000",
+        "count" : "293"
+      }, {
+        "item" : "2026-01-01T00:00:00.000",
+        "count" : "265"
+      }, {
+        "item" : "2021-06-01T00:00:00.000",
+        "count" : "265"
+      }, {
+        "item" : "2018-08-01T00:00:00.000",
+        "count" : "261"
+      }, {
+        "item" : "2024-01-01T00:00:00.000",
+        "count" : "260"
+      }, {
+        "item" : "2021-03-01T00:00:00.000",
+        "count" : "254"
+      }, {
+        "item" : "2018-06-01T00:00:00.000",
+        "count" : "244"
+      }, {
+        "item" : "2018-10-01T00:00:00.000",
+        "count" : "237"
+      }, {
+        "item" : "2019-10-01T00:00:00.000",
+        "count" : "227"
+      }, {
+        "item" : "2018-05-16T00:00:00.000",
+        "count" : "217"
+      }, {
+        "item" : "2019-03-01T00:00:00.000",
+        "count" : "217"
+      }, {
+        "item" : "2019-04-01T00:00:00.000",
+        "count" : "215"
+      }, {
+        "item" : "2021-02-01T00:00:00.000",
+        "count" : "214"
+      } ],
+      "smallest" : "2003-01-01T00:00:00.000",
+      "count" : "454111",
+      "cardinality" : "454111"
+    },
+    "format" : {
+      "view" : "date_dmy"
+    }
+  }, {
+    "id" : 569391237,
+    "name" : "COD_DEPTO",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "cod_depto",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 145031036,
+    "cachedContents" : {
+      "non_null" : "454111",
+      "largest" : "99",
+      "null" : "0",
+      "top" : [ {
+        "item" : "11",
+        "count" : "86172"
+      }, {
+        "item" : "05",
+        "count" : "53999"
+      }, {
+        "item" : "76",
+        "count" : "42701"
+      }, {
+        "item" : "68",
+        "count" : "27429"
+      }, {
+        "item" : "25",
+        "count" : "22703"
+      }, {
+        "item" : "08",
+        "count" : "18025"
+      }, {
+        "item" : "73",
+        "count" : "16201"
+      }, {
+        "item" : "41",
+        "count" : "15971"
+      }, {
+        "item" : "13",
+        "count" : "15115"
+      }, {
+        "item" : "50",
+        "count" : "14791"
+      }, {
+        "item" : "15",
+        "count" : "12959"
+      }, {
+        "item" : "52",
+        "count" : "12313"
+      }, {
+        "item" : "66",
+        "count" : "12097"
+      }, {
+        "item" : "19",
+        "count" : "10877"
+      }, {
+        "item" : "17",
+        "count" : "10840"
+      }, {
+        "item" : "54",
+        "count" : "10074"
+      }, {
+        "item" : "20",
+        "count" : "9605"
+      }, {
+        "item" : "47",
+        "count" : "9490"
+      }, {
+        "item" : "23",
+        "count" : "9087"
+      }, {
+        "item" : "70",
+        "count" : "7029"
+      } ],
+      "smallest" : "05",
+      "count" : "454111",
+      "cardinality" : "454111"
+    },
+    "format" : { }
+  }, {
+    "id" : 569391231,
+    "name" : "DEPARTAMENTO",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "departamento",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 142857523,
+    "cachedContents" : {
+      "non_null" : "454111",
+      "largest" : "VICHADA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "BOGOTA D.C.",
+        "count" : "86172"
+      }, {
+        "item" : "ANTIOQUIA",
+        "count" : "53999"
+      }, {
+        "item" : "VALLE DEL CAUCA",
+        "count" : "42701"
+      }, {
+        "item" : "SANTANDER",
+        "count" : "27429"
+      }, {
+        "item" : "CUNDINAMARCA",
+        "count" : "22703"
+      }, {
+        "item" : "ATLANTICO",
+        "count" : "18025"
+      }, {
+        "item" : "TOLIMA",
+        "count" : "16201"
+      }, {
+        "item" : "HUILA",
+        "count" : "15971"
+      }, {
+        "item" : "BOLIVAR",
+        "count" : "15115"
+      }, {
+        "item" : "META",
+        "count" : "14791"
+      }, {
+        "item" : "BOYACA",
+        "count" : "12959"
+      }, {
+        "item" : "NARIÑO",
+        "count" : "12313"
+      }, {
+        "item" : "RISARALDA",
+        "count" : "12097"
+      }, {
+        "item" : "CAUCA",
+        "count" : "10877"
+      }, {
+        "item" : "CALDAS",
+        "count" : "10840"
+      }, {
+        "item" : "NORTE DE SANTANDER",
+        "count" : "10074"
+      }, {
+        "item" : "CESAR",
+        "count" : "9605"
+      }, {
+        "item" : "MAGDALENA",
+        "count" : "9490"
+      }, {
+        "item" : "CORDOBA",
+        "count" : "9087"
+      }, {
+        "item" : "SUCRE",
+        "count" : "7029"
+      } ],
+      "smallest" : "AMAZONAS",
+      "count" : "454111",
+      "cardinality" : "454111"
+    },
+    "format" : { }
+  }, {
+    "id" : 569391238,
+    "name" : "COD_MUNI",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "cod_muni",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 145031037,
+    "cachedContents" : {
+      "non_null" : "454111",
+      "largest" : "99773",
+      "null" : "0",
+      "top" : [ {
+        "item" : "11001",
+        "count" : "86172"
+      }, {
+        "item" : "05001",
+        "count" : "24760"
+      }, {
+        "item" : "76001",
+        "count" : "21910"
+      }, {
+        "item" : "08001",
+        "count" : "9494"
+      }, {
+        "item" : "50001",
+        "count" : "8319"
+      }, {
+        "item" : "68001",
+        "count" : "8212"
+      }, {
+        "item" : "13001",
+        "count" : "7962"
+      }, {
+        "item" : "73001",
+        "count" : "7323"
+      }, {
+        "item" : "66001",
+        "count" : "7010"
+      }, {
+        "item" : "41001",
+        "count" : "5595"
+      }, {
+        "item" : "52001",
+        "count" : "5520"
+      }, {
+        "item" : "54001",
+        "count" : "5377"
+      }, {
+        "item" : "25754",
+        "count" : "5007"
+      }, {
+        "item" : "20001",
+        "count" : "4707"
+      }, {
+        "item" : "47001",
+        "count" : "4582"
+      }, {
+        "item" : "17001",
+        "count" : "4223"
+      }, {
+        "item" : "08758",
+        "count" : "3921"
+      }, {
+        "item" : "23001",
+        "count" : "3821"
+      }, {
+        "item" : "19001",
+        "count" : "3803"
+      }, {
+        "item" : "05088",
+        "count" : "3642"
+      } ],
+      "smallest" : "05001",
+      "count" : "454111",
+      "cardinality" : "454111"
+    },
+    "format" : { }
+  }, {
+    "id" : 569391233,
+    "name" : "MUNICIPIO",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "municipio",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 142857525,
+    "cachedContents" : {
+      "non_null" : "454111",
+      "largest" : "ZONA BANANERA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "BOGOTA D.C.",
+        "count" : "86172"
+      }, {
+        "item" : "MEDELLIN",
+        "count" : "24760"
+      }, {
+        "item" : "CALI",
+        "count" : "21910"
+      }, {
+        "item" : "BARRANQUILLA",
+        "count" : "9494"
+      }, {
+        "item" : "VILLAVICENCIO",
+        "count" : "8319"
+      }, {
+        "item" : "BUCARAMANGA",
+        "count" : "8212"
+      }, {
+        "item" : "CARTAGENA DE INDIAS",
+        "count" : "7962"
+      }, {
+        "item" : "IBAGUE",
+        "count" : "7323"
+      }, {
+        "item" : "PEREIRA",
+        "count" : "7010"
+      }, {
+        "item" : "NEIVA",
+        "count" : "5595"
+      }, {
+        "item" : "PASTO",
+        "count" : "5520"
+      }, {
+        "item" : "CUCUTA",
+        "count" : "5377"
+      }, {
+        "item" : "SOACHA",
+        "count" : "5007"
+      }, {
+        "item" : "VALLEDUPAR",
+        "count" : "4707"
+      }, {
+        "item" : "SANTA MARTA",
+        "count" : "4582"
+      }, {
+        "item" : "MANIZALES",
+        "count" : "4223"
+      }, {
+        "item" : "SOLEDAD",
+        "count" : "3921"
+      }, {
+        "item" : "MONTERIA",
+        "count" : "3821"
+      }, {
+        "item" : "POPAYAN",
+        "count" : "3803"
+      }, {
+        "item" : "BELLO",
+        "count" : "3642"
+      } ],
+      "smallest" : "ABEJORRAL",
+      "count" : "454111",
+      "cardinality" : "454111"
+    },
+    "format" : { }
+  }, {
+    "id" : 569391234,
+    "name" : "ZONA",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "zona",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 142857526,
+    "cachedContents" : {
+      "non_null" : "454111",
+      "largest" : "URBANA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "URBANA",
+        "count" : "410680"
+      }, {
+        "item" : "RURAL",
+        "count" : "43422"
+      }, {
+        "item" : "OTRAS",
+        "count" : "9"
+      } ],
+      "smallest" : "OTRAS",
+      "count" : "454111",
+      "cardinality" : "454111"
+    },
+    "format" : { }
+  }, {
+    "id" : 569391235,
+    "name" : "SEXO",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "sexo",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 142857527,
+    "cachedContents" : {
+      "non_null" : "453142",
+      "largest" : "SIN ESTABLECER",
+      "null" : "969",
+      "top" : [ {
+        "item" : "FEMENINO",
+        "count" : "381910"
+      }, {
+        "item" : "MASCULINO",
+        "count" : "68797"
+      }, {
+        "item" : "SIN ESTABLECER",
+        "count" : "1718"
+      }, {
+        "item" : "NO REPORTA",
+        "count" : "717"
+      } ],
+      "smallest" : "FEMENINO",
+      "count" : "454111",
+      "cardinality" : "454111"
+    },
+    "format" : { }
+  }, {
+    "id" : 569391236,
+    "name" : "CANTIDAD",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "cantidad",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 142857528,
+    "cachedContents" : {
+      "non_null" : "454111",
+      "largest" : "12",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "452510"
+      }, {
+        "item" : "2",
+        "count" : "1330"
+      }, {
+        "item" : "3",
+        "count" : "168"
+      }, {
+        "item" : "4",
+        "count" : "49"
+      }, {
+        "item" : "5",
+        "count" : "23"
+      }, {
+        "item" : "6",
+        "count" : "14"
+      }, {
+        "item" : "7",
+        "count" : "7"
+      }, {
+        "item" : "11",
+        "count" : "3"
+      }, {
+        "item" : "8",
+        "count" : "2"
+      }, {
+        "item" : "10",
+        "count" : "2"
+      }, {
+        "item" : "12",
+        "count" : "2"
+      }, {
+        "item" : "9",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "454111",
+      "cardinality" : "454111"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Creative Commons Attribution | Share Alike 4.0 International",
+    "logoUrl" : "images/licenses/cc30bysa.png",
+    "termsLink" : "http://creativecommons.org/licenses/by-sa/4.0/legalcode"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Información de la Entidad" : {
+        "Municipio" : "Bogotá D.C.",
+        "Nombre de la Entidad" : "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+        "DIVIPOLA Municipio" : "11001",
+        "Orden" : "Nacional",
+        "Sector" : "Defensa",
+        "Departamento" : "Bogotá D.C."
+      },
+      "Información de Datos" : {
+        "Cobertura Geográfica" : "Nacional",
+        "Idioma" : "Español",
+        "Frecuencia de Actualización" : "Mensual"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "g7xk-p77r",
+    "displayName" : "Observatorio MDN",
+    "screenName" : "Observatorio MDN",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "g7xk-p77r",
+    "displayName" : "Observatorio MDN",
+    "screenName" : "Observatorio MDN",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "observatoriomdn" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

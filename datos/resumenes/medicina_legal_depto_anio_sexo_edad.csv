@@ -1,0 +1,1270 @@
+﻿departamento,anio,sexo_victima,mayor_menor_edad,examenes
+Amazonas,2015,Hombre,a) Menor de Edad (<18 Años),9
+Amazonas,2015,Hombre,b) Mayor de Edad (>18 Años),1
+Amazonas,2015,Mujer,a) Menor de Edad (<18 Años),59
+Amazonas,2015,Mujer,b) Mayor de Edad (>18 Años),5
+Amazonas,2016,Hombre,a) Menores de Edad (<18 años),5
+Amazonas,2016,Hombre,b) Mayores de Edad (>18 años),3
+Amazonas,2016,Mujer,a) Menores de Edad (<18 años),51
+Amazonas,2016,Mujer,b) Mayores de Edad (>18 años),7
+Amazonas,2017,Hombre,a) Menores de Edad (<18 años),12
+Amazonas,2017,Hombre,b) Mayores de Edad (>18 años),1
+Amazonas,2017,Mujer,a) Menores de Edad (<18 años),87
+Amazonas,2017,Mujer,b) Mayores de Edad (>18 años),5
+Amazonas,2018,Hombre,a) Menores de Edad (<18 años),14
+Amazonas,2018,Hombre,b) Mayores de Edad (>18 años),1
+Amazonas,2018,Mujer,a) Menores de Edad (<18 años),88
+Amazonas,2018,Mujer,b) Mayores de Edad (>18 años),8
+Amazonas,2019,Hombre,a) Menores de Edad (<18 años),5
+Amazonas,2019,Hombre,b) Mayores de Edad (>18 años),1
+Amazonas,2019,Mujer,a) Menores de Edad (<18 años),68
+Amazonas,2019,Mujer,b) Mayores de Edad (>18 años),8
+Amazonas,2020,Hombre,a) Menores de Edad (<18 años),4
+Amazonas,2020,Hombre,b) Mayores de Edad (>18 años),1
+Amazonas,2020,Mujer,a) Menores de Edad (<18 años),67
+Amazonas,2020,Mujer,b) Mayores de Edad (>18 años),6
+Amazonas,2021,Hombre,a) Menores de Edad (<18 años),12
+Amazonas,2021,Hombre,b) Mayores de Edad (>18 años),1
+Amazonas,2021,Mujer,a) Menores de Edad (<18 años),58
+Amazonas,2021,Mujer,b) Mayores de Edad (>18 años),6
+Amazonas,2022,Hombre,a) Menores de Edad (<18 años),12
+Amazonas,2022,Hombre,b) Mayores de Edad (>18 años),1
+Amazonas,2022,Mujer,a) Menores de Edad (<18 años),69
+Amazonas,2022,Mujer,b) Mayores de Edad (>18 años),12
+Amazonas,2023,Hombre,a) Menores de Edad (<18 años),6
+Amazonas,2023,Hombre,b) Mayores de Edad (>18 años),2
+Amazonas,2023,Mujer,a) Menores de Edad (<18 años),65
+Amazonas,2023,Mujer,b) Mayores de Edad (>18 años),5
+Amazonas,2024,Hombre,a) Menores de Edad (<18 años),7
+Amazonas,2024,Mujer,a) Menores de Edad (<18 años),48
+Amazonas,2024,Mujer,b) Mayores de Edad (>18 años),13
+Antioquia,2015,Hombre,a) Menor de Edad (<18 Años),402
+Antioquia,2015,Hombre,b) Mayor de Edad (>18 Años),31
+Antioquia,2015,Mujer,a) Menor de Edad (<18 Años),1843
+Antioquia,2015,Mujer,b) Mayor de Edad (>18 Años),434
+Antioquia,2016,Hombre,a) Menores de Edad (<18 años),339
+Antioquia,2016,Hombre,b) Mayores de Edad (>18 años),24
+Antioquia,2016,Mujer,a) Menores de Edad (<18 años),1473
+Antioquia,2016,Mujer,b) Mayores de Edad (>18 años),327
+Antioquia,2017,Hombre,a) Menores de Edad (<18 años),450
+Antioquia,2017,Hombre,b) Mayores de Edad (>18 años),28
+Antioquia,2017,Mujer,a) Menores de Edad (<18 años),2070
+Antioquia,2017,Mujer,b) Mayores de Edad (>18 años),381
+Antioquia,2018,Hombre,a) Menores de Edad (<18 años),455
+Antioquia,2018,Hombre,b) Mayores de Edad (>18 años),52
+Antioquia,2018,Mujer,a) Menores de Edad (<18 años),2408
+Antioquia,2018,Mujer,b) Mayores de Edad (>18 años),387
+Antioquia,2019,Hombre,a) Menores de Edad (<18 años),399
+Antioquia,2019,Hombre,b) Mayores de Edad (>18 años),33
+Antioquia,2019,Mujer,a) Menores de Edad (<18 años),2005
+Antioquia,2019,Mujer,b) Mayores de Edad (>18 años),350
+Antioquia,2020,Hombre,a) Menores de Edad (<18 años),289
+Antioquia,2020,Hombre,b) Mayores de Edad (>18 años),23
+Antioquia,2020,Mujer,a) Menores de Edad (<18 años),1257
+Antioquia,2020,Mujer,b) Mayores de Edad (>18 años),288
+Antioquia,2021,Hombre,a) Menores de Edad (<18 años),322
+Antioquia,2021,Hombre,b) Mayores de Edad (>18 años),32
+Antioquia,2021,Mujer,a) Menores de Edad (<18 años),1542
+Antioquia,2021,Mujer,b) Mayores de Edad (>18 años),406
+Antioquia,2022,Hombre,a) Menores de Edad (<18 años),329
+Antioquia,2022,Hombre,b) Mayores de Edad (>18 años),37
+Antioquia,2022,Mujer,a) Menores de Edad (<18 años),1883
+Antioquia,2022,Mujer,b) Mayores de Edad (>18 años),532
+Antioquia,2023,Hombre,a) Menores de Edad (<18 años),327
+Antioquia,2023,Hombre,b) Mayores de Edad (>18 años),50
+Antioquia,2023,Mujer,a) Menores de Edad (<18 años),1771
+Antioquia,2023,Mujer,b) Mayores de Edad (>18 años),457
+Antioquia,2024,Hombre,a) Menores de Edad (<18 años),310
+Antioquia,2024,Hombre,b) Mayores de Edad (>18 años),61
+Antioquia,2024,Mujer,a) Menores de Edad (<18 años),1528
+Antioquia,2024,Mujer,b) Mayores de Edad (>18 años),457
+Arauca,2015,Hombre,a) Menor de Edad (<18 Años),31
+Arauca,2015,Hombre,b) Mayor de Edad (>18 Años),1
+Arauca,2015,Mujer,a) Menor de Edad (<18 Años),154
+Arauca,2015,Mujer,b) Mayor de Edad (>18 Años),15
+Arauca,2016,Hombre,a) Menores de Edad (<18 años),28
+Arauca,2016,Hombre,b) Mayores de Edad (>18 años),1
+Arauca,2016,Mujer,a) Menores de Edad (<18 años),176
+Arauca,2016,Mujer,b) Mayores de Edad (>18 años),19
+Arauca,2017,Hombre,a) Menores de Edad (<18 años),23
+Arauca,2017,Hombre,b) Mayores de Edad (>18 años),3
+Arauca,2017,Mujer,a) Menores de Edad (<18 años),192
+Arauca,2017,Mujer,b) Mayores de Edad (>18 años),28
+Arauca,2018,Hombre,a) Menores de Edad (<18 años),24
+Arauca,2018,Hombre,b) Mayores de Edad (>18 años),4
+Arauca,2018,Mujer,a) Menores de Edad (<18 años),214
+Arauca,2018,Mujer,b) Mayores de Edad (>18 años),26
+Arauca,2019,Hombre,a) Menores de Edad (<18 años),40
+Arauca,2019,Hombre,b) Mayores de Edad (>18 años),2
+Arauca,2019,Mujer,a) Menores de Edad (<18 años),259
+Arauca,2019,Mujer,b) Mayores de Edad (>18 años),36
+Arauca,2020,Hombre,a) Menores de Edad (<18 años),39
+Arauca,2020,Hombre,b) Mayores de Edad (>18 años),2
+Arauca,2020,Mujer,a) Menores de Edad (<18 años),158
+Arauca,2020,Mujer,b) Mayores de Edad (>18 años),29
+Arauca,2021,Hombre,a) Menores de Edad (<18 años),23
+Arauca,2021,Hombre,b) Mayores de Edad (>18 años),2
+Arauca,2021,Mujer,a) Menores de Edad (<18 años),209
+Arauca,2021,Mujer,b) Mayores de Edad (>18 años),26
+Arauca,2022,Hombre,a) Menores de Edad (<18 años),27
+Arauca,2022,Hombre,b) Mayores de Edad (>18 años),2
+Arauca,2022,Mujer,a) Menores de Edad (<18 años),211
+Arauca,2022,Mujer,b) Mayores de Edad (>18 años),39
+Arauca,2023,Hombre,a) Menores de Edad (<18 años),27
+Arauca,2023,Hombre,b) Mayores de Edad (>18 años),3
+Arauca,2023,Mujer,a) Menores de Edad (<18 años),217
+Arauca,2023,Mujer,b) Mayores de Edad (>18 años),42
+Arauca,2024,Hombre,a) Menores de Edad (<18 años),23
+Arauca,2024,Hombre,b) Mayores de Edad (>18 años),6
+Arauca,2024,Mujer,a) Menores de Edad (<18 años),224
+Arauca,2024,Mujer,b) Mayores de Edad (>18 años),35
+Atlántico,2015,Hombre,a) Menor de Edad (<18 Años),105
+Atlántico,2015,Hombre,b) Mayor de Edad (>18 Años),6
+Atlántico,2015,Mujer,a) Menor de Edad (<18 Años),704
+Atlántico,2015,Mujer,b) Mayor de Edad (>18 Años),100
+Atlántico,2016,Hombre,a) Menores de Edad (<18 años),116
+Atlántico,2016,Hombre,b) Mayores de Edad (>18 años),9
+Atlántico,2016,Mujer,a) Menores de Edad (<18 años),775
+Atlántico,2016,Mujer,b) Mayores de Edad (>18 años),142
+Atlántico,2017,Hombre,a) Menores de Edad (<18 años),176
+Atlántico,2017,Hombre,b) Mayores de Edad (>18 años),12
+Atlántico,2017,Mujer,a) Menores de Edad (<18 años),887
+Atlántico,2017,Mujer,b) Mayores de Edad (>18 años),128
+Atlántico,2018,Hombre,a) Menores de Edad (<18 años),162
+Atlántico,2018,Hombre,b) Mayores de Edad (>18 años),13
+Atlántico,2018,Mujer,a) Menores de Edad (<18 años),944
+Atlántico,2018,Mujer,b) Mayores de Edad (>18 años),117
+Atlántico,2019,Hombre,a) Menores de Edad (<18 años),186
+Atlántico,2019,Hombre,b) Mayores de Edad (>18 años),15
+Atlántico,2019,Mujer,a) Menores de Edad (<18 años),1056
+Atlántico,2019,Mujer,b) Mayores de Edad (>18 años),120
+Atlántico,2020,Hombre,a) Menores de Edad (<18 años),92
+Atlántico,2020,Hombre,b) Mayores de Edad (>18 años),4
+Atlántico,2020,Mujer,a) Menores de Edad (<18 años),586
+Atlántico,2020,Mujer,b) Mayores de Edad (>18 años),94
+Atlántico,2021,Hombre,a) Menores de Edad (<18 años),101
+Atlántico,2021,Hombre,b) Mayores de Edad (>18 años),13
+Atlántico,2021,Mujer,a) Menores de Edad (<18 años),714
+Atlántico,2021,Mujer,b) Mayores de Edad (>18 años),149
+Atlántico,2022,Hombre,a) Menores de Edad (<18 años),105
+Atlántico,2022,Hombre,b) Mayores de Edad (>18 años),11
+Atlántico,2022,Mujer,a) Menores de Edad (<18 años),799
+Atlántico,2022,Mujer,b) Mayores de Edad (>18 años),124
+Atlántico,2023,Hombre,a) Menores de Edad (<18 años),124
+Atlántico,2023,Hombre,b) Mayores de Edad (>18 años),5
+Atlántico,2023,Mujer,a) Menores de Edad (<18 años),805
+Atlántico,2023,Mujer,b) Mayores de Edad (>18 años),136
+Atlántico,2024,Hombre,a) Menores de Edad (<18 años),105
+Atlántico,2024,Hombre,b) Mayores de Edad (>18 años),5
+Atlántico,2024,Mujer,a) Menores de Edad (<18 años),805
+Atlántico,2024,Mujer,b) Mayores de Edad (>18 años),136
+Bogotá D.C.,2015,Hombre,a) Menor de Edad (<18 Años),669
+Bogotá D.C.,2015,Hombre,b) Mayor de Edad (>18 Años),34
+Bogotá D.C.,2015,Mujer,a) Menor de Edad (<18 Años),3254
+Bogotá D.C.,2015,Mujer,b) Mayor de Edad (>18 Años),548
+Bogotá D.C.,2016,Hombre,a) Menores de Edad (<18 años),605
+Bogotá D.C.,2016,Hombre,b) Mayores de Edad (>18 años),49
+Bogotá D.C.,2016,Mujer,a) Menores de Edad (<18 años),2978
+Bogotá D.C.,2016,Mujer,b) Mayores de Edad (>18 años),579
+Bogotá D.C.,2017,Hombre,a) Menores de Edad (<18 años),559
+Bogotá D.C.,2017,Hombre,b) Mayores de Edad (>18 años),54
+Bogotá D.C.,2017,Mujer,a) Menores de Edad (<18 años),2980
+Bogotá D.C.,2017,Mujer,b) Mayores de Edad (>18 años),554
+Bogotá D.C.,2018,Hombre,a) Menores de Edad (<18 años),603
+Bogotá D.C.,2018,Hombre,b) Mayores de Edad (>18 años),52
+Bogotá D.C.,2018,Mujer,a) Menores de Edad (<18 años),3019
+Bogotá D.C.,2018,Mujer,b) Mayores de Edad (>18 años),495
+Bogotá D.C.,2019,Hombre,a) Menores de Edad (<18 años),591
+Bogotá D.C.,2019,Hombre,b) Mayores de Edad (>18 años),63
+Bogotá D.C.,2019,Mujer,a) Menores de Edad (<18 años),3211
+Bogotá D.C.,2019,Mujer,b) Mayores de Edad (>18 años),581
+Bogotá D.C.,2020,Hombre,a) Menores de Edad (<18 años),495
+Bogotá D.C.,2020,Hombre,b) Mayores de Edad (>18 años),48
+Bogotá D.C.,2020,Mujer,a) Menores de Edad (<18 años),2494
+Bogotá D.C.,2020,Mujer,b) Mayores de Edad (>18 años),478
+Bogotá D.C.,2021,Hombre,a) Menores de Edad (<18 años),474
+Bogotá D.C.,2021,Hombre,b) Mayores de Edad (>18 años),63
+Bogotá D.C.,2021,Mujer,a) Menores de Edad (<18 años),2861
+Bogotá D.C.,2021,Mujer,b) Mayores de Edad (>18 años),786
+Bogotá D.C.,2022,Hombre,a) Menores de Edad (<18 años),571
+Bogotá D.C.,2022,Hombre,b) Mayores de Edad (>18 años),57
+Bogotá D.C.,2022,Mujer,a) Menores de Edad (<18 años),3647
+Bogotá D.C.,2022,Mujer,b) Mayores de Edad (>18 años),868
+Bogotá D.C.,2023,Hombre,a) Menores de Edad (<18 años),458
+Bogotá D.C.,2023,Hombre,b) Mayores de Edad (>18 años),65
+Bogotá D.C.,2023,Mujer,a) Menores de Edad (<18 años),2786
+Bogotá D.C.,2023,Mujer,b) Mayores de Edad (>18 años),754
+Bogotá D.C.,2024,Hombre,a) Menores de Edad (<18 años),440
+Bogotá D.C.,2024,Hombre,b) Mayores de Edad (>18 años),67
+Bogotá D.C.,2024,Mujer,a) Menores de Edad (<18 años),2578
+Bogotá D.C.,2024,Mujer,b) Mayores de Edad (>18 años),753
+Bolívar,2015,Hombre,a) Menor de Edad (<18 Años),101
+Bolívar,2015,Hombre,b) Mayor de Edad (>18 Años),5
+Bolívar,2015,Mujer,a) Menor de Edad (<18 Años),659
+Bolívar,2015,Mujer,b) Mayor de Edad (>18 Años),132
+Bolívar,2016,Hombre,a) Menores de Edad (<18 años),117
+Bolívar,2016,Hombre,b) Mayores de Edad (>18 años),5
+Bolívar,2016,Mujer,a) Menores de Edad (<18 años),691
+Bolívar,2016,Mujer,b) Mayores de Edad (>18 años),131
+Bolívar,2017,Hombre,a) Menores de Edad (<18 años),113
+Bolívar,2017,Hombre,b) Mayores de Edad (>18 años),6
+Bolívar,2017,Mujer,a) Menores de Edad (<18 años),739
+Bolívar,2017,Mujer,b) Mayores de Edad (>18 años),120
+Bolívar,2018,Hombre,a) Menores de Edad (<18 años),133
+Bolívar,2018,Hombre,b) Mayores de Edad (>18 años),13
+Bolívar,2018,Mujer,a) Menores de Edad (<18 años),861
+Bolívar,2018,Mujer,b) Mayores de Edad (>18 años),117
+Bolívar,2019,Hombre,a) Menores de Edad (<18 años),130
+Bolívar,2019,Hombre,b) Mayores de Edad (>18 años),9
+Bolívar,2019,Mujer,a) Menores de Edad (<18 años),804
+Bolívar,2019,Mujer,b) Mayores de Edad (>18 años),129
+Bolívar,2020,Hombre,a) Menores de Edad (<18 años),67
+Bolívar,2020,Hombre,b) Mayores de Edad (>18 años),8
+Bolívar,2020,Mujer,a) Menores de Edad (<18 años),468
+Bolívar,2020,Mujer,b) Mayores de Edad (>18 años),80
+Bolívar,2021,Hombre,a) Menores de Edad (<18 años),80
+Bolívar,2021,Hombre,b) Mayores de Edad (>18 años),6
+Bolívar,2021,Mujer,a) Menores de Edad (<18 años),572
+Bolívar,2021,Mujer,b) Mayores de Edad (>18 años),113
+Bolívar,2022,Hombre,a) Menores de Edad (<18 años),89
+Bolívar,2022,Hombre,b) Mayores de Edad (>18 años),25
+Bolívar,2022,Mujer,a) Menores de Edad (<18 años),686
+Bolívar,2022,Mujer,b) Mayores de Edad (>18 años),154
+Bolívar,2023,Hombre,a) Menores de Edad (<18 años),71
+Bolívar,2023,Hombre,b) Mayores de Edad (>18 años),13
+Bolívar,2023,Mujer,a) Menores de Edad (<18 años),606
+Bolívar,2023,Mujer,b) Mayores de Edad (>18 años),117
+Bolívar,2024,Hombre,a) Menores de Edad (<18 años),70
+Bolívar,2024,Hombre,b) Mayores de Edad (>18 años),12
+Bolívar,2024,Mujer,a) Menores de Edad (<18 años),556
+Bolívar,2024,Mujer,b) Mayores de Edad (>18 años),125
+Boyacá,2015,Hombre,a) Menor de Edad (<18 Años),74
+Boyacá,2015,Hombre,b) Mayor de Edad (>18 Años),11
+Boyacá,2015,Mujer,a) Menor de Edad (<18 Años),380
+Boyacá,2015,Mujer,b) Mayor de Edad (>18 Años),74
+Boyacá,2016,Hombre,a) Menores de Edad (<18 años),59
+Boyacá,2016,Hombre,b) Mayores de Edad (>18 años),12
+Boyacá,2016,Mujer,a) Menores de Edad (<18 años),380
+Boyacá,2016,Mujer,b) Mayores de Edad (>18 años),66
+Boyacá,2017,Hombre,a) Menores de Edad (<18 años),67
+Boyacá,2017,Hombre,b) Mayores de Edad (>18 años),6
+Boyacá,2017,Mujer,a) Menores de Edad (<18 años),436
+Boyacá,2017,Mujer,b) Mayores de Edad (>18 años),66
+Boyacá,2018,Hombre,a) Menores de Edad (<18 años),80
+Boyacá,2018,Hombre,b) Mayores de Edad (>18 años),7
+Boyacá,2018,Mujer,a) Menores de Edad (<18 años),462
+Boyacá,2018,Mujer,b) Mayores de Edad (>18 años),98
+Boyacá,2019,Hombre,a) Menores de Edad (<18 años),82
+Boyacá,2019,Hombre,b) Mayores de Edad (>18 años),8
+Boyacá,2019,Mujer,a) Menores de Edad (<18 años),484
+Boyacá,2019,Mujer,b) Mayores de Edad (>18 años),111
+Boyacá,2020,Hombre,a) Menores de Edad (<18 años),32
+Boyacá,2020,Hombre,b) Mayores de Edad (>18 años),11
+Boyacá,2020,Mujer,a) Menores de Edad (<18 años),323
+Boyacá,2020,Mujer,b) Mayores de Edad (>18 años),88
+Boyacá,2021,Hombre,a) Menores de Edad (<18 años),49
+Boyacá,2021,Hombre,b) Mayores de Edad (>18 años),10
+Boyacá,2021,Mujer,a) Menores de Edad (<18 años),423
+Boyacá,2021,Mujer,b) Mayores de Edad (>18 años),143
+Boyacá,2022,Hombre,a) Menores de Edad (<18 años),86
+Boyacá,2022,Hombre,b) Mayores de Edad (>18 años),11
+Boyacá,2022,Mujer,a) Menores de Edad (<18 años),554
+Boyacá,2022,Mujer,b) Mayores de Edad (>18 años),152
+Boyacá,2023,Hombre,a) Menores de Edad (<18 años),77
+Boyacá,2023,Hombre,b) Mayores de Edad (>18 años),12
+Boyacá,2023,Mujer,a) Menores de Edad (<18 años),504
+Boyacá,2023,Mujer,b) Mayores de Edad (>18 años),144
+Boyacá,2024,Hombre,a) Menores de Edad (<18 años),77
+Boyacá,2024,Hombre,b) Mayores de Edad (>18 años),10
+Boyacá,2024,Mujer,a) Menores de Edad (<18 años),498
+Boyacá,2024,Mujer,b) Mayores de Edad (>18 años),114
+Caldas,2015,Hombre,a) Menor de Edad (<18 Años),99
+Caldas,2015,Hombre,b) Mayor de Edad (>18 Años),5
+Caldas,2015,Mujer,a) Menor de Edad (<18 Años),361
+Caldas,2015,Mujer,b) Mayor de Edad (>18 Años),51
+Caldas,2016,Hombre,a) Menores de Edad (<18 años),74
+Caldas,2016,Hombre,b) Mayores de Edad (>18 años),9
+Caldas,2016,Mujer,a) Menores de Edad (<18 años),308
+Caldas,2016,Mujer,b) Mayores de Edad (>18 años),52
+Caldas,2017,Hombre,a) Menores de Edad (<18 años),81
+Caldas,2017,Hombre,b) Mayores de Edad (>18 años),6
+Caldas,2017,Mujer,a) Menores de Edad (<18 años),356
+Caldas,2017,Mujer,b) Mayores de Edad (>18 años),61
+Caldas,2018,Hombre,a) Menores de Edad (<18 años),85
+Caldas,2018,Hombre,b) Mayores de Edad (>18 años),8
+Caldas,2018,Mujer,a) Menores de Edad (<18 años),385
+Caldas,2018,Mujer,b) Mayores de Edad (>18 años),53
+Caldas,2019,Hombre,a) Menores de Edad (<18 años),79
+Caldas,2019,Hombre,b) Mayores de Edad (>18 años),6
+Caldas,2019,Mujer,a) Menores de Edad (<18 años),424
+Caldas,2019,Mujer,b) Mayores de Edad (>18 años),55
+Caldas,2020,Hombre,a) Menores de Edad (<18 años),50
+Caldas,2020,Hombre,b) Mayores de Edad (>18 años),10
+Caldas,2020,Mujer,a) Menores de Edad (<18 años),242
+Caldas,2020,Mujer,b) Mayores de Edad (>18 años),44
+Caldas,2021,Hombre,a) Menores de Edad (<18 años),70
+Caldas,2021,Hombre,b) Mayores de Edad (>18 años),12
+Caldas,2021,Mujer,a) Menores de Edad (<18 años),340
+Caldas,2021,Mujer,b) Mayores de Edad (>18 años),78
+Caldas,2022,Hombre,a) Menores de Edad (<18 años),67
+Caldas,2022,Hombre,b) Mayores de Edad (>18 años),4
+Caldas,2022,Mujer,a) Menores de Edad (<18 años),403
+Caldas,2022,Mujer,b) Mayores de Edad (>18 años),88
+Caldas,2023,Hombre,a) Menores de Edad (<18 años),62
+Caldas,2023,Hombre,b) Mayores de Edad (>18 años),10
+Caldas,2023,Mujer,a) Menores de Edad (<18 años),380
+Caldas,2023,Mujer,b) Mayores de Edad (>18 años),73
+Caldas,2024,Hombre,a) Menores de Edad (<18 años),66
+Caldas,2024,Hombre,b) Mayores de Edad (>18 años),7
+Caldas,2024,Mujer,a) Menores de Edad (<18 años),303
+Caldas,2024,Mujer,b) Mayores de Edad (>18 años),92
+Caquetá,2015,Hombre,a) Menor de Edad (<18 Años),20
+Caquetá,2015,Hombre,b) Mayor de Edad (>18 Años),3
+Caquetá,2015,Mujer,a) Menor de Edad (<18 Años),118
+Caquetá,2015,Mujer,b) Mayor de Edad (>18 Años),22
+Caquetá,2016,Hombre,a) Menores de Edad (<18 años),20
+Caquetá,2016,Hombre,b) Mayores de Edad (>18 años),4
+Caquetá,2016,Mujer,a) Menores de Edad (<18 años),179
+Caquetá,2016,Mujer,b) Mayores de Edad (>18 años),18
+Caquetá,2017,Hombre,a) Menores de Edad (<18 años),24
+Caquetá,2017,Mujer,a) Menores de Edad (<18 años),194
+Caquetá,2017,Mujer,b) Mayores de Edad (>18 años),16
+Caquetá,2018,Hombre,a) Menores de Edad (<18 años),34
+Caquetá,2018,Hombre,b) Mayores de Edad (>18 años),2
+Caquetá,2018,Mujer,a) Menores de Edad (<18 años),253
+Caquetá,2018,Mujer,b) Mayores de Edad (>18 años),45
+Caquetá,2019,Hombre,a) Menores de Edad (<18 años),31
+Caquetá,2019,Hombre,b) Mayores de Edad (>18 años),7
+Caquetá,2019,Mujer,a) Menores de Edad (<18 años),288
+Caquetá,2019,Mujer,b) Mayores de Edad (>18 años),40
+Caquetá,2020,Hombre,a) Menores de Edad (<18 años),29
+Caquetá,2020,Hombre,b) Mayores de Edad (>18 años),4
+Caquetá,2020,Mujer,a) Menores de Edad (<18 años),201
+Caquetá,2020,Mujer,b) Mayores de Edad (>18 años),29
+Caquetá,2021,Hombre,a) Menores de Edad (<18 años),30
+Caquetá,2021,Hombre,b) Mayores de Edad (>18 años),3
+Caquetá,2021,Mujer,a) Menores de Edad (<18 años),269
+Caquetá,2021,Mujer,b) Mayores de Edad (>18 años),61
+Caquetá,2022,Hombre,a) Menores de Edad (<18 años),35
+Caquetá,2022,Hombre,b) Mayores de Edad (>18 años),9
+Caquetá,2022,Mujer,a) Menores de Edad (<18 años),380
+Caquetá,2022,Mujer,b) Mayores de Edad (>18 años),63
+Caquetá,2023,Hombre,a) Menores de Edad (<18 años),41
+Caquetá,2023,Hombre,b) Mayores de Edad (>18 años),6
+Caquetá,2023,Mujer,a) Menores de Edad (<18 años),405
+Caquetá,2023,Mujer,b) Mayores de Edad (>18 años),81
+Caquetá,2024,Hombre,a) Menores de Edad (<18 años),42
+Caquetá,2024,Hombre,b) Mayores de Edad (>18 años),3
+Caquetá,2024,Mujer,a) Menores de Edad (<18 años),350
+Caquetá,2024,Mujer,b) Mayores de Edad (>18 años),55
+Casanare,2015,Hombre,a) Menor de Edad (<18 Años),38
+Casanare,2015,Hombre,b) Mayor de Edad (>18 Años),5
+Casanare,2015,Mujer,a) Menor de Edad (<18 Años),241
+Casanare,2015,Mujer,b) Mayor de Edad (>18 Años),20
+Casanare,2016,Hombre,a) Menores de Edad (<18 años),34
+Casanare,2016,Hombre,b) Mayores de Edad (>18 años),1
+Casanare,2016,Mujer,a) Menores de Edad (<18 años),201
+Casanare,2016,Mujer,b) Mayores de Edad (>18 años),24
+Casanare,2017,Hombre,a) Menores de Edad (<18 años),43
+Casanare,2017,Hombre,b) Mayores de Edad (>18 años),6
+Casanare,2017,Mujer,a) Menores de Edad (<18 años),331
+Casanare,2017,Mujer,b) Mayores de Edad (>18 años),34
+Casanare,2018,Hombre,a) Menores de Edad (<18 años),57
+Casanare,2018,Hombre,b) Mayores de Edad (>18 años),3
+Casanare,2018,Mujer,a) Menores de Edad (<18 años),378
+Casanare,2018,Mujer,b) Mayores de Edad (>18 años),60
+Casanare,2019,Hombre,a) Menores de Edad (<18 años),41
+Casanare,2019,Hombre,b) Mayores de Edad (>18 años),2
+Casanare,2019,Mujer,a) Menores de Edad (<18 años),346
+Casanare,2019,Mujer,b) Mayores de Edad (>18 años),57
+Casanare,2020,Hombre,a) Menores de Edad (<18 años),30
+Casanare,2020,Hombre,b) Mayores de Edad (>18 años),1
+Casanare,2020,Mujer,a) Menores de Edad (<18 años),281
+Casanare,2020,Mujer,b) Mayores de Edad (>18 años),39
+Casanare,2021,Hombre,a) Menores de Edad (<18 años),41
+Casanare,2021,Hombre,b) Mayores de Edad (>18 años),6
+Casanare,2021,Mujer,a) Menores de Edad (<18 años),300
+Casanare,2021,Mujer,b) Mayores de Edad (>18 años),64
+Casanare,2022,Hombre,a) Menores de Edad (<18 años),51
+Casanare,2022,Hombre,b) Mayores de Edad (>18 años),9
+Casanare,2022,Mujer,a) Menores de Edad (<18 años),331
+Casanare,2022,Mujer,b) Mayores de Edad (>18 años),66
+Casanare,2023,Hombre,a) Menores de Edad (<18 años),56
+Casanare,2023,Hombre,b) Mayores de Edad (>18 años),3
+Casanare,2023,Mujer,a) Menores de Edad (<18 años),368
+Casanare,2023,Mujer,b) Mayores de Edad (>18 años),80
+Casanare,2024,Hombre,a) Menores de Edad (<18 años),35
+Casanare,2024,Hombre,b) Mayores de Edad (>18 años),2
+Casanare,2024,Mujer,a) Menores de Edad (<18 años),290
+Casanare,2024,Mujer,b) Mayores de Edad (>18 años),102
+Cauca,2015,Hombre,a) Menor de Edad (<18 Años),64
+Cauca,2015,Hombre,b) Mayor de Edad (>18 Años),5
+Cauca,2015,Mujer,a) Menor de Edad (<18 Años),283
+Cauca,2015,Mujer,b) Mayor de Edad (>18 Años),63
+Cauca,2016,Hombre,a) Menores de Edad (<18 años),46
+Cauca,2016,Hombre,b) Mayores de Edad (>18 años),9
+Cauca,2016,Mujer,a) Menores de Edad (<18 años),290
+Cauca,2016,Mujer,b) Mayores de Edad (>18 años),75
+Cauca,2017,Hombre,a) Menores de Edad (<18 años),42
+Cauca,2017,Hombre,b) Mayores de Edad (>18 años),9
+Cauca,2017,Mujer,a) Menores de Edad (<18 años),280
+Cauca,2017,Mujer,b) Mayores de Edad (>18 años),81
+Cauca,2018,Hombre,a) Menores de Edad (<18 años),43
+Cauca,2018,Hombre,b) Mayores de Edad (>18 años),4
+Cauca,2018,Mujer,a) Menores de Edad (<18 años),335
+Cauca,2018,Mujer,b) Mayores de Edad (>18 años),72
+Cauca,2019,Hombre,a) Menores de Edad (<18 años),33
+Cauca,2019,Hombre,b) Mayores de Edad (>18 años),7
+Cauca,2019,Mujer,a) Menores de Edad (<18 años),297
+Cauca,2019,Mujer,b) Mayores de Edad (>18 años),74
+Cauca,2020,Hombre,a) Menores de Edad (<18 años),38
+Cauca,2020,Hombre,b) Mayores de Edad (>18 años),5
+Cauca,2020,Mujer,a) Menores de Edad (<18 años),271
+Cauca,2020,Mujer,b) Mayores de Edad (>18 años),64
+Cauca,2021,Hombre,a) Menores de Edad (<18 años),24
+Cauca,2021,Hombre,b) Mayores de Edad (>18 años),6
+Cauca,2021,Mujer,a) Menores de Edad (<18 años),257
+Cauca,2021,Mujer,b) Mayores de Edad (>18 años),100
+Cauca,2022,Hombre,a) Menores de Edad (<18 años),36
+Cauca,2022,Hombre,b) Mayores de Edad (>18 años),5
+Cauca,2022,Mujer,a) Menores de Edad (<18 años),361
+Cauca,2022,Mujer,b) Mayores de Edad (>18 años),125
+Cauca,2023,Hombre,a) Menores de Edad (<18 años),37
+Cauca,2023,Hombre,b) Mayores de Edad (>18 años),5
+Cauca,2023,Mujer,a) Menores de Edad (<18 años),353
+Cauca,2023,Mujer,b) Mayores de Edad (>18 años),129
+Cauca,2024,Hombre,a) Menores de Edad (<18 años),53
+Cauca,2024,Hombre,b) Mayores de Edad (>18 años),8
+Cauca,2024,Mujer,a) Menores de Edad (<18 años),392
+Cauca,2024,Mujer,b) Mayores de Edad (>18 años),156
+Cesar,2015,Hombre,a) Menor de Edad (<18 Años),75
+Cesar,2015,Hombre,b) Mayor de Edad (>18 Años),4
+Cesar,2015,Mujer,a) Menor de Edad (<18 Años),466
+Cesar,2015,Mujer,b) Mayor de Edad (>18 Años),71
+Cesar,2016,Hombre,a) Menores de Edad (<18 años),70
+Cesar,2016,Hombre,b) Mayores de Edad (>18 años),8
+Cesar,2016,Mujer,a) Menores de Edad (<18 años),410
+Cesar,2016,Mujer,b) Mayores de Edad (>18 años),73
+Cesar,2017,Hombre,a) Menores de Edad (<18 años),71
+Cesar,2017,Hombre,b) Mayores de Edad (>18 años),8
+Cesar,2017,Mujer,a) Menores de Edad (<18 años),493
+Cesar,2017,Mujer,b) Mayores de Edad (>18 años),65
+Cesar,2018,Hombre,a) Menores de Edad (<18 años),77
+Cesar,2018,Hombre,b) Mayores de Edad (>18 años),7
+Cesar,2018,Mujer,a) Menores de Edad (<18 años),506
+Cesar,2018,Mujer,b) Mayores de Edad (>18 años),76
+Cesar,2019,Hombre,a) Menores de Edad (<18 años),78
+Cesar,2019,Hombre,b) Mayores de Edad (>18 años),10
+Cesar,2019,Mujer,a) Menores de Edad (<18 años),490
+Cesar,2019,Mujer,b) Mayores de Edad (>18 años),83
+Cesar,2020,Hombre,a) Menores de Edad (<18 años),30
+Cesar,2020,Hombre,b) Mayores de Edad (>18 años),8
+Cesar,2020,Mujer,a) Menores de Edad (<18 años),287
+Cesar,2020,Mujer,b) Mayores de Edad (>18 años),62
+Cesar,2021,Hombre,a) Menores de Edad (<18 años),45
+Cesar,2021,Hombre,b) Mayores de Edad (>18 años),7
+Cesar,2021,Mujer,a) Menores de Edad (<18 años),351
+Cesar,2021,Mujer,b) Mayores de Edad (>18 años),90
+Cesar,2022,Hombre,a) Menores de Edad (<18 años),44
+Cesar,2022,Hombre,b) Mayores de Edad (>18 años),3
+Cesar,2022,Mujer,a) Menores de Edad (<18 años),425
+Cesar,2022,Mujer,b) Mayores de Edad (>18 años),106
+Cesar,2023,Hombre,a) Menores de Edad (<18 años),52
+Cesar,2023,Hombre,b) Mayores de Edad (>18 años),19
+Cesar,2023,Mujer,a) Menores de Edad (<18 años),389
+Cesar,2023,Mujer,b) Mayores de Edad (>18 años),83
+Cesar,2024,Hombre,a) Menores de Edad (<18 años),64
+Cesar,2024,Hombre,b) Mayores de Edad (>18 años),7
+Cesar,2024,Mujer,a) Menores de Edad (<18 años),460
+Cesar,2024,Mujer,b) Mayores de Edad (>18 años),126
+Chocó,2015,Hombre,a) Menor de Edad (<18 Años),11
+Chocó,2015,Mujer,a) Menor de Edad (<18 Años),111
+Chocó,2015,Mujer,b) Mayor de Edad (>18 Años),30
+Chocó,2016,Hombre,a) Menores de Edad (<18 años),13
+Chocó,2016,Hombre,b) Mayores de Edad (>18 años),1
+Chocó,2016,Mujer,a) Menores de Edad (<18 años),115
+Chocó,2016,Mujer,b) Mayores de Edad (>18 años),30
+Chocó,2017,Hombre,a) Menores de Edad (<18 años),14
+Chocó,2017,Hombre,b) Mayores de Edad (>18 años),1
+Chocó,2017,Mujer,a) Menores de Edad (<18 años),137
+Chocó,2017,Mujer,b) Mayores de Edad (>18 años),41
+Chocó,2018,Hombre,a) Menores de Edad (<18 años),19
+Chocó,2018,Hombre,b) Mayores de Edad (>18 años),3
+Chocó,2018,Mujer,a) Menores de Edad (<18 años),186
+Chocó,2018,Mujer,b) Mayores de Edad (>18 años),39
+Chocó,2019,Hombre,a) Menores de Edad (<18 años),20
+Chocó,2019,Hombre,b) Mayores de Edad (>18 años),4
+Chocó,2019,Mujer,a) Menores de Edad (<18 años),169
+Chocó,2019,Mujer,b) Mayores de Edad (>18 años),44
+Chocó,2020,Hombre,a) Menores de Edad (<18 años),15
+Chocó,2020,Hombre,b) Mayores de Edad (>18 años),2
+Chocó,2020,Mujer,a) Menores de Edad (<18 años),96
+Chocó,2020,Mujer,b) Mayores de Edad (>18 años),29
+Chocó,2021,Hombre,a) Menores de Edad (<18 años),7
+Chocó,2021,Hombre,b) Mayores de Edad (>18 años),3
+Chocó,2021,Mujer,a) Menores de Edad (<18 años),92
+Chocó,2021,Mujer,b) Mayores de Edad (>18 años),29
+Chocó,2022,Hombre,a) Menores de Edad (<18 años),9
+Chocó,2022,Hombre,b) Mayores de Edad (>18 años),2
+Chocó,2022,Mujer,a) Menores de Edad (<18 años),109
+Chocó,2022,Mujer,b) Mayores de Edad (>18 años),43
+Chocó,2023,Hombre,a) Menores de Edad (<18 años),12
+Chocó,2023,Hombre,b) Mayores de Edad (>18 años),1
+Chocó,2023,Mujer,a) Menores de Edad (<18 años),164
+Chocó,2023,Mujer,b) Mayores de Edad (>18 años),34
+Chocó,2024,Hombre,a) Menores de Edad (<18 años),12
+Chocó,2024,Hombre,b) Mayores de Edad (>18 años),2
+Chocó,2024,Mujer,a) Menores de Edad (<18 años),133
+Chocó,2024,Mujer,b) Mayores de Edad (>18 años),28
+Cundinamarca,2015,Hombre,a) Menor de Edad (<18 Años),211
+Cundinamarca,2015,Hombre,b) Mayor de Edad (>18 Años),21
+Cundinamarca,2015,Mujer,a) Menor de Edad (<18 Años),1038
+Cundinamarca,2015,Mujer,b) Mayor de Edad (>18 Años),148
+Cundinamarca,2016,Hombre,a) Menores de Edad (<18 años),207
+Cundinamarca,2016,Hombre,b) Mayores de Edad (>18 años),15
+Cundinamarca,2016,Mujer,a) Menores de Edad (<18 años),1061
+Cundinamarca,2016,Mujer,b) Mayores de Edad (>18 años),176
+Cundinamarca,2017,Hombre,a) Menores de Edad (<18 años),180
+Cundinamarca,2017,Hombre,b) Mayores de Edad (>18 años),20
+Cundinamarca,2017,Mujer,a) Menores de Edad (<18 años),1128
+Cundinamarca,2017,Mujer,b) Mayores de Edad (>18 años),166
+Cundinamarca,2018,Hombre,a) Menores de Edad (<18 años),247
+Cundinamarca,2018,Hombre,b) Mayores de Edad (>18 años),20
+Cundinamarca,2018,Mujer,a) Menores de Edad (<18 años),1190
+Cundinamarca,2018,Mujer,b) Mayores de Edad (>18 años),201
+Cundinamarca,2019,Hombre,a) Menores de Edad (<18 años),256
+Cundinamarca,2019,Hombre,b) Mayores de Edad (>18 años),23
+Cundinamarca,2019,Mujer,a) Menores de Edad (<18 años),1291
+Cundinamarca,2019,Mujer,b) Mayores de Edad (>18 años),235
+Cundinamarca,2020,Hombre,a) Menores de Edad (<18 años),189
+Cundinamarca,2020,Hombre,b) Mayores de Edad (>18 años),16
+Cundinamarca,2020,Mujer,a) Menores de Edad (<18 años),887
+Cundinamarca,2020,Mujer,b) Mayores de Edad (>18 años),154
+Cundinamarca,2021,Hombre,a) Menores de Edad (<18 años),203
+Cundinamarca,2021,Hombre,b) Mayores de Edad (>18 años),18
+Cundinamarca,2021,Mujer,a) Menores de Edad (<18 años),1123
+Cundinamarca,2021,Mujer,b) Mayores de Edad (>18 años),272
+Cundinamarca,2022,Hombre,a) Menores de Edad (<18 años),233
+Cundinamarca,2022,Hombre,b) Mayores de Edad (>18 años),24
+Cundinamarca,2022,Mujer,a) Menores de Edad (<18 años),1369
+Cundinamarca,2022,Mujer,b) Mayores de Edad (>18 años),270
+Cundinamarca,2023,Hombre,a) Menores de Edad (<18 años),199
+Cundinamarca,2023,Hombre,b) Mayores de Edad (>18 años),21
+Cundinamarca,2023,Mujer,a) Menores de Edad (<18 años),1302
+Cundinamarca,2023,Mujer,b) Mayores de Edad (>18 años),326
+Cundinamarca,2024,Hombre,a) Menores de Edad (<18 años),218
+Cundinamarca,2024,Hombre,b) Mayores de Edad (>18 años),25
+Cundinamarca,2024,Mujer,a) Menores de Edad (<18 años),1167
+Cundinamarca,2024,Mujer,b) Mayores de Edad (>18 años),278
+Córdoba,2015,Hombre,a) Menor de Edad (<18 Años),46
+Córdoba,2015,Hombre,b) Mayor de Edad (>18 Años),1
+Córdoba,2015,Mujer,a) Menor de Edad (<18 Años),378
+Córdoba,2015,Mujer,b) Mayor de Edad (>18 Años),58
+Córdoba,2016,Hombre,a) Menores de Edad (<18 años),47
+Córdoba,2016,Hombre,b) Mayores de Edad (>18 años),4
+Córdoba,2016,Mujer,a) Menores de Edad (<18 años),419
+Córdoba,2016,Mujer,b) Mayores de Edad (>18 años),60
+Córdoba,2017,Hombre,a) Menores de Edad (<18 años),90
+Córdoba,2017,Hombre,b) Mayores de Edad (>18 años),5
+Córdoba,2017,Mujer,a) Menores de Edad (<18 años),488
+Córdoba,2017,Mujer,b) Mayores de Edad (>18 años),55
+Córdoba,2018,Hombre,a) Menores de Edad (<18 años),73
+Córdoba,2018,Hombre,b) Mayores de Edad (>18 años),3
+Córdoba,2018,Mujer,a) Menores de Edad (<18 años),525
+Córdoba,2018,Mujer,b) Mayores de Edad (>18 años),66
+Córdoba,2019,Hombre,a) Menores de Edad (<18 años),75
+Córdoba,2019,Hombre,b) Mayores de Edad (>18 años),4
+Córdoba,2019,Mujer,a) Menores de Edad (<18 años),521
+Córdoba,2019,Mujer,b) Mayores de Edad (>18 años),59
+Córdoba,2020,Hombre,a) Menores de Edad (<18 años),39
+Córdoba,2020,Hombre,b) Mayores de Edad (>18 años),3
+Córdoba,2020,Mujer,a) Menores de Edad (<18 años),357
+Córdoba,2020,Mujer,b) Mayores de Edad (>18 años),48
+Córdoba,2021,Hombre,a) Menores de Edad (<18 años),47
+Córdoba,2021,Hombre,b) Mayores de Edad (>18 años),11
+Córdoba,2021,Mujer,a) Menores de Edad (<18 años),487
+Córdoba,2021,Mujer,b) Mayores de Edad (>18 años),76
+Córdoba,2022,Hombre,a) Menores de Edad (<18 años),59
+Córdoba,2022,Hombre,b) Mayores de Edad (>18 años),5
+Córdoba,2022,Mujer,a) Menores de Edad (<18 años),463
+Córdoba,2022,Mujer,b) Mayores de Edad (>18 años),72
+Córdoba,2023,Hombre,a) Menores de Edad (<18 años),51
+Córdoba,2023,Hombre,b) Mayores de Edad (>18 años),4
+Córdoba,2023,Mujer,a) Menores de Edad (<18 años),485
+Córdoba,2023,Mujer,b) Mayores de Edad (>18 años),61
+Córdoba,2024,Hombre,a) Menores de Edad (<18 años),40
+Córdoba,2024,Hombre,b) Mayores de Edad (>18 años),5
+Córdoba,2024,Mujer,a) Menores de Edad (<18 años),467
+Córdoba,2024,Mujer,b) Mayores de Edad (>18 años),57
+Guainía,2015,Hombre,a) Menor de Edad (<18 Años),1
+Guainía,2015,Mujer,a) Menor de Edad (<18 Años),23
+Guainía,2015,Mujer,b) Mayor de Edad (>18 Años),5
+Guainía,2016,Hombre,a) Menores de Edad (<18 años),2
+Guainía,2016,Hombre,b) Mayores de Edad (>18 años),2
+Guainía,2016,Mujer,a) Menores de Edad (<18 años),26
+Guainía,2016,Mujer,b) Mayores de Edad (>18 años),7
+Guainía,2017,Hombre,b) Mayores de Edad (>18 años),1
+Guainía,2017,Mujer,a) Menores de Edad (<18 años),32
+Guainía,2017,Mujer,b) Mayores de Edad (>18 años),4
+Guainía,2018,Hombre,a) Menores de Edad (<18 años),3
+Guainía,2018,Mujer,a) Menores de Edad (<18 años),36
+Guainía,2018,Mujer,b) Mayores de Edad (>18 años),5
+Guainía,2019,Hombre,a) Menores de Edad (<18 años),11
+Guainía,2019,Hombre,b) Mayores de Edad (>18 años),1
+Guainía,2019,Mujer,a) Menores de Edad (<18 años),50
+Guainía,2019,Mujer,b) Mayores de Edad (>18 años),8
+Guainía,2020,Hombre,a) Menores de Edad (<18 años),6
+Guainía,2020,Mujer,a) Menores de Edad (<18 años),25
+Guainía,2020,Mujer,b) Mayores de Edad (>18 años),8
+Guainía,2021,Mujer,a) Menores de Edad (<18 años),40
+Guainía,2021,Mujer,b) Mayores de Edad (>18 años),8
+Guainía,2022,Hombre,a) Menores de Edad (<18 años),5
+Guainía,2022,Mujer,a) Menores de Edad (<18 años),42
+Guainía,2022,Mujer,b) Mayores de Edad (>18 años),7
+Guainía,2023,Hombre,a) Menores de Edad (<18 años),14
+Guainía,2023,Mujer,a) Menores de Edad (<18 años),51
+Guainía,2023,Mujer,b) Mayores de Edad (>18 años),15
+Guainía,2024,Hombre,a) Menores de Edad (<18 años),8
+Guainía,2024,Hombre,b) Mayores de Edad (>18 años),1
+Guainía,2024,Mujer,a) Menores de Edad (<18 años),51
+Guainía,2024,Mujer,b) Mayores de Edad (>18 años),9
+Guaviare,2015,Hombre,a) Menor de Edad (<18 Años),2
+Guaviare,2015,Mujer,a) Menor de Edad (<18 Años),32
+Guaviare,2015,Mujer,b) Mayor de Edad (>18 Años),7
+Guaviare,2016,Hombre,a) Menores de Edad (<18 años),10
+Guaviare,2016,Hombre,b) Mayores de Edad (>18 años),1
+Guaviare,2016,Mujer,a) Menores de Edad (<18 años),45
+Guaviare,2016,Mujer,b) Mayores de Edad (>18 años),1
+Guaviare,2017,Hombre,a) Menores de Edad (<18 años),10
+Guaviare,2017,Mujer,a) Menores de Edad (<18 años),38
+Guaviare,2017,Mujer,b) Mayores de Edad (>18 años),2
+Guaviare,2018,Hombre,a) Menores de Edad (<18 años),7
+Guaviare,2018,Mujer,a) Menores de Edad (<18 años),18
+Guaviare,2018,Mujer,b) Mayores de Edad (>18 años),4
+Guaviare,2019,Hombre,a) Menores de Edad (<18 años),9
+Guaviare,2019,Hombre,b) Mayores de Edad (>18 años),1
+Guaviare,2019,Mujer,a) Menores de Edad (<18 años),49
+Guaviare,2019,Mujer,b) Mayores de Edad (>18 años),7
+Guaviare,2020,Hombre,a) Menores de Edad (<18 años),8
+Guaviare,2020,Mujer,a) Menores de Edad (<18 años),46
+Guaviare,2020,Mujer,b) Mayores de Edad (>18 años),6
+Guaviare,2021,Hombre,a) Menores de Edad (<18 años),9
+Guaviare,2021,Mujer,a) Menores de Edad (<18 años),64
+Guaviare,2021,Mujer,b) Mayores de Edad (>18 años),13
+Guaviare,2022,Hombre,a) Menores de Edad (<18 años),11
+Guaviare,2022,Hombre,b) Mayores de Edad (>18 años),1
+Guaviare,2022,Mujer,a) Menores de Edad (<18 años),77
+Guaviare,2022,Mujer,b) Mayores de Edad (>18 años),19
+Guaviare,2023,Hombre,a) Menores de Edad (<18 años),13
+Guaviare,2023,Hombre,b) Mayores de Edad (>18 años),3
+Guaviare,2023,Mujer,a) Menores de Edad (<18 años),106
+Guaviare,2023,Mujer,b) Mayores de Edad (>18 años),40
+Guaviare,2024,Hombre,a) Menores de Edad (<18 años),8
+Guaviare,2024,Hombre,b) Mayores de Edad (>18 años),1
+Guaviare,2024,Mujer,a) Menores de Edad (<18 años),72
+Guaviare,2024,Mujer,b) Mayores de Edad (>18 años),32
+Huila,2015,Hombre,a) Menor de Edad (<18 Años),57
+Huila,2015,Hombre,b) Mayor de Edad (>18 Años),3
+Huila,2015,Mujer,a) Menor de Edad (<18 Años),378
+Huila,2015,Mujer,b) Mayor de Edad (>18 Años),60
+Huila,2016,Hombre,a) Menores de Edad (<18 años),58
+Huila,2016,Hombre,b) Mayores de Edad (>18 años),8
+Huila,2016,Mujer,a) Menores de Edad (<18 años),373
+Huila,2016,Mujer,b) Mayores de Edad (>18 años),59
+Huila,2017,Hombre,a) Menores de Edad (<18 años),75
+Huila,2017,Hombre,b) Mayores de Edad (>18 años),8
+Huila,2017,Mujer,a) Menores de Edad (<18 años),455
+Huila,2017,Mujer,b) Mayores de Edad (>18 años),90
+Huila,2018,Hombre,a) Menores de Edad (<18 años),95
+Huila,2018,Hombre,b) Mayores de Edad (>18 años),6
+Huila,2018,Mujer,a) Menores de Edad (<18 años),601
+Huila,2018,Mujer,b) Mayores de Edad (>18 años),95
+Huila,2019,Hombre,a) Menores de Edad (<18 años),102
+Huila,2019,Hombre,b) Mayores de Edad (>18 años),6
+Huila,2019,Mujer,a) Menores de Edad (<18 años),599
+Huila,2019,Mujer,b) Mayores de Edad (>18 años),109
+Huila,2020,Hombre,a) Menores de Edad (<18 años),73
+Huila,2020,Hombre,b) Mayores de Edad (>18 años),4
+Huila,2020,Mujer,a) Menores de Edad (<18 años),378
+Huila,2020,Mujer,b) Mayores de Edad (>18 años),91
+Huila,2021,Hombre,a) Menores de Edad (<18 años),78
+Huila,2021,Hombre,b) Mayores de Edad (>18 años),12
+Huila,2021,Mujer,a) Menores de Edad (<18 años),472
+Huila,2021,Mujer,b) Mayores de Edad (>18 años),102
+Huila,2022,Hombre,a) Menores de Edad (<18 años),69
+Huila,2022,Hombre,b) Mayores de Edad (>18 años),14
+Huila,2022,Mujer,a) Menores de Edad (<18 años),647
+Huila,2022,Mujer,b) Mayores de Edad (>18 años),134
+Huila,2023,Hombre,a) Menores de Edad (<18 años),74
+Huila,2023,Hombre,b) Mayores de Edad (>18 años),21
+Huila,2023,Mujer,a) Menores de Edad (<18 años),573
+Huila,2023,Mujer,b) Mayores de Edad (>18 años),166
+Huila,2024,Hombre,a) Menores de Edad (<18 años),63
+Huila,2024,Hombre,b) Mayores de Edad (>18 años),17
+Huila,2024,Mujer,a) Menores de Edad (<18 años),518
+Huila,2024,Mujer,b) Mayores de Edad (>18 años),151
+La Guajira,2015,Hombre,a) Menor de Edad (<18 Años),45
+La Guajira,2015,Hombre,b) Mayor de Edad (>18 Años),3
+La Guajira,2015,Mujer,a) Menor de Edad (<18 Años),226
+La Guajira,2015,Mujer,b) Mayor de Edad (>18 Años),41
+La Guajira,2016,Hombre,a) Menores de Edad (<18 años),32
+La Guajira,2016,Hombre,b) Mayores de Edad (>18 años),1
+La Guajira,2016,Mujer,a) Menores de Edad (<18 años),252
+La Guajira,2016,Mujer,b) Mayores de Edad (>18 años),34
+La Guajira,2017,Hombre,a) Menores de Edad (<18 años),36
+La Guajira,2017,Hombre,b) Mayores de Edad (>18 años),2
+La Guajira,2017,Mujer,a) Menores de Edad (<18 años),246
+La Guajira,2017,Mujer,b) Mayores de Edad (>18 años),33
+La Guajira,2018,Hombre,a) Menores de Edad (<18 años),40
+La Guajira,2018,Hombre,b) Mayores de Edad (>18 años),3
+La Guajira,2018,Mujer,a) Menores de Edad (<18 años),287
+La Guajira,2018,Mujer,b) Mayores de Edad (>18 años),37
+La Guajira,2019,Hombre,a) Menores de Edad (<18 años),36
+La Guajira,2019,Hombre,b) Mayores de Edad (>18 años),2
+La Guajira,2019,Mujer,a) Menores de Edad (<18 años),291
+La Guajira,2019,Mujer,b) Mayores de Edad (>18 años),52
+La Guajira,2020,Hombre,a) Menores de Edad (<18 años),35
+La Guajira,2020,Hombre,b) Mayores de Edad (>18 años),3
+La Guajira,2020,Mujer,a) Menores de Edad (<18 años),245
+La Guajira,2020,Mujer,b) Mayores de Edad (>18 años),39
+La Guajira,2021,Hombre,a) Menores de Edad (<18 años),35
+La Guajira,2021,Hombre,b) Mayores de Edad (>18 años),2
+La Guajira,2021,Mujer,a) Menores de Edad (<18 años),281
+La Guajira,2021,Mujer,b) Mayores de Edad (>18 años),58
+La Guajira,2022,Hombre,a) Menores de Edad (<18 años),28
+La Guajira,2022,Hombre,b) Mayores de Edad (>18 años),5
+La Guajira,2022,Mujer,a) Menores de Edad (<18 años),262
+La Guajira,2022,Mujer,b) Mayores de Edad (>18 años),41
+La Guajira,2023,Hombre,a) Menores de Edad (<18 años),25
+La Guajira,2023,Hombre,b) Mayores de Edad (>18 años),1
+La Guajira,2023,Mujer,a) Menores de Edad (<18 años),251
+La Guajira,2023,Mujer,b) Mayores de Edad (>18 años),37
+La Guajira,2024,Hombre,a) Menores de Edad (<18 años),26
+La Guajira,2024,Hombre,b) Mayores de Edad (>18 años),3
+La Guajira,2024,Mujer,a) Menores de Edad (<18 años),199
+La Guajira,2024,Mujer,b) Mayores de Edad (>18 años),41
+Magdalena,2015,Hombre,a) Menor de Edad (<18 Años),49
+Magdalena,2015,Hombre,b) Mayor de Edad (>18 Años),3
+Magdalena,2015,Mujer,a) Menor de Edad (<18 Años),385
+Magdalena,2015,Mujer,b) Mayor de Edad (>18 Años),67
+Magdalena,2016,Hombre,a) Menores de Edad (<18 años),59
+Magdalena,2016,Hombre,b) Mayores de Edad (>18 años),5
+Magdalena,2016,Mujer,a) Menores de Edad (<18 años),387
+Magdalena,2016,Mujer,b) Mayores de Edad (>18 años),49
+Magdalena,2017,Hombre,a) Menores de Edad (<18 años),50
+Magdalena,2017,Hombre,b) Mayores de Edad (>18 años),6
+Magdalena,2017,Mujer,a) Menores de Edad (<18 años),356
+Magdalena,2017,Mujer,b) Mayores de Edad (>18 años),72
+Magdalena,2018,Hombre,a) Menores de Edad (<18 años),58
+Magdalena,2018,Hombre,b) Mayores de Edad (>18 años),4
+Magdalena,2018,Mujer,a) Menores de Edad (<18 años),411
+Magdalena,2018,Mujer,b) Mayores de Edad (>18 años),60
+Magdalena,2019,Hombre,a) Menores de Edad (<18 años),63
+Magdalena,2019,Hombre,b) Mayores de Edad (>18 años),1
+Magdalena,2019,Mujer,a) Menores de Edad (<18 años),381
+Magdalena,2019,Mujer,b) Mayores de Edad (>18 años),70
+Magdalena,2020,Hombre,a) Menores de Edad (<18 años),48
+Magdalena,2020,Hombre,b) Mayores de Edad (>18 años),3
+Magdalena,2020,Mujer,a) Menores de Edad (<18 años),250
+Magdalena,2020,Mujer,b) Mayores de Edad (>18 años),47
+Magdalena,2021,Hombre,a) Menores de Edad (<18 años),44
+Magdalena,2021,Hombre,b) Mayores de Edad (>18 años),5
+Magdalena,2021,Mujer,a) Menores de Edad (<18 años),339
+Magdalena,2021,Mujer,b) Mayores de Edad (>18 años),79
+Magdalena,2022,Hombre,a) Menores de Edad (<18 años),48
+Magdalena,2022,Hombre,b) Mayores de Edad (>18 años),7
+Magdalena,2022,Mujer,a) Menores de Edad (<18 años),373
+Magdalena,2022,Mujer,b) Mayores de Edad (>18 años),95
+Magdalena,2023,Hombre,a) Menores de Edad (<18 años),40
+Magdalena,2023,Hombre,b) Mayores de Edad (>18 años),2
+Magdalena,2023,Mujer,a) Menores de Edad (<18 años),314
+Magdalena,2023,Mujer,b) Mayores de Edad (>18 años),71
+Magdalena,2024,Hombre,a) Menores de Edad (<18 años),35
+Magdalena,2024,Hombre,b) Mayores de Edad (>18 años),14
+Magdalena,2024,Mujer,a) Menores de Edad (<18 años),337
+Magdalena,2024,Mujer,b) Mayores de Edad (>18 años),87
+Meta,2015,Hombre,a) Menor de Edad (<18 Años),105
+Meta,2015,Hombre,b) Mayor de Edad (>18 Años),6
+Meta,2015,Mujer,a) Menor de Edad (<18 Años),551
+Meta,2015,Mujer,b) Mayor de Edad (>18 Años),67
+Meta,2016,Hombre,a) Menores de Edad (<18 años),143
+Meta,2016,Hombre,b) Mayores de Edad (>18 años),4
+Meta,2016,Mujer,a) Menores de Edad (<18 años),615
+Meta,2016,Mujer,b) Mayores de Edad (>18 años),64
+Meta,2017,Hombre,a) Menores de Edad (<18 años),125
+Meta,2017,Hombre,b) Mayores de Edad (>18 años),11
+Meta,2017,Mujer,a) Menores de Edad (<18 años),714
+Meta,2017,Mujer,b) Mayores de Edad (>18 años),82
+Meta,2018,Hombre,a) Menores de Edad (<18 años),107
+Meta,2018,Hombre,b) Mayores de Edad (>18 años),7
+Meta,2018,Mujer,a) Menores de Edad (<18 años),699
+Meta,2018,Mujer,b) Mayores de Edad (>18 años),73
+Meta,2019,Hombre,a) Menores de Edad (<18 años),117
+Meta,2019,Hombre,b) Mayores de Edad (>18 años),9
+Meta,2019,Mujer,a) Menores de Edad (<18 años),693
+Meta,2019,Mujer,b) Mayores de Edad (>18 años),93
+Meta,2020,Hombre,a) Menores de Edad (<18 años),93
+Meta,2020,Hombre,b) Mayores de Edad (>18 años),8
+Meta,2020,Mujer,a) Menores de Edad (<18 años),432
+Meta,2020,Mujer,b) Mayores de Edad (>18 años),77
+Meta,2021,Hombre,a) Menores de Edad (<18 años),88
+Meta,2021,Hombre,b) Mayores de Edad (>18 años),5
+Meta,2021,Mujer,a) Menores de Edad (<18 años),532
+Meta,2021,Mujer,b) Mayores de Edad (>18 años),109
+Meta,2022,Hombre,a) Menores de Edad (<18 años),80
+Meta,2022,Hombre,b) Mayores de Edad (>18 años),11
+Meta,2022,Mujer,a) Menores de Edad (<18 años),643
+Meta,2022,Mujer,b) Mayores de Edad (>18 años),86
+Meta,2023,Hombre,a) Menores de Edad (<18 años),80
+Meta,2023,Hombre,b) Mayores de Edad (>18 años),9
+Meta,2023,Mujer,a) Menores de Edad (<18 años),425
+Meta,2023,Mujer,b) Mayores de Edad (>18 años),86
+Meta,2024,Hombre,a) Menores de Edad (<18 años),66
+Meta,2024,Hombre,b) Mayores de Edad (>18 años),11
+Meta,2024,Mujer,a) Menores de Edad (<18 años),428
+Meta,2024,Mujer,b) Mayores de Edad (>18 años),81
+Nariño,2015,Hombre,a) Menor de Edad (<18 Años),25
+Nariño,2015,Hombre,b) Mayor de Edad (>18 Años),7
+Nariño,2015,Mujer,a) Menor de Edad (<18 Años),190
+Nariño,2015,Mujer,b) Mayor de Edad (>18 Años),68
+Nariño,2016,Hombre,a) Menores de Edad (<18 años),7
+Nariño,2016,Hombre,b) Mayores de Edad (>18 años),3
+Nariño,2016,Mujer,a) Menores de Edad (<18 años),106
+Nariño,2016,Mujer,b) Mayores de Edad (>18 años),83
+Nariño,2017,Hombre,a) Menores de Edad (<18 años),10
+Nariño,2017,Hombre,b) Mayores de Edad (>18 años),9
+Nariño,2017,Mujer,a) Menores de Edad (<18 años),101
+Nariño,2017,Mujer,b) Mayores de Edad (>18 años),72
+Nariño,2018,Hombre,a) Menores de Edad (<18 años),20
+Nariño,2018,Hombre,b) Mayores de Edad (>18 años),4
+Nariño,2018,Mujer,a) Menores de Edad (<18 años),66
+Nariño,2018,Mujer,b) Mayores de Edad (>18 años),71
+Nariño,2019,Hombre,a) Menores de Edad (<18 años),8
+Nariño,2019,Hombre,b) Mayores de Edad (>18 años),5
+Nariño,2019,Mujer,a) Menores de Edad (<18 años),79
+Nariño,2019,Mujer,b) Mayores de Edad (>18 años),70
+Nariño,2020,Hombre,a) Menores de Edad (<18 años),3
+Nariño,2020,Hombre,b) Mayores de Edad (>18 años),2
+Nariño,2020,Mujer,a) Menores de Edad (<18 años),31
+Nariño,2020,Mujer,b) Mayores de Edad (>18 años),23
+Nariño,2021,Hombre,a) Menores de Edad (<18 años),3
+Nariño,2021,Hombre,b) Mayores de Edad (>18 años),4
+Nariño,2021,Mujer,a) Menores de Edad (<18 años),60
+Nariño,2021,Mujer,b) Mayores de Edad (>18 años),45
+Nariño,2022,Hombre,a) Menores de Edad (<18 años),6
+Nariño,2022,Hombre,b) Mayores de Edad (>18 años),1
+Nariño,2022,Mujer,a) Menores de Edad (<18 años),63
+Nariño,2022,Mujer,b) Mayores de Edad (>18 años),89
+Nariño,2023,Hombre,a) Menores de Edad (<18 años),9
+Nariño,2023,Hombre,b) Mayores de Edad (>18 años),3
+Nariño,2023,Mujer,a) Menores de Edad (<18 años),59
+Nariño,2023,Mujer,b) Mayores de Edad (>18 años),84
+Nariño,2024,Hombre,a) Menores de Edad (<18 años),9
+Nariño,2024,Hombre,b) Mayores de Edad (>18 años),5
+Nariño,2024,Mujer,a) Menores de Edad (<18 años),54
+Nariño,2024,Mujer,b) Mayores de Edad (>18 años),114
+Norte de Santander,2015,Hombre,a) Menor de Edad (<18 Años),69
+Norte de Santander,2015,Hombre,b) Mayor de Edad (>18 Años),5
+Norte de Santander,2015,Mujer,a) Menor de Edad (<18 Años),303
+Norte de Santander,2015,Mujer,b) Mayor de Edad (>18 Años),34
+Norte de Santander,2016,Hombre,a) Menores de Edad (<18 años),61
+Norte de Santander,2016,Hombre,b) Mayores de Edad (>18 años),4
+Norte de Santander,2016,Mujer,a) Menores de Edad (<18 años),278
+Norte de Santander,2016,Mujer,b) Mayores de Edad (>18 años),31
+Norte de Santander,2017,Hombre,a) Menores de Edad (<18 años),78
+Norte de Santander,2017,Hombre,b) Mayores de Edad (>18 años),6
+Norte de Santander,2017,Mujer,a) Menores de Edad (<18 años),368
+Norte de Santander,2017,Mujer,b) Mayores de Edad (>18 años),50
+Norte de Santander,2018,Hombre,a) Menores de Edad (<18 años),87
+Norte de Santander,2018,Hombre,b) Mayores de Edad (>18 años),5
+Norte de Santander,2018,Mujer,a) Menores de Edad (<18 años),401
+Norte de Santander,2018,Mujer,b) Mayores de Edad (>18 años),82
+Norte de Santander,2019,Hombre,a) Menores de Edad (<18 años),91
+Norte de Santander,2019,Hombre,b) Mayores de Edad (>18 años),7
+Norte de Santander,2019,Mujer,a) Menores de Edad (<18 años),351
+Norte de Santander,2019,Mujer,b) Mayores de Edad (>18 años),36
+Norte de Santander,2020,Hombre,a) Menores de Edad (<18 años),61
+Norte de Santander,2020,Hombre,b) Mayores de Edad (>18 años),3
+Norte de Santander,2020,Mujer,a) Menores de Edad (<18 años),274
+Norte de Santander,2020,Mujer,b) Mayores de Edad (>18 años),50
+Norte de Santander,2021,Hombre,a) Menores de Edad (<18 años),78
+Norte de Santander,2021,Hombre,b) Mayores de Edad (>18 años),6
+Norte de Santander,2021,Mujer,a) Menores de Edad (<18 años),416
+Norte de Santander,2021,Mujer,b) Mayores de Edad (>18 años),82
+Norte de Santander,2022,Hombre,a) Menores de Edad (<18 años),72
+Norte de Santander,2022,Hombre,b) Mayores de Edad (>18 años),10
+Norte de Santander,2022,Mujer,a) Menores de Edad (<18 años),437
+Norte de Santander,2022,Mujer,b) Mayores de Edad (>18 años),94
+Norte de Santander,2023,Hombre,a) Menores de Edad (<18 años),79
+Norte de Santander,2023,Hombre,b) Mayores de Edad (>18 años),9
+Norte de Santander,2023,Mujer,a) Menores de Edad (<18 años),461
+Norte de Santander,2023,Mujer,b) Mayores de Edad (>18 años),80
+Norte de Santander,2024,Hombre,a) Menores de Edad (<18 años),54
+Norte de Santander,2024,Hombre,b) Mayores de Edad (>18 años),10
+Norte de Santander,2024,Mujer,a) Menores de Edad (<18 años),399
+Norte de Santander,2024,Mujer,b) Mayores de Edad (>18 años),53
+Putumayo,2015,Hombre,a) Menor de Edad (<18 Años),29
+Putumayo,2015,Hombre,b) Mayor de Edad (>18 Años),3
+Putumayo,2015,Mujer,a) Menor de Edad (<18 Años),146
+Putumayo,2015,Mujer,b) Mayor de Edad (>18 Años),28
+Putumayo,2016,Hombre,a) Menores de Edad (<18 años),20
+Putumayo,2016,Mujer,a) Menores de Edad (<18 años),161
+Putumayo,2016,Mujer,b) Mayores de Edad (>18 años),23
+Putumayo,2017,Hombre,a) Menores de Edad (<18 años),16
+Putumayo,2017,Hombre,b) Mayores de Edad (>18 años),1
+Putumayo,2017,Mujer,a) Menores de Edad (<18 años),143
+Putumayo,2017,Mujer,b) Mayores de Edad (>18 años),28
+Putumayo,2018,Hombre,a) Menores de Edad (<18 años),20
+Putumayo,2018,Hombre,b) Mayores de Edad (>18 años),1
+Putumayo,2018,Mujer,a) Menores de Edad (<18 años),182
+Putumayo,2018,Mujer,b) Mayores de Edad (>18 años),29
+Putumayo,2019,Hombre,a) Menores de Edad (<18 años),19
+Putumayo,2019,Hombre,b) Mayores de Edad (>18 años),3
+Putumayo,2019,Mujer,a) Menores de Edad (<18 años),214
+Putumayo,2019,Mujer,b) Mayores de Edad (>18 años),34
+Putumayo,2020,Hombre,a) Menores de Edad (<18 años),22
+Putumayo,2020,Hombre,b) Mayores de Edad (>18 años),3
+Putumayo,2020,Mujer,a) Menores de Edad (<18 años),146
+Putumayo,2020,Mujer,b) Mayores de Edad (>18 años),21
+Putumayo,2021,Hombre,a) Menores de Edad (<18 años),19
+Putumayo,2021,Hombre,b) Mayores de Edad (>18 años),1
+Putumayo,2021,Mujer,a) Menores de Edad (<18 años),148
+Putumayo,2021,Mujer,b) Mayores de Edad (>18 años),29
+Putumayo,2022,Hombre,a) Menores de Edad (<18 años),16
+Putumayo,2022,Hombre,b) Mayores de Edad (>18 años),2
+Putumayo,2022,Mujer,a) Menores de Edad (<18 años),233
+Putumayo,2022,Mujer,b) Mayores de Edad (>18 años),35
+Putumayo,2023,Hombre,a) Menores de Edad (<18 años),31
+Putumayo,2023,Hombre,b) Mayores de Edad (>18 años),3
+Putumayo,2023,Mujer,a) Menores de Edad (<18 años),268
+Putumayo,2023,Mujer,b) Mayores de Edad (>18 años),57
+Putumayo,2024,Hombre,a) Menores de Edad (<18 años),28
+Putumayo,2024,Hombre,b) Mayores de Edad (>18 años),3
+Putumayo,2024,Mujer,a) Menores de Edad (<18 años),240
+Putumayo,2024,Mujer,b) Mayores de Edad (>18 años),70
+Quindío,2015,Hombre,a) Menor de Edad (<18 Años),70
+Quindío,2015,Hombre,b) Mayor de Edad (>18 Años),3
+Quindío,2015,Mujer,a) Menor de Edad (<18 Años),278
+Quindío,2015,Mujer,b) Mayor de Edad (>18 Años),55
+Quindío,2016,Hombre,a) Menores de Edad (<18 años),60
+Quindío,2016,Hombre,b) Mayores de Edad (>18 años),6
+Quindío,2016,Mujer,a) Menores de Edad (<18 años),292
+Quindío,2016,Mujer,b) Mayores de Edad (>18 años),42
+Quindío,2017,Hombre,a) Menores de Edad (<18 años),79
+Quindío,2017,Hombre,b) Mayores de Edad (>18 años),6
+Quindío,2017,Mujer,a) Menores de Edad (<18 años),349
+Quindío,2017,Mujer,b) Mayores de Edad (>18 años),43
+Quindío,2018,Hombre,a) Menores de Edad (<18 años),93
+Quindío,2018,Hombre,b) Mayores de Edad (>18 años),8
+Quindío,2018,Mujer,a) Menores de Edad (<18 años),394
+Quindío,2018,Mujer,b) Mayores de Edad (>18 años),37
+Quindío,2019,Hombre,a) Menores de Edad (<18 años),83
+Quindío,2019,Hombre,b) Mayores de Edad (>18 años),2
+Quindío,2019,Mujer,a) Menores de Edad (<18 años),318
+Quindío,2019,Mujer,b) Mayores de Edad (>18 años),44
+Quindío,2020,Hombre,a) Menores de Edad (<18 años),51
+Quindío,2020,Hombre,b) Mayores de Edad (>18 años),8
+Quindío,2020,Mujer,a) Menores de Edad (<18 años),243
+Quindío,2020,Mujer,b) Mayores de Edad (>18 años),41
+Quindío,2021,Hombre,a) Menores de Edad (<18 años),67
+Quindío,2021,Hombre,b) Mayores de Edad (>18 años),8
+Quindío,2021,Mujer,a) Menores de Edad (<18 años),320
+Quindío,2021,Mujer,b) Mayores de Edad (>18 años),53
+Quindío,2022,Hombre,a) Menores de Edad (<18 años),57
+Quindío,2022,Hombre,b) Mayores de Edad (>18 años),7
+Quindío,2022,Mujer,a) Menores de Edad (<18 años),327
+Quindío,2022,Mujer,b) Mayores de Edad (>18 años),44
+Quindío,2023,Hombre,a) Menores de Edad (<18 años),31
+Quindío,2023,Hombre,b) Mayores de Edad (>18 años),6
+Quindío,2023,Mujer,a) Menores de Edad (<18 años),216
+Quindío,2023,Mujer,b) Mayores de Edad (>18 años),40
+Quindío,2024,Hombre,a) Menores de Edad (<18 años),25
+Quindío,2024,Hombre,b) Mayores de Edad (>18 años),7
+Quindío,2024,Mujer,a) Menores de Edad (<18 años),140
+Quindío,2024,Mujer,b) Mayores de Edad (>18 años),26
+Risaralda,2015,Hombre,a) Menor de Edad (<18 Años),59
+Risaralda,2015,Hombre,b) Mayor de Edad (>18 Años),3
+Risaralda,2015,Mujer,a) Menor de Edad (<18 Años),364
+Risaralda,2015,Mujer,b) Mayor de Edad (>18 Años),51
+Risaralda,2016,Hombre,a) Menores de Edad (<18 años),92
+Risaralda,2016,Hombre,b) Mayores de Edad (>18 años),1
+Risaralda,2016,Mujer,a) Menores de Edad (<18 años),391
+Risaralda,2016,Mujer,b) Mayores de Edad (>18 años),56
+Risaralda,2017,Hombre,a) Menores de Edad (<18 años),87
+Risaralda,2017,Hombre,b) Mayores de Edad (>18 años),10
+Risaralda,2017,Mujer,a) Menores de Edad (<18 años),467
+Risaralda,2017,Mujer,b) Mayores de Edad (>18 años),57
+Risaralda,2018,Hombre,a) Menores de Edad (<18 años),113
+Risaralda,2018,Hombre,b) Mayores de Edad (>18 años),4
+Risaralda,2018,Mujer,a) Menores de Edad (<18 años),528
+Risaralda,2018,Mujer,b) Mayores de Edad (>18 años),79
+Risaralda,2019,Hombre,a) Menores de Edad (<18 años),104
+Risaralda,2019,Hombre,b) Mayores de Edad (>18 años),5
+Risaralda,2019,Mujer,a) Menores de Edad (<18 años),583
+Risaralda,2019,Mujer,b) Mayores de Edad (>18 años),79
+Risaralda,2020,Hombre,a) Menores de Edad (<18 años),97
+Risaralda,2020,Hombre,b) Mayores de Edad (>18 años),6
+Risaralda,2020,Mujer,a) Menores de Edad (<18 años),436
+Risaralda,2020,Mujer,b) Mayores de Edad (>18 años),54
+Risaralda,2021,Hombre,a) Menores de Edad (<18 años),95
+Risaralda,2021,Hombre,b) Mayores de Edad (>18 años),10
+Risaralda,2021,Mujer,a) Menores de Edad (<18 años),530
+Risaralda,2021,Mujer,b) Mayores de Edad (>18 años),115
+Risaralda,2022,Hombre,a) Menores de Edad (<18 años),89
+Risaralda,2022,Hombre,b) Mayores de Edad (>18 años),9
+Risaralda,2022,Mujer,a) Menores de Edad (<18 años),639
+Risaralda,2022,Mujer,b) Mayores de Edad (>18 años),114
+Risaralda,2023,Hombre,a) Menores de Edad (<18 años),116
+Risaralda,2023,Hombre,b) Mayores de Edad (>18 años),19
+Risaralda,2023,Mujer,a) Menores de Edad (<18 años),595
+Risaralda,2023,Mujer,b) Mayores de Edad (>18 años),128
+Risaralda,2024,Hombre,a) Menores de Edad (<18 años),84
+Risaralda,2024,Hombre,b) Mayores de Edad (>18 años),9
+Risaralda,2024,Mujer,a) Menores de Edad (<18 años),489
+Risaralda,2024,Mujer,b) Mayores de Edad (>18 años),120
+San Andrés y Providencia,2015,Hombre,a) Menor de Edad (<18 Años),1
+San Andrés y Providencia,2015,Mujer,a) Menor de Edad (<18 Años),19
+San Andrés y Providencia,2015,Mujer,b) Mayor de Edad (>18 Años),3
+San Andrés y Providencia,2016,Hombre,a) Menores de Edad (<18 años),3
+San Andrés y Providencia,2016,Mujer,a) Menores de Edad (<18 años),13
+San Andrés y Providencia,2016,Mujer,b) Mayores de Edad (>18 años),7
+San Andrés y Providencia,2017,Hombre,a) Menores de Edad (<18 años),1
+San Andrés y Providencia,2017,Mujer,a) Menores de Edad (<18 años),11
+San Andrés y Providencia,2017,Mujer,b) Mayores de Edad (>18 años),13
+San Andrés y Providencia,2018,Hombre,a) Menores de Edad (<18 años),2
+San Andrés y Providencia,2018,Mujer,a) Menores de Edad (<18 años),18
+San Andrés y Providencia,2018,Mujer,b) Mayores de Edad (>18 años),7
+San Andrés y Providencia,2019,Hombre,a) Menores de Edad (<18 años),3
+San Andrés y Providencia,2019,Hombre,b) Mayores de Edad (>18 años),1
+San Andrés y Providencia,2019,Mujer,a) Menores de Edad (<18 años),21
+San Andrés y Providencia,2019,Mujer,b) Mayores de Edad (>18 años),6
+San Andrés y Providencia,2020,Hombre,a) Menores de Edad (<18 años),3
+San Andrés y Providencia,2020,Mujer,a) Menores de Edad (<18 años),20
+San Andrés y Providencia,2020,Mujer,b) Mayores de Edad (>18 años),5
+San Andrés y Providencia,2021,Hombre,a) Menores de Edad (<18 años),2
+San Andrés y Providencia,2021,Hombre,b) Mayores de Edad (>18 años),1
+San Andrés y Providencia,2021,Mujer,a) Menores de Edad (<18 años),19
+San Andrés y Providencia,2021,Mujer,b) Mayores de Edad (>18 años),8
+San Andrés y Providencia,2022,Hombre,a) Menores de Edad (<18 años),2
+San Andrés y Providencia,2022,Mujer,a) Menores de Edad (<18 años),15
+San Andrés y Providencia,2022,Mujer,b) Mayores de Edad (>18 años),9
+San Andrés y Providencia,2023,Hombre,a) Menores de Edad (<18 años),1
+San Andrés y Providencia,2023,Mujer,a) Menores de Edad (<18 años),17
+San Andrés y Providencia,2023,Mujer,b) Mayores de Edad (>18 años),5
+San Andrés y Providencia,2024,Mujer,a) Menores de Edad (<18 años),11
+San Andrés y Providencia,2024,Mujer,b) Mayores de Edad (>18 años),11
+Santander,2015,Hombre,a) Menor de Edad (<18 Años),196
+Santander,2015,Hombre,b) Mayor de Edad (>18 Años),16
+Santander,2015,Mujer,a) Menor de Edad (<18 Años),955
+Santander,2015,Mujer,b) Mayor de Edad (>18 Años),129
+Santander,2016,Hombre,a) Menores de Edad (<18 años),167
+Santander,2016,Hombre,b) Mayores de Edad (>18 años),18
+Santander,2016,Mujer,a) Menores de Edad (<18 años),969
+Santander,2016,Mujer,b) Mayores de Edad (>18 años),145
+Santander,2017,Hombre,a) Menores de Edad (<18 años),166
+Santander,2017,Hombre,b) Mayores de Edad (>18 años),17
+Santander,2017,Mujer,a) Menores de Edad (<18 años),960
+Santander,2017,Mujer,b) Mayores de Edad (>18 años),130
+Santander,2018,Hombre,a) Menores de Edad (<18 años),205
+Santander,2018,Hombre,b) Mayores de Edad (>18 años),14
+Santander,2018,Mujer,a) Menores de Edad (<18 años),992
+Santander,2018,Mujer,b) Mayores de Edad (>18 años),147
+Santander,2019,Hombre,a) Menores de Edad (<18 años),168
+Santander,2019,Hombre,b) Mayores de Edad (>18 años),16
+Santander,2019,Mujer,a) Menores de Edad (<18 años),1004
+Santander,2019,Mujer,b) Mayores de Edad (>18 años),147
+Santander,2020,Hombre,a) Menores de Edad (<18 años),92
+Santander,2020,Hombre,b) Mayores de Edad (>18 años),12
+Santander,2020,Mujer,a) Menores de Edad (<18 años),629
+Santander,2020,Mujer,b) Mayores de Edad (>18 años),110
+Santander,2021,Hombre,a) Menores de Edad (<18 años),113
+Santander,2021,Hombre,b) Mayores de Edad (>18 años),15
+Santander,2021,Mujer,a) Menores de Edad (<18 años),793
+Santander,2021,Mujer,b) Mayores de Edad (>18 años),152
+Santander,2022,Hombre,a) Menores de Edad (<18 años),134
+Santander,2022,Hombre,b) Mayores de Edad (>18 años),17
+Santander,2022,Mujer,a) Menores de Edad (<18 años),743
+Santander,2022,Mujer,b) Mayores de Edad (>18 años),159
+Santander,2023,Hombre,a) Menores de Edad (<18 años),99
+Santander,2023,Hombre,b) Mayores de Edad (>18 años),18
+Santander,2023,Mujer,a) Menores de Edad (<18 años),693
+Santander,2023,Mujer,b) Mayores de Edad (>18 años),159
+Santander,2024,Hombre,a) Menores de Edad (<18 años),90
+Santander,2024,Hombre,b) Mayores de Edad (>18 años),18
+Santander,2024,Mujer,a) Menores de Edad (<18 años),518
+Santander,2024,Mujer,b) Mayores de Edad (>18 años),146
+Sucre,2015,Hombre,a) Menor de Edad (<18 Años),47
+Sucre,2015,Hombre,b) Mayor de Edad (>18 Años),3
+Sucre,2015,Mujer,a) Menor de Edad (<18 Años),353
+Sucre,2015,Mujer,b) Mayor de Edad (>18 Años),64
+Sucre,2016,Hombre,a) Menores de Edad (<18 años),54
+Sucre,2016,Hombre,b) Mayores de Edad (>18 años),9
+Sucre,2016,Mujer,a) Menores de Edad (<18 años),306
+Sucre,2016,Mujer,b) Mayores de Edad (>18 años),35
+Sucre,2017,Hombre,a) Menores de Edad (<18 años),49
+Sucre,2017,Hombre,b) Mayores de Edad (>18 años),4
+Sucre,2017,Mujer,a) Menores de Edad (<18 años),310
+Sucre,2017,Mujer,b) Mayores de Edad (>18 años),47
+Sucre,2018,Hombre,a) Menores de Edad (<18 años),50
+Sucre,2018,Hombre,b) Mayores de Edad (>18 años),5
+Sucre,2018,Mujer,a) Menores de Edad (<18 años),384
+Sucre,2018,Mujer,b) Mayores de Edad (>18 años),55
+Sucre,2019,Hombre,a) Menores de Edad (<18 años),49
+Sucre,2019,Hombre,b) Mayores de Edad (>18 años),6
+Sucre,2019,Mujer,a) Menores de Edad (<18 años),361
+Sucre,2019,Mujer,b) Mayores de Edad (>18 años),30
+Sucre,2020,Hombre,a) Menores de Edad (<18 años),29
+Sucre,2020,Mujer,a) Menores de Edad (<18 años),229
+Sucre,2020,Mujer,b) Mayores de Edad (>18 años),23
+Sucre,2021,Hombre,a) Menores de Edad (<18 años),32
+Sucre,2021,Hombre,b) Mayores de Edad (>18 años),3
+Sucre,2021,Mujer,a) Menores de Edad (<18 años),262
+Sucre,2021,Mujer,b) Mayores de Edad (>18 años),38
+Sucre,2022,Hombre,a) Menores de Edad (<18 años),32
+Sucre,2022,Hombre,b) Mayores de Edad (>18 años),4
+Sucre,2022,Mujer,a) Menores de Edad (<18 años),307
+Sucre,2022,Mujer,b) Mayores de Edad (>18 años),41
+Sucre,2023,Hombre,a) Menores de Edad (<18 años),28
+Sucre,2023,Hombre,b) Mayores de Edad (>18 años),4
+Sucre,2023,Mujer,a) Menores de Edad (<18 años),279
+Sucre,2023,Mujer,b) Mayores de Edad (>18 años),53
+Sucre,2024,Hombre,a) Menores de Edad (<18 años),29
+Sucre,2024,Hombre,b) Mayores de Edad (>18 años),4
+Sucre,2024,Mujer,a) Menores de Edad (<18 años),255
+Sucre,2024,Mujer,b) Mayores de Edad (>18 años),50
+Tolima,2015,Hombre,a) Menor de Edad (<18 Años),69
+Tolima,2015,Hombre,b) Mayor de Edad (>18 Años),4
+Tolima,2015,Mujer,a) Menor de Edad (<18 Años),457
+Tolima,2015,Mujer,b) Mayor de Edad (>18 Años),62
+Tolima,2016,Hombre,a) Menores de Edad (<18 años),77
+Tolima,2016,Hombre,b) Mayores de Edad (>18 años),13
+Tolima,2016,Mujer,a) Menores de Edad (<18 años),444
+Tolima,2016,Mujer,b) Mayores de Edad (>18 años),82
+Tolima,2017,Hombre,a) Menores de Edad (<18 años),95
+Tolima,2017,Hombre,b) Mayores de Edad (>18 años),9
+Tolima,2017,Mujer,a) Menores de Edad (<18 años),592
+Tolima,2017,Mujer,b) Mayores de Edad (>18 años),80
+Tolima,2018,Hombre,a) Menores de Edad (<18 años),126
+Tolima,2018,Hombre,b) Mayores de Edad (>18 años),9
+Tolima,2018,Mujer,a) Menores de Edad (<18 años),864
+Tolima,2018,Mujer,b) Mayores de Edad (>18 años),109
+Tolima,2019,Hombre,a) Menores de Edad (<18 años),170
+Tolima,2019,Hombre,b) Mayores de Edad (>18 años),17
+Tolima,2019,Mujer,a) Menores de Edad (<18 años),908
+Tolima,2019,Mujer,b) Mayores de Edad (>18 años),182
+Tolima,2020,Hombre,a) Menores de Edad (<18 años),121
+Tolima,2020,Hombre,b) Mayores de Edad (>18 años),10
+Tolima,2020,Mujer,a) Menores de Edad (<18 años),706
+Tolima,2020,Mujer,b) Mayores de Edad (>18 años),124
+Tolima,2021,Hombre,a) Menores de Edad (<18 años),128
+Tolima,2021,Hombre,b) Mayores de Edad (>18 años),23
+Tolima,2021,Mujer,a) Menores de Edad (<18 años),829
+Tolima,2021,Mujer,b) Mayores de Edad (>18 años),221
+Tolima,2022,Hombre,a) Menores de Edad (<18 años),129
+Tolima,2022,Hombre,b) Mayores de Edad (>18 años),17
+Tolima,2022,Mujer,a) Menores de Edad (<18 años),1004
+Tolima,2022,Mujer,b) Mayores de Edad (>18 años),208
+Tolima,2023,Hombre,a) Menores de Edad (<18 años),138
+Tolima,2023,Hombre,b) Mayores de Edad (>18 años),18
+Tolima,2023,Mujer,a) Menores de Edad (<18 años),963
+Tolima,2023,Mujer,b) Mayores de Edad (>18 años),220
+Tolima,2024,Hombre,a) Menores de Edad (<18 años),124
+Tolima,2024,Hombre,b) Mayores de Edad (>18 años),28
+Tolima,2024,Mujer,a) Menores de Edad (<18 años),833
+Tolima,2024,Mujer,b) Mayores de Edad (>18 años),220
+Valle del Cauca,2015,Hombre,a) Menor de Edad (<18 Años),284
+Valle del Cauca,2015,Hombre,b) Mayor de Edad (>18 Años),21
+Valle del Cauca,2015,Mujer,a) Menor de Edad (<18 Años),1388
+Valle del Cauca,2015,Mujer,b) Mayor de Edad (>18 Años),244
+Valle del Cauca,2016,Hombre,a) Menores de Edad (<18 años),267
+Valle del Cauca,2016,Hombre,b) Mayores de Edad (>18 años),21
+Valle del Cauca,2016,Mujer,a) Menores de Edad (<18 años),1348
+Valle del Cauca,2016,Mujer,b) Mayores de Edad (>18 años),235
+Valle del Cauca,2017,Hombre,a) Menores de Edad (<18 años),283
+Valle del Cauca,2017,Hombre,b) Mayores de Edad (>18 años),18
+Valle del Cauca,2017,Mujer,a) Menores de Edad (<18 años),1605
+Valle del Cauca,2017,Mujer,b) Mayores de Edad (>18 años),254
+Valle del Cauca,2018,Hombre,a) Menores de Edad (<18 años),331
+Valle del Cauca,2018,Hombre,b) Mayores de Edad (>18 años),28
+Valle del Cauca,2018,Mujer,a) Menores de Edad (<18 años),1679
+Valle del Cauca,2018,Mujer,b) Mayores de Edad (>18 años),230
+Valle del Cauca,2019,Hombre,a) Menores de Edad (<18 años),255
+Valle del Cauca,2019,Hombre,b) Mayores de Edad (>18 años),24
+Valle del Cauca,2019,Mujer,a) Menores de Edad (<18 años),1649
+Valle del Cauca,2019,Mujer,b) Mayores de Edad (>18 años),294
+Valle del Cauca,2020,Hombre,a) Menores de Edad (<18 años),168
+Valle del Cauca,2020,Hombre,b) Mayores de Edad (>18 años),25
+Valle del Cauca,2020,Mujer,a) Menores de Edad (<18 años),943
+Valle del Cauca,2020,Mujer,b) Mayores de Edad (>18 años),198
+Valle del Cauca,2021,Hombre,a) Menores de Edad (<18 años),180
+Valle del Cauca,2021,Hombre,b) Mayores de Edad (>18 años),17
+Valle del Cauca,2021,Mujer,a) Menores de Edad (<18 años),1147
+Valle del Cauca,2021,Mujer,b) Mayores de Edad (>18 años),294
+Valle del Cauca,2022,Hombre,a) Menores de Edad (<18 años),174
+Valle del Cauca,2022,Hombre,b) Mayores de Edad (>18 años),29
+Valle del Cauca,2022,Mujer,a) Menores de Edad (<18 años),1192
+Valle del Cauca,2022,Mujer,b) Mayores de Edad (>18 años),358
+Valle del Cauca,2023,Hombre,a) Menores de Edad (<18 años),175
+Valle del Cauca,2023,Hombre,b) Mayores de Edad (>18 años),31
+Valle del Cauca,2023,Mujer,a) Menores de Edad (<18 años),1251
+Valle del Cauca,2023,Mujer,b) Mayores de Edad (>18 años),441
+Valle del Cauca,2024,Hombre,a) Menores de Edad (<18 años),223
+Valle del Cauca,2024,Hombre,b) Mayores de Edad (>18 años),37
+Valle del Cauca,2024,Mujer,a) Menores de Edad (<18 años),1255
+Valle del Cauca,2024,Mujer,b) Mayores de Edad (>18 años),447
+Vaupés,2015,Mujer,b) Mayor de Edad (>18 Años),1
+Vaupés,2017,Mujer,a) Menores de Edad (<18 años),7
+Vaupés,2017,Mujer,b) Mayores de Edad (>18 años),2
+Vaupés,2018,Mujer,b) Mayores de Edad (>18 años),1
+Vaupés,2019,Mujer,a) Menores de Edad (<18 años),4
+Vaupés,2019,Mujer,b) Mayores de Edad (>18 años),1
+Vaupés,2020,Hombre,a) Menores de Edad (<18 años),2
+Vaupés,2020,Mujer,a) Menores de Edad (<18 años),8
+Vaupés,2020,Mujer,b) Mayores de Edad (>18 años),1
+Vaupés,2021,Hombre,a) Menores de Edad (<18 años),5
+Vaupés,2021,Mujer,a) Menores de Edad (<18 años),41
+Vaupés,2021,Mujer,b) Mayores de Edad (>18 años),8
+Vaupés,2022,Hombre,b) Mayores de Edad (>18 años),1
+Vaupés,2022,Mujer,a) Menores de Edad (<18 años),7
+Vaupés,2022,Mujer,b) Mayores de Edad (>18 años),6
+Vaupés,2023,Hombre,a) Menores de Edad (<18 años),1
+Vaupés,2023,Mujer,a) Menores de Edad (<18 años),18
+Vaupés,2023,Mujer,b) Mayores de Edad (>18 años),6
+Vaupés,2024,Hombre,a) Menores de Edad (<18 años),1
+Vaupés,2024,Mujer,a) Menores de Edad (<18 años),17
+Vaupés,2024,Mujer,b) Mayores de Edad (>18 años),6
+Vichada,2015,Hombre,a) Menor de Edad (<18 Años),2
+Vichada,2015,Hombre,b) Mayor de Edad (>18 Años),1
+Vichada,2015,Mujer,a) Menor de Edad (<18 Años),19
+Vichada,2015,Mujer,b) Mayor de Edad (>18 Años),3
+Vichada,2016,Mujer,a) Menores de Edad (<18 años),11
+Vichada,2016,Mujer,b) Mayores de Edad (>18 años),1
+Vichada,2017,Hombre,a) Menores de Edad (<18 años),1
+Vichada,2017,Mujer,a) Menores de Edad (<18 años),5
+Vichada,2017,Mujer,b) Mayores de Edad (>18 años),2
+Vichada,2018,Hombre,a) Menores de Edad (<18 años),3
+Vichada,2018,Mujer,a) Menores de Edad (<18 años),14
+Vichada,2019,Hombre,a) Menores de Edad (<18 años),1
+Vichada,2019,Mujer,a) Menores de Edad (<18 años),10
+Vichada,2019,Mujer,b) Mayores de Edad (>18 años),1
+Vichada,2020,Hombre,a) Menores de Edad (<18 años),1
+Vichada,2020,Mujer,a) Menores de Edad (<18 años),3
+Vichada,2020,Mujer,b) Mayores de Edad (>18 años),1
+Vichada,2021,Hombre,a) Menores de Edad (<18 años),3
+Vichada,2021,Hombre,b) Mayores de Edad (>18 años),1
+Vichada,2021,Hombre,c) Sin información,1
+Vichada,2021,Mujer,a) Menores de Edad (<18 años),80
+Vichada,2021,Mujer,b) Mayores de Edad (>18 años),8
+Vichada,2021,Mujer,c) Sin información,1
+Vichada,2022,Hombre,a) Menores de Edad (<18 años),13
+Vichada,2022,Hombre,b) Mayores de Edad (>18 años),1
+Vichada,2022,Mujer,a) Menores de Edad (<18 años),76
+Vichada,2022,Mujer,b) Mayores de Edad (>18 años),16
+Vichada,2023,Hombre,a) Menores de Edad (<18 años),8
+Vichada,2023,Hombre,b) Mayores de Edad (>18 años),2
+Vichada,2023,Mujer,a) Menores de Edad (<18 años),63
+Vichada,2023,Mujer,b) Mayores de Edad (>18 años),6
+Vichada,2024,Hombre,a) Menores de Edad (<18 años),4
+Vichada,2024,Hombre,b) Mayores de Edad (>18 años),3
+Vichada,2024,Mujer,a) Menores de Edad (<18 años),21
+Vichada,2024,Mujer,b) Mayores de Edad (>18 años),5
