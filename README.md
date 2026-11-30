@@ -10,10 +10,10 @@ Estudio estadístico de las denuncias y registros de delitos sexuales y acoso se
 |---|---|---|
 | 01 Resumen | ¿Cómo cambió el año elegido frente al de comparación? | Fichas con diferencias en % y en puntos porcentuales |
 | 02 Tendencia | ¿Crece o baja la violencia sexual? ¿Coinciden las fuentes? | Series por fuente, variación interanual, índice 2015 = 100, TCAC |
-| 03 Territorio | ¿Dónde se concentra? ¿En la ciudad o en el campo? ¿En qué lugar? | Mapas de calor departamento × año, tasa por 100.000 menores, % rural, escenario del hecho, correlación de Pearson entre fuentes |
+| 03 Territorio | ¿Dónde se concentra? ¿En la ciudad o en el campo? ¿En qué lugar? | **Mapa de Colombia por departamento** (7 indicadores, año elegido y cambio frente al año de comparación), mapas de calor departamento × año, tasa por 100.000 menores, % rural, escenario del hecho, correlación de Pearson entre fuentes |
 | 04 Armas | ¿Qué medios usan los agresores? | Mapas de calor arma × año y departamento × arma |
-| 05 Víctimas | ¿Quiénes son, por sexo y edad? | Pirámide sexo × ciclo vital, % mujeres y % menores por fuente, grupos vulnerables |
-| 06 Agresores | ¿Quiénes agreden y a quién? | Relación con la víctima, mapa de calor agresor × edad de la víctima (V de Cramér), capturas, conflicto armado |
+| 05 Víctimas | ¿Quiénes son, por sexo y edad? | Pirámide por sexo y rango de edad (0–9, 10–17, 18–24, 25–34, 35–44, 45–54, 55–64, 65+), mapa de calor rango de edad × año para mujeres y para hombres, % mujeres y % menores por fuente, grupos vulnerables |
+| 06 Agresores | ¿Quiénes agreden y a quién? | Relación con la víctima, mapa de calor agresor × rango de edad de la víctima, filtrable por sexo (V de Cramér), capturas, conflicto armado |
 | 07 Cuándo | ¿Qué días y horas? ¿Hay estacionalidad? | Mapa de calor día × franja horaria, índice estacional mensual |
 | 08 Acoso sexual | ¿Cómo evoluciona el art. 210A? | Tendencia Policía y Fiscalía, ranking departamental, perfil de víctimas |
 | 09 Justicia | ¿Cuántos casos avanzan? | Etapa procesal por año del hecho y por tipo de delito |
@@ -24,6 +24,7 @@ Estudio estadístico de las denuncias y registros de delitos sexuales y acoso se
 - **Tendencia al alza.** Las denuncias pasaron de 21.929 en 2015 a 32.985 en 2025, una tasa de crecimiento anual compuesta de 4,2 %. La pandemia provocó una caída del 19 % en 2020.
 - **Violencia de género.** El 81,7 % de las víctimas denunciadas en 2024 fueron mujeres: 4,5 por cada hombre.
 - **Niñez y adolescencia.** Según Fiscalía y Medicina Legal, alrededor del 80 % de las víctimas son menores de 18 años. El grupo más afectado es el de 12 a 17 años.
+- **Mujeres adultas: más casos entre las más jóvenes.** De las 4.196 mujeres de 18 años o más examinadas en 2024, el 41,8 % tenía entre 18 y 24 años, el 30,9 % entre 25 y 34, el 16,0 % entre 35 y 44 y el 11,2 % tenía 45 o más. En las mujeres de 25 a 34 años, la pareja o expareja es el agresor en el 38 % de los casos.
 - **El agresor es cercano.** El 90,6 % de los casos con relación del agresor registrada involucra a un familiar, a la pareja o a un conocido; el 96,5 % de los agresores son hombres.
 - **La casa es el lugar más peligroso.** El 75,6 % de los hechos con escenario conocido ocurrió en una vivienda, y en el 86,7 % de las denuncias con dato no se usó ningún arma.
 - **La tasa cambia el mapa.** Bogotá, Antioquia, Valle, Cundinamarca y Santander reúnen el 61 % de las denuncias. Pero, ajustada por población de 5 a 16 años, las tasas más altas de 2024 están en Caquetá (383 por 100.000), Tolima (371) y Guainía (347). La tasa nacional es de 175.
@@ -40,14 +41,18 @@ informe/
   index.html            Informe final autocontenido (abrir en el navegador)
   plantilla.html        Plantilla HTML/CSS/JS del informe (gráficas en SVG, sin librerías externas)
   datos_informe.json    Agregados por año que alimentan el informe
+  mapa_colombia.json    Trazados SVG de los 33 departamentos (DANE MGN 2020, simplificados)
 datos/
   resumenes/            CSV agregados por departamento y año (todas las fuentes)
   metadatos/            Metadatos JSON de cada dataset (descripción, columnas, licencia)
+  geo/                  Límites departamentales GeoJSON del DANE (MGN 2020, simplificados)
   LEEME.md              Catálogo de fuentes y advertencias
   csv/                  (ignorado en git) datos crudos, ~460 MB
 scripts/
   descargar.sh          Descarga paginada de los datasets completos (API SODA)
   descargar_fiscalia.sh Descarga filtrada del Título IV de la Fiscalía
+  descargar_mapa.sh     Descarga los límites departamentales del DANE
+  geo_svg.py            Proyecta los límites a trazados SVG (informe/mapa_colombia.json)
   resumir.py            Genera datos/resumenes/
   agregar_informe.py    Genera informe/datos_informe.json
   construir_informe.py  Inserta el JSON en la plantilla y genera informe/index.html
@@ -62,7 +67,9 @@ bash scripts/descargar.sh datos fpe5-yrmw bz43-8ahq hyqu-diue 6u2i-cstb k9qg-2sv
 bash scripts/descargar_fiscalia.sh datos
 python -I scripts/resumir.py datos
 python -I scripts/agregar_informe.py datos informe/datos_informe.json
-python -I scripts/construir_informe.py informe/plantilla.html informe/datos_informe.json informe/index.html
+bash scripts/descargar_mapa.sh datos/geo
+python -I scripts/geo_svg.py datos/geo informe/mapa_colombia.json
+python -I scripts/construir_informe.py informe/plantilla.html informe/datos_informe.json informe/mapa_colombia.json informe/index.html
 ```
 
 ## Fuentes
@@ -76,6 +83,7 @@ python -I scripts/construir_informe.py informe/plantilla.html informe/datos_info
 | Capturas por delitos sexuales contra NNA | DIPON – Policía Nacional | https://www.datos.gov.co/d/6u2i-cstb |
 | SIEVCAC: casos y víctimas de violencia sexual | Centro Nacional de Memoria Histórica | https://www.datos.gov.co/d/k9qg-2svz · https://www.datos.gov.co/d/gtg9-672t |
 | Estadísticas en educación por departamento (población 5–16) | Ministerio de Educación | https://www.datos.gov.co/d/ji8i-4anb |
+| Límites departamentales, Marco Geoestadístico Nacional 2020 | DANE | https://www.datos.gov.co/d/hvdi-4im2 |
 
 Datos descargados el 30 de noviembre de 2026.
 
@@ -86,6 +94,8 @@ Datos descargados el 30 de noviembre de 2026.
 - 2026 es un año parcial.
 - La tasa por 100.000 menores es aproximada: el numerador cubre de 5 a 17 años y el denominador, de 5 a 16.
 - Los datos públicos no incluyen la edad del agresor.
+- Solo Medicina Legal permite separar a las víctimas adultas por rango de edad. La Policía publica tres grupos (0–11, 12–17 y 18+) y la Fiscalía cinco.
+- Los rangos de edad son conteos, no tasas: los datos abiertos no tienen población por sexo y edad a nivel departamental.
 
 ## Licencia
 

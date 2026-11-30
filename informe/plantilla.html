@@ -64,6 +64,15 @@ h3{font-size:17px;margin:0 0 4px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media (max-width:860px){.grid2{grid-template-columns:1fr} h1{font-size:27px}}
 section,figure{scroll-margin-top:110px}
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:860px){.maps{grid-template-columns:1fr}}
+.maps h4{font-size:14px;margin:0 0 6px;color:var(--ink-1)}
+.map-ctrl{display:flex;gap:18px;flex-wrap:wrap;margin:6px 0 10px;font-size:14px;color:var(--ink-2)}
+.map-ctrl label{display:flex;gap:8px;align-items:center}
+.map-ctrl select{font:inherit;font-size:14px;padding:4px 8px;border-radius:8px;border:1px solid var(--axis);background:var(--surface-1);color:var(--ink-1)}
+.map-ctrl label[hidden]{display:none}
+.chart svg path.dep{cursor:pointer;outline:none}
+.chart svg path.dep:hover,.chart svg path.dep:focus{stroke:var(--ink-1);stroke-width:2}
 figure.card{background:var(--surface-1);border:1px solid var(--ring);border-radius:12px;padding:18px 18px 12px;margin:16px 0}
 .dek{font-size:14px;color:var(--ink-2);margin:0 0 10px}
 .chart{width:100%;min-height:60px;position:relative}
@@ -82,7 +91,8 @@ th{position:sticky;top:0;background:var(--surface-1);color:var(--ink-2);font-wei
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px}
 .legend i.tick{width:3px;height:14px;border-radius:1px;background:var(--ink-1)}
 .legend i.outline{background:none;border:1.5px solid var(--ink-2)}
-.heatscale{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-2);margin:0 0 8px}
+.heatscale{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-2);margin:0 0 8px;flex-wrap:wrap}
+.heatscale span{white-space:nowrap}
 .heatscale .grad{width:160px;height:10px;border-radius:3px}
 .seg{display:inline-flex;border:1px solid var(--axis);border-radius:8px;overflow:hidden;margin-bottom:10px}
 .seg button{font:inherit;font-size:13px;border:0;background:var(--surface-1);color:var(--ink-2);padding:4px 12px;cursor:pointer}
@@ -164,8 +174,22 @@ a{color:var(--s1)}
   <h2><span class="num">03</span>Territorio: dónde se concentra</h2>
   <p class="section-intro" id="introTerr"></p>
   <figure class="card">
+    <h3>Mapa de Colombia por departamento: <span class="yA"></span> y cambio frente a <span class="yB"></span></h3>
+    <div class="map-ctrl">
+      <label>Indicador <select id="selMapa"></select></label>
+      <label id="lblBanda" hidden>Rango de edad <select id="selBanda"></select></label>
+    </div>
+    <p class="dek" id="dekMapa"></p>
+    <div class="maps">
+      <div><h4 id="tMapaA"></h4><div class="chart" id="cMapa"></div></div>
+      <div><h4 id="tMapaB"></h4><div class="chart" id="cMapaB"></div></div>
+    </div>
+    <figcaption>Límites: DANE, Marco Geoestadístico Nacional 2020, simplificados. San Andrés y Providencia aparece en el recuadro. Los departamentos en gris no tienen datos para ese año. Pase el cursor o use la tecla Tab para ver las cifras.</figcaption>
+    <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
+  </figure>
+  <figure class="card">
     <h3>Mapa de calor: departamento por año</h3>
-    <div class="seg" role="group" aria-label="Medida del mapa de calor">
+    <div class="seg" id="segDept" role="group" aria-label="Medida del mapa de calor">
       <button type="button" data-modo="abs" aria-pressed="true">Denuncias (Policía)</button>
       <button type="button" data-modo="tasa" aria-pressed="false">Tasa NNA por 100.000 (Medicina Legal)</button>
     </div>
@@ -229,10 +253,21 @@ a{color:var(--s1)}
   <h2><span class="num">05</span>Las víctimas: sexo y edad</h2>
   <p class="section-intro" id="introVict"></p>
   <figure class="card">
-    <h3>Pirámide de víctimas por sexo y ciclo vital, <span class="yA"></span> frente a <span class="yB"></span></h3>
-    <p class="dek">Porcentaje del total de exámenes del año. Las barras sólidas son el año de análisis y el contorno, el año de comparación.</p>
+    <h3>Pirámide de víctimas por sexo y rango de edad, <span class="yA"></span> frente a <span class="yB"></span></h3>
+    <p class="dek">Porcentaje del total de exámenes del año. Las barras sólidas son el año de análisis y el contorno, el año de comparación. Medicina Legal publica la edad en grupos de cinco años; por eso los rangos son 0–9, 10–17, 18–24, 25–34, etc.</p>
     <div class="chart" id="cPiramide"></div>
     <figcaption>Fuente: Medicina Legal, 2015–2024.</figcaption>
+    <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
+  </figure>
+  <figure class="card">
+    <h3>Mapa de calor: víctimas por rango de edad y año, según sexo</h3>
+    <div class="seg" id="segSexo" role="group" aria-label="Sexo de la víctima">
+      <button type="button" data-v="Mujer" aria-pressed="true">Mujeres</button>
+      <button type="button" data-v="Hombre" aria-pressed="false">Hombres</button>
+    </div>
+    <p class="dek" id="dekEdadSexo"></p>
+    <div class="chart" id="cEdadSexo"></div>
+    <figcaption>Fuente: Medicina Legal, 2015–2024. Cada columna (año) suma 100 % de las víctimas de ese sexo.</figcaption>
     <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
   </figure>
   <div class="grid2">
@@ -255,25 +290,16 @@ a{color:var(--s1)}
     <h3>Mapa de calor: rango de edad de las víctimas por año (Fiscalía)</h3>
     <p class="dek">Porcentaje de las víctimas de cada año según su rango de edad, excluidas las que no tienen edad informada.</p>
     <div class="chart" id="cEdadFis"></div>
-    <figcaption>Fuente: Fiscalía General de la Nación. Cuenta víctimas vinculadas a noticias criminales, según el año del hecho.</figcaption>
+    <figcaption>Fuente: Fiscalía General de la Nación. Cuenta víctimas vinculadas a noticias criminales, según el año del hecho. La Fiscalía solo publica estos cinco grupos de edad.</figcaption>
     <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
   </figure>
-  <div class="grid2">
-    <figure class="card">
-      <h3>Grupos con mayor vulnerabilidad, <span class="yA"></span></h3>
-      <p class="dek">Porcentaje de víctimas con pertenencia étnica, nacidas fuera de Colombia o con discapacidad.</p>
-      <div class="chart" id="cVulnerab"></div>
-      <figcaption>Fuente: Medicina Legal.</figcaption>
-      <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
-    </figure>
-    <figure class="card">
-      <h3>Víctimas por sexo y edad (Policía), <span class="yA"></span></h3>
-      <p class="dek">Distribución de las denuncias del año.</p>
-      <div class="chart" id="cPolGenEdad"></div>
-      <figcaption>Fuente: Policía Nacional – DIJIN.</figcaption>
-      <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
-    </figure>
-  </div>
+  <figure class="card">
+    <h3>Grupos con mayor vulnerabilidad, <span class="yA"></span></h3>
+    <p class="dek">Porcentaje de víctimas con pertenencia étnica, nacidas fuera de Colombia o con discapacidad.</p>
+    <div class="chart" id="cVulnerab"></div>
+    <figcaption>Fuente: Medicina Legal.</figcaption>
+    <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
+  </figure>
 </section>
 
 <section id="s6">
@@ -288,7 +314,12 @@ a{color:var(--s1)}
     <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
   </figure>
   <figure class="card">
-    <h3>Mapa de calor: quién agrede a quién (tipo de agresor por edad de la víctima), <span class="yA"></span></h3>
+    <h3>Mapa de calor: quién agrede a quién (tipo de agresor por rango de edad de la víctima), <span class="yA"></span></h3>
+    <div class="seg" id="segAgr" role="group" aria-label="Sexo de la víctima">
+      <button type="button" data-v="Todas" aria-pressed="true">Todas las víctimas</button>
+      <button type="button" data-v="Mujer" aria-pressed="false">Mujeres</button>
+      <button type="button" data-v="Hombre" aria-pressed="false">Hombres</button>
+    </div>
     <p class="dek" id="dekCramer"></p>
     <div class="chart" id="cAgrEdad"></div>
     <figcaption>Cada columna suma 100 %. Fuente: Medicina Legal.</figcaption>
@@ -365,7 +396,7 @@ a{color:var(--s1)}
     </figure>
     <figure class="card">
       <h3>Perfil de las víctimas de acoso sexual, <span class="yA"></span></h3>
-      <p class="dek">Distribución por sexo y edad.</p>
+      <p class="dek">Distribución por sexo y edad. La Policía solo publica tres grupos de edad (0–11, 12–17 y 18 o más), así que aquí no se pueden separar los adultos por rango.</p>
       <div class="chart" id="cAcosoPerfil"></div>
       <figcaption>Fuente: Policía Nacional – DIJIN.</figcaption>
       <details><summary>Ver tabla de datos</summary><div class="tbl"></div></details>
@@ -415,6 +446,8 @@ a{color:var(--s1)}
     <li><b>Policía y MinDefensa son la misma fuente.</b> Sus totales coinciden año por año entre 2010 y 2025; MinDefensa solo agrega años anteriores (desde 2003), meses más recientes de 2026 y la variable de zona urbana o rural. Por eso se usan como una sola fuente.</li>
     <li><b>Las fuentes no se suman.</b> Cada una mide algo distinto: denuncias, víctimas, exámenes forenses o procesos. Una persona puede aparecer en varias, y en Fiscalía puede aparecer más de una vez.</li>
     <li><b>Estrategias estadísticas.</b> Variación interanual, tasa de crecimiento anual compuesta (TCAC), índice con base 2015 = 100, participación porcentual, diferencias en puntos porcentuales, razón mujeres/hombres, tasa por 100.000 habitantes, concentración territorial (participación de los 5 primeros departamentos), índice estacional mensual, correlación de Pearson entre fuentes y V de Cramér para medir la asociación entre el tipo de agresor y la edad de la víctima.</li>
+    <li><b>Rangos de edad.</b> Medicina Legal publica la edad en grupos de cinco años, con algunos años en grupos 10–13 y 14–17. Para que sean comparables se agruparon en 0–9, 10–17, 18–24, 25–34, 35–44, 45–54, 55–64 y 65 o más. La Policía (tres grupos) y la Fiscalía (cinco grupos) no permiten esa desagregación.</li>
+    <li><b>Mapa.</b> Límites departamentales del Marco Geoestadístico Nacional 2020 del DANE, descargados de su servicio geográfico y simplificados (tolerancia de 1 km aprox.). En el mapa de cambio, los conteos se comparan en variación porcentual y las proporciones en puntos porcentuales.</li>
     <li><b>Tasa NNA aproximada.</b> Exámenes a víctimas de 5 a 17 años divididos por la población de 5 a 16 años del Ministerio de Educación (2015–2024). Sobrestima ligeramente la tasa real; úsela para comparar, no como cifra oficial.</li>
     <li><b>Subregistro.</b> Todas las cifras reflejan solo los hechos que llegaron a una institución. Un aumento puede deberse a más hechos o a más denuncias; una caída, como la de 2020 por la pandemia, puede reflejar menos acceso a denunciar.</li>
     <li><b>Normalización.</b> Departamentos unificados por código DANE; mayúsculas, tildes y categorías duplicadas fusionadas; los agresores (106 valores) y los escenarios (70) agrupados en ocho categorías cada uno.</li>
@@ -424,6 +457,7 @@ a{color:var(--s1)}
 </main>
 
 <script id="datos" type="application/json">__DATOS__</script>
+<script id="mapa" type="application/json">__MAPA__</script>
 <script>
 "use strict";
 const D = JSON.parse(document.getElementById('datos').textContent);
@@ -509,6 +543,13 @@ function heat(t) {
   return 'rgb(' + a.map((v, k) => Math.round(v + (b[k] - v) * f)).join(',') + ')';
 }
 const SEX_COL = {'Mujer': 'var(--s1)', 'Hombre': 'var(--s2)', 'Trans / no binario': 'var(--s3)'};
+function mixHex(a, b, f) { const x = hex(a), y = hex(b); return 'rgb(' + x.map((v, k) => Math.round(v + (y[k] - v) * f)).join(',') + ')'; }
+function divColor(t) {
+  const d = isDark();
+  const mid = d ? '#383835' : '#f0efec', neg = d ? '#5598e7' : '#1c5cab', pos = d ? '#e66767' : '#c62f2f';
+  t = Math.max(-1, Math.min(1, t));
+  return mixHex(mid, t < 0 ? neg : pos, Math.abs(t));
+}
 
 /* ---------- SVG y tooltip ---------- */
 const NS = 'http://www.w3.org/2000/svg';
@@ -685,7 +726,7 @@ function stack100(el, {xs, cats, colors, get, marks = [], height = 280}) {
 }
 
 /* ---------- pirámide ---------- */
-function pyramid(el, {cats, left, right, getA, getB, labA, labB}) {
+function pyramid(el, {cats, left, right, getA, getB, labA, labB, catLabel = c => c, head0 = 'Ciclo vital'}) {
   legend(el, [[left + ' ' + labA, SEX_COL[left]], [right + ' ' + labA, SEX_COL[right]], ['Año ' + labB, '', 'outline']]);
   const W = Math.max(320, el.clientWidth), bar = 22, gap = 8, H = cats.length * (bar + gap) + 26;
   const [svg] = svgFor(el, H);
@@ -695,7 +736,7 @@ function pyramid(el, {cats, left, right, getA, getB, labA, labB}) {
   const sc = half / max;
   cats.forEach((c, i) => {
     const y = i * (bar + gap) + 4;
-    T(svg, mid, y + bar / 2 + 4, c, {'text-anchor': 'middle', fill: 'var(--ink-1)'});
+    T(svg, mid, y + bar / 2 + 4, catLabel(c), {'text-anchor': 'middle', fill: 'var(--ink-1)'});
     [[left, -1], [right, 1]].forEach(([s, dir]) => {
       const a = getA(s, c) || 0, b = getB(s, c), w = a * sc;
       const x0 = dir < 0 ? mid - lab / 2 - w : mid + lab / 2;
@@ -710,7 +751,7 @@ function pyramid(el, {cats, left, right, getA, getB, labA, labB}) {
   });
   T(svg, mid - lab / 2 - 4, H - 4, '← ' + left, {'text-anchor': 'end', fill: 'var(--ink-3)', 'font-size': 11});
   T(svg, mid + lab / 2 + 4, H - 4, right + ' →', {fill: 'var(--ink-3)', 'font-size': 11});
-  return {head: ['Ciclo vital', left + ' ' + labA, right + ' ' + labA, left + ' ' + labB, right + ' ' + labB], rows: cats.map(c => [c, fP(getA(left, c)), fP(getA(right, c)), fP(getB(left, c)), fP(getB(right, c))])};
+  return {head: [head0, left + ' ' + labA, right + ' ' + labA, left + ' ' + labB, right + ' ' + labB], rows: cats.map(c => [c, fP(getA(left, c)), fP(getA(right, c)), fP(getB(left, c)), fP(getB(right, c))])};
 }
 
 /* ---------- dispersión ---------- */
@@ -755,7 +796,7 @@ function cramerV(tab) {
 }
 
 /* ---------- estado ---------- */
-const state = {A: 2024, B: 2019, modoDept: 'abs'};
+const state = {A: 2024, B: 2019, modoDept: 'abs', mapa: 'tasa', bandaMapa: '18–24', sexoEdad: 'Mujer', sexoAgr: 'Todas'};
 const DEPTS = [...agg(P.dept, r => r[1]).entries()].filter(([d]) => !sinInfo(d)).sort((a, b) => b[1] - a[1]).map(([d]) => d);
 const CICLOS = ['0–5 Primera infancia', '6–11 Infancia', '12–17 Adolescencia', '18–28 Juventud', '29–59 Adultez', '60+ Adulto mayor'];
 const AGR = ['Padre, madre o padrastro/madrastra', 'Otro familiar', 'Conocido, vecino o amigo', 'Pareja o expareja', 'Figura de autoridad o cuidado (profesor, cuidador, fuerza pública)', 'Desconocido o delincuencia', 'Grupo armado', 'Sin información / otro'];
@@ -763,7 +804,17 @@ const ESC = ['Vivienda', 'Vía pública', 'Centro educativo', 'Comercio, hospeda
 const ARMAS = ['Sin empleo de armas', 'No reportado', 'Contundentes', 'Arma blanca / cortopunzante', 'Escopolamina', 'Arma de fuego', 'Licor adulterado', 'Otros medios (cintas, esposas)'];
 const DELITOS = ['Abuso de menor de 14 años (208, 209)', 'Acceso carnal violento (205)', 'Acto sexual violento (206)', 'Acoso sexual (210A)', 'Víctima en incapacidad de resistir (207, 210)', 'Explotación, prostitución y pornografía (213–219)'];
 const ML_YEARS = [...tot.ml.keys()].sort();
-const cell3 = (rows, i1, i2) => { const m = agg(rows, r => r[0] + '|' + r[i1] + (i2 != null ? '|' + r[i2] : '')); return (...k) => m.get(k.join('|')); };
+const BANDAS = ['0–9', '10–17', '18–24', '25–34', '35–44', '45–54', '55–64', '65 y más'];
+const MAPA = JSON.parse(document.getElementById('mapa').textContent);
+/* índice memorizado: cell3(filas, i1, i2, ...) devuelve f(año, v1, v2, ...) -> valor */
+const _memo = new WeakMap();
+function cell3(rows, ...ix) {
+  let byRows = _memo.get(rows); if (!byRows) _memo.set(rows, byRows = new Map());
+  const key = ix.join(',');
+  let m = byRows.get(key);
+  if (!m) { m = agg(rows, r => [r[0], ...ix.map(i => r[i])].join('|')); byRows.set(key, m); }
+  return (...k) => m.get(k.join('|'));
+}
 
 /* ---------- definiciones de gráficas ---------- */
 const CH = {};
@@ -856,9 +907,9 @@ CH.cArmaDept = el => {
 CH.cPiramide = el => {
   const {A, B} = state;
   if (!tot.ml.has(A)) return empty(el, 'Medicina Legal solo cubre 2015–2024. Elija uno de esos años.');
-  const g = cell3(ML.sexo_ciclo, 1, 2);
+  const g = cell3(ML.sexo_banda, 1, 2);
   const share = (y, s, c) => tot.ml.has(y) ? (g(y, s, c) || 0) / tot.ml.get(y) : null;
-  return pyramid(el, {cats: CICLOS, left: 'Hombre', right: 'Mujer', getA: (s, c) => share(A, s, c), getB: (s, c) => share(B, s, c), labA: String(A), labB: String(B)});
+  return pyramid(el, {cats: [...BANDAS].reverse(), left: 'Hombre', right: 'Mujer', getA: (s, c) => share(A, s, c), getB: (s, c) => share(B, s, c), labA: String(A), labB: String(B), catLabel: c => c + ' años', head0: 'Rango de edad'});
 };
 
 CH.cMujeres = el => {
@@ -898,15 +949,95 @@ CH.cVulnerab = el => {
   return barH(el, {items: defs.map(([l, [a, b]]) => ({label: l, value: a, cmp: b})), fmt: v => fP(v), labelW: 190, valName: String(A), cmpName: String(B)});
 };
 
-CH.cPolGenEdad = el => {
-  const {A} = state;
-  if (!tot.pol.has(A)) return empty(el, 'Sin datos.');
-  const g = cell3(P.gen_edad, 1, 2);
-  const ED = ['Menores (0–11)', 'Adolescentes (12–17)', 'Adultos (18+)'];
-  const items = [];
-  for (const s of ['Mujer', 'Hombre']) for (const e of ED) items.push({label: `${s} · ${e}`, value: (g(A, s, e) || 0) / tot.pol.get(A), color: SEX_COL[s]});
-  legend(el, [['Mujer', SEX_COL.Mujer], ['Hombre', SEX_COL.Hombre]]);
-  return barH(el, {items, fmt: v => fP(v), labelW: 200, valName: 'Porcentaje del año'});
+CH.cEdadSexo = el => {
+  const sx = state.sexoEdad;
+  const g = cell3(ML.sexo_banda, 1, 2);
+  const totS = y => BANDAS.reduce((s, b) => s + (g(y, sx, b) || 0), 0);
+  const {A, B} = state;
+  const yA = tot.ml.has(A) ? A : 2024;
+  const adultos = BANDAS.slice(2), tA = adultos.reduce((s, b) => s + (g(yA, sx, b) || 0), 0);
+  const top = adultos.map(b => [b, g(yA, sx, b) || 0]).sort((a, b) => b[1] - a[1])[0];
+  const quien = sx === 'Mujer' ? 'mujeres' : 'hombres';
+  document.getElementById('dekEdadSexo').innerHTML = `Porcentaje de las víctimas ${quien} de cada año según su rango de edad. En ${yA}, el ${fP(1 - tA / totS(yA))} de las víctimas ${quien} eran menores de 18 años. Entre las adultas y adultos, el grupo más afectado es el de <b>${top[0]} años</b> (${fN(top[1])} casos, ${fP(top[1] / tA)} de las víctimas ${quien} mayores de edad).`;
+  return heatmap(el, {rows: BANDAS, rowNames: b => b + ' años', cols: ML_YEARS, get: (b, y) => totS(y) ? (g(y, sx, b) || 0) / totS(y) : null, fmt: v => fP(v), markCols: [A, B], labelW: 120, cell: 24, sqrt: true, scaleLabel: `de las víctimas ${quien} del año`,
+    tipExtra: (b, y) => `<div class="note">${fN(g(y, sx, b) || 0)} ${quien}</div>`});
+};
+
+/* ---------- mapa coroplético ---------- */
+const MAPIND = {
+  tasa: {lab: 'Tasa aproximada de víctimas de 5 a 17 años por 100.000', k: 'n', fmt: v => fD(v, 0), src: 'Medicina Legal y MinEducación (2015–2024)',
+    get: (d, y) => { const n = cell3(ML.nna517_dept, 1)(y, d), p = POB.get(y + '|' + d); return n != null && p ? n / p * 1e5 : null; }},
+  denuncias: {lab: 'Denuncias por delitos sexuales (Policía)', k: 'n', sqrt: true, fmt: fN, src: 'Policía Nacional – DIJIN',
+    get: (d, y) => tot.pol.has(y) ? (cell3(P.dept, 1)(y, d) || 0) : null},
+  acoso: {lab: 'Denuncias por acoso sexual, art. 210A (Policía)', k: 'n', sqrt: true, fmt: fN, src: 'Policía Nacional – DIJIN',
+    get: (d, y) => tot.pol.has(y) ? (cell3(P.acoso_dept, 1)(y, d) || 0) : null},
+  mujeres: {lab: 'Mujeres víctimas por rango de edad (Medicina Legal)', k: 'n', sqrt: true, banda: true, fmt: fN, src: 'Medicina Legal (2015–2024)',
+    get: (d, y) => tot.ml.has(y) ? (cell3(ML.sexo_banda_dept, 1, 2, 3)(y, d, 'Mujer', state.bandaMapa) || 0) : null},
+  hombres: {lab: 'Hombres víctimas por rango de edad (Medicina Legal)', k: 'n', sqrt: true, banda: true, fmt: fN, src: 'Medicina Legal (2015–2024)',
+    get: (d, y) => tot.ml.has(y) ? (cell3(ML.sexo_banda_dept, 1, 2, 3)(y, d, 'Hombre', state.bandaMapa) || 0) : null},
+  rural: {lab: '% de víctimas en zona rural (MinDefensa)', k: 'p', fmt: v => fP(v), src: 'Ministerio de Defensa',
+    get: (d, y) => { const g = cell3(M.zona_dept, 1, 2); const r = g(y, d, 'Rural') || 0, u = g(y, d, 'Urbana') || 0; return r + u ? r / (r + u) : null; }},
+  armas: {lab: '% de denuncias con arma o medio violento (Policía)', k: 'p', fmt: v => fP(v), src: 'Policía Nacional – DIJIN',
+    get: (d, y) => { const g = cell3(P.arma_dept, 1, 2); let t = 0, v = 0; for (const a of ARMAS) { const x = g(y, d, a) || 0; if (a === 'No reportado') continue; t += x; if (a !== 'Sin empleo de armas') v += x; } return t ? v / t : null; }},
+};
+function choropleth(el, {val, color, fmt, tip, legendHtml}) {
+  const lg = document.createElement('div'); lg.className = 'heatscale'; lg.innerHTML = legendHtml; el.appendChild(lg);
+  const [vw, vh] = MAPA.viewBox;
+  const W = Math.max(260, Math.min(el.clientWidth, 520)), H = W * vh / vw, fs = 12 * vw / W;
+  const svg = S('svg', {width: W, height: H, viewBox: `0 0 ${vw} ${vh}`, role: 'img', 'aria-label': 'Mapa de Colombia por departamento'}, el);
+  const draw = (parent, name, d) => {
+    const v = val(name);
+    const p = S('path', {d, class: 'dep', fill: v == null ? 'var(--surface-2)' : color(v), stroke: 'var(--surface-1)', 'stroke-width': 1, 'vector-effect': 'non-scaling-stroke', 'fill-rule': 'evenodd', tabindex: 0, 'aria-label': `${name}: ${v == null ? 'sin datos' : fmt(v)}`}, parent);
+    const show = ev => { parent.appendChild(p); const r = p.getBoundingClientRect(); showTip(ev.clientX != null ? ev : {clientX: r.left + r.width / 2, clientY: r.top + r.height / 2}, tip(name, v)); };
+    p.addEventListener('mousemove', show); p.addEventListener('focus', show);
+    p.addEventListener('mouseleave', hideTip); p.addEventListener('blur', hideTip);
+  };
+  for (const [name, d] of Object.entries(MAPA.deptos)) draw(svg, name, d);
+  const R = MAPA.recuadro, [iw, ih] = R.viewBox, bw = vw * 0.12, bh = bw * ih / iw;
+  S('rect', {x: 6, y: 6, width: bw + 12, height: bh + 12 + fs * 1.6, fill: 'none', stroke: 'var(--axis)', 'stroke-width': 1, 'vector-effect': 'non-scaling-stroke', rx: 4}, svg);
+  const sub = S('svg', {x: 12, y: 12, width: bw, height: bh, viewBox: `0 0 ${iw} ${ih}`, overflow: 'visible'}, svg);
+  draw(sub, R.nombre, R.d);
+  const vi = val(R.nombre);
+  S('rect', {x: 12, y: 12 + bh + fs * 0.45, width: fs * 0.9, height: fs * 0.9, rx: 2, fill: vi == null ? 'var(--surface-2)' : color(vi)}, svg);
+  T(svg, 12 + fs * 1.2, 12 + bh + fs * 1.2, 'San Andrés', {'font-size': fs * 0.9, fill: 'var(--ink-2)'});
+  const hit = S('rect', {x: 6, y: 6, width: bw + 12, height: bh + 12 + fs * 1.6, fill: 'transparent', tabindex: 0, 'aria-label': `${R.nombre}: ${vi == null ? 'sin datos' : fmt(vi)}`}, svg);
+  const showI = ev => { const r = hit.getBoundingClientRect(); showTip(ev.clientX != null ? ev : {clientX: r.right, clientY: r.top}, tip(R.nombre, vi)); };
+  hit.addEventListener('mousemove', showI); hit.addEventListener('focus', showI);
+  hit.addEventListener('mouseleave', hideTip); hit.addEventListener('blur', hideTip);
+}
+CH.cMapa = el => {
+  const {A, B} = state, I = MAPIND[state.mapa];
+  document.getElementById('lblBanda').hidden = !I.banda;
+  const names = [...Object.keys(MAPA.deptos), MAPA.recuadro.nombre];
+  const vA = new Map(names.map(n => [n, I.get(n, A)])), vB = new Map(names.map(n => [n, I.get(n, B)]));
+  const chg = n => { const a = vA.get(n), b = vB.get(n); if (a == null || b == null) return null; return I.k === 'p' ? a - b : (b ? (a - b) / b : null); };
+  const vals = [...vA.values()].filter(v => v != null);
+  const max = Math.max(...vals, 0) || 1;
+  const banda = I.banda ? ` · ${state.bandaMapa} años` : '';
+  document.getElementById('tMapaA').textContent = `${I.lab}${banda}, ${A}`;
+  document.getElementById('tMapaB').textContent = `Cambio ${B} → ${A} (${I.k === 'p' ? 'puntos porcentuales' : 'variación %'})`;
+  const ranking = names.filter(n => vA.get(n) != null).sort((a, b) => vA.get(b) - vA.get(a));
+  const chs = names.map(n => [n, chg(n)]).filter(x => x[1] != null && isFinite(x[1]));
+  const subio = chs.filter(x => x[1] > 0).length;
+  document.getElementById('dekMapa').innerHTML = vals.length
+    ? `Fuente: ${esc(I.src)}. En ${A}, los valores más altos están en <b>${ranking.slice(0, 3).map(n => `${n} (${I.fmt(vA.get(n))})`).join(', ')}</b>. ${chs.length ? `Frente a ${B}, el indicador subió en ${subio} de ${chs.length} departamentos.` : ''}${I.sqrt ? ' Los conteos usan escala de raíz cuadrada para que los departamentos pequeños no queden ocultos por Bogotá y Antioquia.' : ''}`
+    : `No hay datos de este indicador para ${A}. ${esc(I.src)}.`;
+  const seqColor = v => heat(I.sqrt ? Math.sqrt(v / max) : v / max);
+  const gradSeq = [0, .25, .5, .75, 1].map(t => heat(t)).join(',');
+  const tipFor = n => `<b>${esc(n)}</b><div class="row"><span>${A}</span><b>${vA.get(n) == null ? '—' : esc(I.fmt(vA.get(n)))}</b></div><div class="row"><span>${B}</span><b>${vB.get(n) == null ? '—' : esc(I.fmt(vB.get(n)))}</b></div><div class="row"><span>Cambio</span><b>${chg(n) == null ? '—' : I.k === 'p' ? fPP(chg(n)) : fChg(chg(n))}</b></div>`;
+  choropleth(el, {val: n => vA.get(n), color: seqColor, fmt: I.fmt, tip: tipFor,
+    legendHtml: `<span>${esc(I.fmt(0))}</span><span class="grad" style="background:linear-gradient(90deg,${gradSeq})"></span><span>${esc(I.fmt(max))}</span>${I.sqrt ? '<span>escala de raíz cuadrada</span>' : ''}`});
+  const elB = document.getElementById('cMapaB'); elB.innerHTML = '';
+  const cap = I.k === 'p' ? 0.10 : 0.60;
+  const abs = chs.map(x => Math.abs(x[1])).sort((a, b) => a - b);
+  const p90 = abs.length ? abs[Math.floor(abs.length * 0.9)] : 0.01;
+  const lim = Math.max(0.01, Math.min(cap, p90));
+  const gradDiv = [-1, -.5, 0, .5, 1].map(divColor).join(',');
+  const fl = I.k === 'p' ? fPP : fChg;
+  const fl0 = I.k === 'p' ? v => signed(fD(Math.abs(v * 100), 0) + ' p. p.', v) : v => signed(fP(Math.abs(v), 0), v);
+  choropleth(elB, {val: chg, color: v => divColor(v / lim), fmt: fl, tip: tipFor,
+    legendHtml: `<span>${esc(fl0(-lim))}</span><span class="grad" style="background:linear-gradient(90deg,${gradDiv})"></span><span>${esc(fl0(lim))} o más</span><span>azul = baja · rojo = sube</span>`});
+  return {head: ['Departamento', String(B), String(A), 'Cambio'], rows: ranking.concat(names.filter(n => vA.get(n) == null)).map(n => [n, vB.get(n) == null ? '—' : I.fmt(vB.get(n)), vA.get(n) == null ? '—' : I.fmt(vA.get(n)), chg(n) == null ? '—' : I.k === 'p' ? fPP(chg(n)) : fChg(chg(n))])};
 };
 
 CH.cAgrCat = el => {
@@ -921,15 +1052,18 @@ CH.cAgrCat = el => {
 CH.cAgrEdad = el => {
   const {A} = state;
   if (!tot.ml.has(A)) { document.getElementById('dekCramer').textContent = ''; return empty(el, 'Medicina Legal solo cubre 2015–2024.'); }
-  const g = cell3(ML.agresor_ciclo, 1, 2);
-  const agr = AGR.filter(a => !/^Sin info/.test(a)), cic = CICLOS;
+  const sx = state.sexoAgr;
+  const m = agg(ML.agresor_banda, r => r[1] + '|' + r[3], r => r[0] === A && (sx === 'Todas' || r[2] === sx));
+  const g = (y, a, c) => m.get(a + '|' + c);
+  const agr = AGR.filter(a => !/^Sin info/.test(a)), cic = BANDAS;
   const tab = agr.map(a => cic.map(c => g(A, a, c) || 0));
   const colS = cic.map((_, j) => tab.reduce((s, r) => s + r[j], 0));
-  const V = cramerV(tab.filter(r => r.some(v => v > 0)));
-  const iPad = AGR.indexOf('Padre, madre o padrastro/madrastra'), iPar = agr.indexOf('Pareja o expareja');
-  document.getElementById('dekCramer').innerHTML = `Columnas: edad de la víctima. Filas: relación con el agresor. Se excluyen los casos sin información. <b>V de Cramér = ${fD(V, 2)}</b> (0 = sin relación, 1 = relación total): una asociación ${V < 0.1 ? 'débil' : V < 0.3 ? 'moderada' : 'fuerte'} entre el tipo de agresor y la edad de la víctima. En la infancia (6–11) dominan padres, padrastros y otros familiares (${fP((tab[iPad][1] + tab[1][1]) / colS[1], 0)}). En la juventud (18–28), la pareja o expareja llega al ${fP(tab[iPar][3] / colS[3], 0)}.`;
-  return heatmap(el, {rows: agr, cols: cic, get: (r, c) => { const j = cic.indexOf(c); return colS[j] ? (g(A, r, c) || 0) / colS[j] : null; }, fmt: v => fP(v), labelW: 300, cell: 26, max: 0.6, scaleLabel: 'de las víctimas de esa edad (escala hasta 60 %)',
-    colLabel: c => c.split(' ')[0] + ' años', tipExtra: (r, c) => `<div class="note">${fN(g(A, r, c) || 0)} exámenes · ${esc(c)}</div>`});
+  const V = cramerV(tab.filter(r => r.some(v => v > 0)).map(r => r.filter((_, j) => colS[j] > 0)));
+  const iPad = AGR.indexOf('Padre, madre o padrastro/madrastra'), iPar = agr.indexOf('Pareja o expareja'), iDes = agr.indexOf('Desconocido o delincuencia');
+  const quien = sx === 'Todas' ? 'las víctimas' : sx === 'Mujer' ? 'las mujeres' : 'los hombres';
+  document.getElementById('dekCramer').innerHTML = `Columnas: edad de la víctima. Filas: relación con el agresor. Se excluyen los casos sin información. <b>V de Cramér = ${fD(V, 2)}</b> (0 = sin relación, 1 = relación total): una asociación ${V < 0.1 ? 'débil' : V < 0.3 ? 'moderada' : 'fuerte'} entre el tipo de agresor y la edad de ${quien}. Entre ${quien} de 0 a 9 años, padres, padrastros y otros familiares suman el ${fP((tab[iPad][0] + tab[1][0]) / colS[0], 0)}. De 18 a 24 años, la pareja o expareja llega al ${fP(tab[iPar][2] / colS[2], 0)}, y de 25 a 34 años al ${fP(tab[iPar][3] / colS[3], 0)}. El agresor desconocido pesa más en la adultez (${fP(tab[iDes][3] / colS[3], 0)} entre 25 y 34 años) que en la niñez (${fP(tab[iDes][0] / colS[0], 0)}).`;
+  return heatmap(el, {rows: agr, cols: cic, get: (r, c) => { const j = cic.indexOf(c); return colS[j] ? (g(A, r, c) || 0) / colS[j] : null; }, fmt: v => fP(v), labelW: 300, cell: 26, max: 0.6, scaleLabel: 'de las víctimas de ese rango de edad (escala hasta 60 %)',
+    colLabel: c => c.replace(' y más', '+'), tipExtra: (r, c) => { const j = cic.indexOf(c); return `<div class="note">${fN(g(A, r, c) || 0)} de ${fN(colS[j])} exámenes de ${esc(c)} años</div>`; }});
 };
 
 CH.cAgrTop = el => {
@@ -1069,6 +1203,12 @@ function textos() {
     `<b>La tendencia es al alza.</b> Las denuncias a la Policía pasaron de ${fN(tot.pol.get(2015))} en 2015 a ${fN(tot.pol.get(2025))} en 2025, una tasa de crecimiento anual compuesta de ${fP(cagr)}. El máximo fue en 2019 (${fN(tot.pol.get(2019))}) y la pandemia provocó una caída de ${fChg(pctChg(tot.pol.get(2020), tot.pol.get(2019)))} en 2020. Con el confinamiento, esa caída probablemente refleja menos posibilidades de denunciar más que menos violencia.`,
     `<b>Es una violencia de género.</b> En ${A}, el ${fP(ra)} de las víctimas denunciadas fueron mujeres: ${fD(ra / (1 - ra), 1)} mujeres por cada hombre.`,
     `<b>La mayoría de las víctimas son niños, niñas y adolescentes, pero las fuentes no coinciden en cuántos.</b> En Fiscalía, el ${fP(IND.nnaFis(A))} de las víctimas de hechos de ${A} eran menores de edad. En Medicina Legal (${yML}) fueron el ${fP(IND.nnaML(yML))} de los exámenes, y el grupo más afectado es la adolescencia (12–17 años). La Policía, en cambio, solo clasifica como menores al ${fP(IND.nnaPol(A))}. Esa brecha de más de 40 puntos sugiere diferencias en cómo cada entidad registra la edad, y es una pregunta abierta para las instituciones.`,
+    (() => {
+      const g = cell3(ML.sexo_banda, 1, 2);
+      const ad = BANDAS.slice(2).map(b => [b, g(yML, 'Mujer', b) || 0]);
+      const tAd = ad.reduce((s, x) => s + x[1], 0);
+      return `<b>Entre las mujeres adultas, los casos se concentran en las más jóvenes.</b> En ${yML}, de las ${fN(tAd)} mujeres de 18 años o más examinadas, el ${fP(ad[0][1] / tAd)} tenía entre 18 y 24 años, el ${fP(ad[1][1] / tAd)} entre 25 y 34, el ${fP(ad[2][1] / tAd)} entre 35 y 44 y el ${fP((ad[3][1] + ad[4][1] + ad[5][1]) / tAd)} tenía 45 años o más.`;
+    })(),
     `<b>El agresor casi nunca es un extraño.</b> En ${yML}, el ${fP(IND.cercano(yML))} de los casos con relación del agresor registrada involucró a un familiar, a la pareja o a un conocido. Padres, madres, padrastros y madrastras, por sí solos, suman el ${fP(IND.padres(yML))}. El ${fP(IND.hombresAgr(yML))} de los agresores son hombres.`,
     `<b>El lugar más peligroso es la casa.</b> El ${fP(IND.vivienda(yML))} de los hechos con escenario conocido ocurrió en una vivienda (${yML}). En el ${fP(1 - IND.armaViol(A))} de las denuncias de ${A} con dato no se usó arma, lo que sugiere que la confianza y la intimidación cumplen el papel del arma.`,
     (() => {
@@ -1096,6 +1236,9 @@ function textos() {
     ['Denuncias (Policía)', IND.denuncias, fN, 'n'], ['Exámenes (Medicina Legal)', IND.examenes, fN, 'n'], ['Víctimas (Fiscalía)', IND.victFis, fN, 'n'],
     ['Acoso sexual: denuncias Policía', IND.acoso, fN, 'n'], ['Acoso sexual: víctimas Fiscalía', IND.acosoFis, fN, 'n'],
     ['% víctimas mujeres (Policía)', IND.mujeresPol, fP, 'p'], ['% víctimas menores de 18 (Policía)', IND.nnaPol, fP, 'p'], ['% víctimas menores de 18 (Fiscalía)', IND.nnaFis, fP, 'p'], ['% víctimas menores de 18 (Medicina Legal)', IND.nnaML, fP, 'p'],
+    ...BANDAS.slice(0, 5).map(b => [`% de víctimas: mujeres de ${b} años`, y => shareYear(ML.sexo_banda, y, r => r[1] === 'Mujer' && r[2] === b), fP, 'p']),
+    ['% de víctimas: mujeres de 45 años o más', y => shareYear(ML.sexo_banda, y, r => r[1] === 'Mujer' && BANDAS.indexOf(r[2]) >= 5), fP, 'p'],
+    ['% de víctimas: hombres de 18 años o más', y => shareYear(ML.sexo_banda, y, r => r[1] === 'Hombre' && BANDAS.indexOf(r[2]) >= 2), fP, 'p'],
     ['% agresor del entorno cercano', IND.cercano, fP, 'p'], ['% agresor padre, madre o padrastro', IND.padres, fP, 'p'], ['% agresores hombres', IND.hombresAgr, fP, 'p'],
     ['% hechos en vivienda', IND.vivienda, fP, 'p'], ['% víctimas en zona rural (MinDefensa)', IND.rural, fP, 'p'], ['% denuncias con arma o medio violento', IND.armaViol, fP, 'p'],
     ['Tasa aproximada NNA por 100.000', IND.tasaNNA, v => fD(v, 1), 'n'], ['% del total en los 5 primeros departamentos', IND.top5, fP, 'p'],
@@ -1110,14 +1253,7 @@ function textos() {
 /* ---------- render ---------- */
 function renderAll() {
   textos();
-  for (const id in CH) {
-    const el = document.getElementById(id); if (!el) continue;
-    el.innerHTML = '';
-    let t;
-    try { t = CH[id](el); } catch (e) { console.error(id, e); empty(el, 'No se pudo dibujar esta gráfica.'); }
-    const box = el.closest('figure')?.querySelector('.tbl');
-    if (box) box.innerHTML = t && t.head ? `<table><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>` : '<p class="note">Sin datos para el año elegido.</p>';
-  }
+  for (const id in CH) if (document.getElementById(id)) renderOne(id);
 }
 
 const selA = document.getElementById('selA'), selB = document.getElementById('selB');
@@ -1125,13 +1261,25 @@ for (const s of [selA, selB]) s.innerHTML = YEARS.slice().reverse().map(y => `<o
 selA.value = state.A; selB.value = state.B;
 selA.onchange = () => { state.A = +selA.value; renderAll(); };
 selB.onchange = () => { state.B = +selB.value; renderAll(); };
-document.querySelectorAll('.seg button').forEach(b => b.onclick = () => {
-  state.modoDept = b.dataset.modo;
-  document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  const el = document.getElementById('cDeptAnio'); el.innerHTML = '';
-  const t = CH.cDeptAnio(el);
-  el.closest('figure').querySelector('.tbl').innerHTML = `<table><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
-});
+function renderOne(id) {
+  const el = document.getElementById(id); el.innerHTML = '';
+  let t; try { t = CH[id](el); } catch (e) { console.error(id, e); empty(el, 'No se pudo dibujar esta gráfica.'); }
+  const box = el.closest('figure')?.querySelector('.tbl');
+  if (box) box.innerHTML = t && t.head ? `<table><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>` : '<p class="note">Sin datos para el año elegido.</p>';
+}
+function segGroup(id, key, attr, chart) {
+  const bs = document.querySelectorAll(`#${id} button`);
+  bs.forEach(b => b.onclick = () => { state[key] = b.dataset[attr]; bs.forEach(x => x.setAttribute('aria-pressed', x === b)); renderOne(chart); });
+}
+segGroup('segDept', 'modoDept', 'modo', 'cDeptAnio');
+segGroup('segSexo', 'sexoEdad', 'v', 'cEdadSexo');
+segGroup('segAgr', 'sexoAgr', 'v', 'cAgrEdad');
+const selMapa = document.getElementById('selMapa'), selBanda = document.getElementById('selBanda');
+selMapa.innerHTML = Object.entries(MAPIND).map(([k, v]) => `<option value="${k}">${esc(v.lab)}</option>`).join('');
+selBanda.innerHTML = BANDAS.map(b => `<option value="${b}">${b} años</option>`).join('');
+selMapa.value = state.mapa; selBanda.value = state.bandaMapa;
+selMapa.onchange = () => { state.mapa = selMapa.value; renderOne('cMapa'); };
+selBanda.onchange = () => { state.bandaMapa = selBanda.value; renderOne('cMapa'); };
 document.getElementById('btnTema').onclick = () => { document.documentElement.dataset.theme = isDark() ? 'light' : 'dark'; renderAll(); };
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', renderAll);
 document.getElementById('fuentesTxt').textContent = Object.values(D.meta.fuentes).join('; ') + '.';

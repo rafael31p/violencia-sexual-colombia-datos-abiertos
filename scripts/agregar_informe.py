@@ -129,6 +129,32 @@ def ciclo(c):
     return "Sin información"
 
 
+BANDAS = ["0–9", "10–17", "18–24", "25–34", "35–44", "45–54", "55–64", "65 y más"]
+
+
+def banda_edad(q):
+    """Agrupa los quinquenios de Medicina Legal en rangos de edad (0–9, 10–17, 18–24...)."""
+    m = re.match(r"\(\s*(\d+)", q or "")
+    if not m:
+        return "Sin información"
+    ini = int(m.group(1))
+    if ini < 10:
+        return "0–9"
+    if ini < 18:
+        return "10–17"
+    if ini < 25:
+        return "18–24"
+    if ini < 35:
+        return "25–34"
+    if ini < 45:
+        return "35–44"
+    if ini < 55:
+        return "45–54"
+    if ini < 65:
+        return "55–64"
+    return "65 y más"
+
+
 def agresor_cat(a):
     a = n(a)
     a = re.sub(r"\s*\(\s*a\s*\)|\(a\)", "", a).strip()
@@ -256,7 +282,8 @@ def main(base, salida):
     # Medicina Legal: exámenes por presunto delito sexual 2015–2024
     c = {k: Counter() for k in ("dept", "sexo_ciclo", "agresor_ciclo", "agresor_sexo_vict", "sexo_agresor",
                                 "agresor_det", "escenario", "escenario_ciclo", "zona", "dia_hora", "mes",
-                                "nna517_dept", "etnia", "nacimiento", "circunstancia", "discapacidad")}
+                                "nna517_dept", "etnia", "nacimiento", "circunstancia", "discapacidad",
+                                "sexo_banda", "agresor_banda", "sexo_banda_dept")}
     for r in filas(os.path.join(src, "hyqu-diue.csv")):
         y = anio(r["a_o_del_hecho"])
         if not y:
@@ -269,6 +296,10 @@ def main(base, salida):
         c["sexo_ciclo"][(y, sv, cv)] += 1
         c["agresor_ciclo"][(y, ag, cv)] += 1
         c["agresor_sexo_vict"][(y, ag, sv)] += 1
+        bd = banda_edad(r["grupo_de_edad_quinquenal"])
+        c["sexo_banda"][(y, sv, bd)] += 1
+        c["agresor_banda"][(y, ag, sv, bd)] += 1
+        c["sexo_banda_dept"][(y, d, sv, bd)] += 1
         sa = n(r["sexo_del_agresor"])
         sa = "Hombre" if sa == "hombre" else "Mujer" if sa == "mujer" else "Sin información" if "sin" in sa else "Trans / no binario / intersexual"
         c["sexo_agresor"][(y, sa)] += 1
